@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Register — Rakshak AI{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}" />
+{% endblock %}
+
+{% block body %}
+<div class="auth-page">
+  <div class="auth-card" style="max-width:480px">
+
+    <div class="auth-logo">
+      <span class="logo-icon">🛡️</span>
+      <div class="logo-title">RAKSHAK AI</div>
+      <div class="logo-sub">CREATE YOUR ACCOUNT</div>
+    </div>
+
+    <h2 class="auth-title">Join Rakshak AI</h2>
+    <p class="auth-subtitle">Create a free account to scan URLs and save your history</p>
+
+    <div id="register-alert" class="alert alert-danger"></div>
+
+    <form id="register-form" autocomplete="off" novalidate>
+      <!-- Username -->
+      <div class="form-group">
+        <label class="form-label" for="username">Username</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">👤</span>
+          <input class="form-control" id="username" name="username"
+            type="text" placeholder="Choose a username" autocomplete="off" required />
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label class="form-label" for="email">Email Address</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">✉</span>
+          <input class="form-control" id="email" name="email"
+            type="email" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label class="form-label" for="password">Password</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">🔒</span>
+          <input class="form-control" id="password" name="password"
+            type="password" placeholder="Min. 6 characters" autocomplete="new-password" required />
+          <span class="pw-toggle" data-for="password">👁</span>
+        </div>
+        <!-- Strength meter -->
+        <div class="pw-strength-bar mt-1">
+          <div class="pw-seg" id="seg1"></div>
+          <div class="pw-seg" id="seg2"></div>
+          <div class="pw-seg" id="seg3"></div>
+          <div class="pw-seg" id="seg4"></div>
+          <div class="pw-seg" id="seg5"></div>
+        </div>
+        <div class="pw-hint" id="pw-hint"></div>
+        <!-- Requirements -->
+        <ul class="req-list mt-1">
+          <li id="req-len">At least 6 characters</li>
+          <li id="req-upper">At least one uppercase letter</li>
+          <li id="req-num">At least one number</li>
+        </ul>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label class="form-label" for="confirm-password">Confirm Password</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">🔒</span>
+          <input class="form-control" id="confirm-password" name="confirm-password"
+            type="password" placeholder="Repeat your password" autocomplete="new-password" required />
+          <span class="pw-toggle" data-for="confirm-password">👁</span>
+        </div>
+        <div class="pw-hint" id="match-hint"></div>
+      </div>
+
+      <!-- Terms -->
+      <div class="form-group">
+        <label class="check-wrap">
+          <input type="checkbox" id="terms-check" required>
+          I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+        </label>
+      </div>
+
+      <button type="submit" id="register-btn" class="btn btn-primary btn-block btn-lg">
+        Create Account <span>→</span>
+      </button>
+    </form>
+
+    <div class="terms-notice mt-2">
+      Your data is stored securely. We never share personal information.<br>
+      Scan history is private to your account.
+    </div>
+
+    <div class="auth-switch">
+      Already have an account? <a href="/login">Login →</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+  <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+{% endblock %}
