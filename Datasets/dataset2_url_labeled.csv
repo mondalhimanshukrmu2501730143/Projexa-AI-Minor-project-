@@ -1,0 +1,901 @@
+url,label,type,url_length,has_https,has_ip
+http://g00gle-security.com/alert,phishing,Payment,32,0,0
+https://www.linkedin.com/,safe,Social Media,25,1,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+https://myaadhaar.uidai.gov.in/,safe,Banking,31,1,0
+https://www.zomato.com/,safe,Social Media,23,1,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+https://stackoverflow.com/,safe,Streaming,26,1,0
+http://bit.ly/3xF9zQp,phishing,Streaming,21,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Tech Support,58,0,0
+https://myaadhaar.uidai.gov.in/,safe,Streaming,31,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Social Media,38,0,0
+https://www.myntra.com/,safe,Streaming,23,1,0
+https://www.myntra.com/,safe,Banking,23,1,0
+https://www.kotak.com/,safe,Banking,22,1,0
+https://tatacliq.com/,safe,Social Media,21,1,0
+https://www.paypal.com/in/home,safe,Payment,30,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Banking,27,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Streaming,61,0,0
+https://www.apple.com/in/,safe,Banking,25,1,0
+https://www.kotak.com/,safe,Social Media,22,1,0
+https://www.microsoft.com/en-in/,safe,Tech,32,1,0
+http://g00gle-security.com/alert,phishing,Tech Support,32,0,0
+https://www.kotak.com/,safe,Government,22,1,0
+https://paytm.com/,safe,Banking,18,1,0
+https://github.com/,safe,E-commerce,19,1,0
+https://www.google.com/,safe,Tech,23,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Streaming,42,1,0
+https://www.linkedin.com/,safe,Banking,25,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Tech Support,49,0,0
+https://www.nsdl.com/,safe,Tech,21,1,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+https://www.jio.com/,safe,Tech,20,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Payment,47,0,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Government,52,0,0
+https://paytm.com/,safe,Banking,18,1,0
+https://www.microsoft.com/en-in/,safe,Banking,32,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Social Media,47,0,0
+http://161.98.8.214/phishing/login,phishing,Banking,34,0,1
+http://hdfc-bank-secure-login.xyz/auth,phishing,Tech Support,38,0,0
+http://micros0ft-support.cf/ticket/open,phishing,Banking,39,0,0
+http://login-icici-bank.ml/verify/otp,phishing,E-commerce,37,0,0
+http://login-icici-bank.ml/verify/otp,phishing,Payment,37,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Social Media,55,0,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Social Media,52,0,0
+https://www.apple.com/in/,safe,Government,25,1,0
+https://www.icicibank.com/online-services,safe,Streaming,41,1,0
+https://tatacliq.com/,safe,Social Media,21,1,0
+https://www.flipkart.com/,safe,Banking,25,1,0
+https://www.apple.com/in/,safe,Tech,25,1,0
+https://www.icicibank.com/online-services,safe,Banking,41,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Banking,50,0,0
+https://www.irctc.co.in/nget/train-search,safe,Streaming,41,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Payment,56,0,0
+https://www.axisbank.com/,safe,Tech,25,1,0
+https://www.jio.com/,safe,Banking,20,1,0
+https://myaadhaar.uidai.gov.in/,safe,Social Media,31,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Banking,42,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Tech Support,57,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Payment,42,1,0
+http://bit.ly/3xF9zQp,phishing,E-commerce,21,0,0
+https://www.flipkart.com/,safe,Streaming,25,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,E-commerce,54,0,0
+https://www.swiggy.com/,safe,Streaming,23,1,0
+https://www.flipkart.com/,safe,Government,25,1,0
+https://www.amazon.in/,safe,Streaming,22,1,0
+https://www.swiggy.com/,safe,Payment,23,1,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Government,47,0,0
+http://161.98.8.214/phishing/login,phishing,Tech Support,34,0,1
+https://www.microsoft.com/en-in/,safe,E-commerce,32,1,0
+http://sbi-online-secure.digital/login,phishing,Payment,38,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Banking,53,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Tech Support,61,0,0
+http://tinyurl.com/y8kqjwz4,phishing,Banking,27,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Government,55,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Social Media,55,0,0
+https://www.irctc.co.in/nget/train-search,safe,Social Media,41,1,0
+https://www.apple.com/in/,safe,Payment,25,1,0
+https://www.irctc.co.in/nget/train-search,safe,Tech,41,1,0
+https://paytm.com/,safe,Government,18,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://www.amazon.in/,safe,Streaming,22,1,0
+http://bit.ly/3xF9zQp,phishing,Streaming,21,0,0
+http://161.98.8.214/phishing/login,phishing,Social Media,34,0,1
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+http://bit.ly/3xF9zQp,phishing,Government,21,0,0
+https://tatacliq.com/,safe,Streaming,21,1,0
+https://tatacliq.com/,safe,Payment,21,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Banking,39,0,0
+https://www.nsdl.com/,safe,E-commerce,21,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Tech,43,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Government,47,0,0
+https://www.youtube.com/,safe,Government,24,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,E-commerce,47,0,0
+https://www.myntra.com/,safe,Banking,23,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Tech Support,50,0,0
+https://myaadhaar.uidai.gov.in/,safe,Tech,31,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Banking,47,0,0
+https://www.netflix.com/in/,safe,Government,27,1,0
+https://www.nsdl.com/,safe,E-commerce,21,1,0
+https://www.netflix.com/in/,safe,Tech,27,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,E-commerce,57,0,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Payment,54,0,0
+https://www.zomato.com/,safe,Payment,23,1,0
+https://stackoverflow.com/,safe,Streaming,26,1,0
+https://myaadhaar.uidai.gov.in/,safe,Social Media,31,1,0
+https://paytm.com/,safe,Banking,18,1,0
+https://www.airtel.in/,safe,Tech,22,1,0
+https://tatacliq.com/,safe,Banking,21,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Tech Support,57,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Streaming,50,0,0
+https://tatacliq.com/,safe,Tech,21,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Streaming,27,0,0
+https://www.swiggy.com/,safe,E-commerce,23,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Social Media,56,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Tech Support,50,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Tech Support,40,0,1
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Banking,47,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Government,61,0,0
+https://www.amazon.in/,safe,Payment,22,1,0
+https://www.airtel.in/,safe,Social Media,22,1,0
+https://paytm.com/,safe,Payment,18,1,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://paytm.com/,safe,Streaming,18,1,0
+http://paypa1-secure.xyz/verify,phishing,Payment,31,0,0
+https://stackoverflow.com/,safe,Tech,26,1,0
+https://www.google.com/,safe,Tech,23,1,0
+https://github.com/,safe,E-commerce,19,1,0
+https://myaadhaar.uidai.gov.in/,safe,Streaming,31,1,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://www.airtel.in/,safe,Payment,22,1,0
+https://www.swiggy.com/,safe,Streaming,23,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Payment,56,0,0
+https://www.linkedin.com/,safe,Social Media,25,1,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Tech Support,47,0,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Payment,39,0,0
+https://www.irctc.co.in/nget/train-search,safe,E-commerce,41,1,0
+http://161.98.8.214/phishing/login,phishing,Banking,34,0,1
+http://arnazon-deals.tk/offer/redeem,phishing,Tech Support,36,0,0
+http://sbi-online-secure.digital/login,phishing,Government,38,0,0
+https://www.linkedin.com/,safe,E-commerce,25,1,0
+http://secure-paypal-login.ga/account,phishing,Banking,37,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Social Media,48,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Banking,47,0,0
+https://www.jio.com/,safe,Social Media,20,1,0
+http://bit.ly/3xF9zQp,phishing,Banking,21,0,0
+https://www.incometax.gov.in/iec/foportal/,safe,Social Media,42,1,0
+https://www.icicibank.com/online-services,safe,Payment,41,1,0
+https://www.wikipedia.org/,safe,E-commerce,26,1,0
+https://www.sbi.co.in/web/personal-banking,safe,E-commerce,42,1,0
+https://www.netflix.com/in/,safe,Streaming,27,1,0
+https://www.jio.com/,safe,Social Media,20,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Government,42,1,0
+https://www.myntra.com/,safe,Government,23,1,0
+https://www.jio.com/,safe,Tech,20,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,E-commerce,42,1,0
+https://www.paypal.com/in/home,safe,Streaming,30,1,0
+https://www.linkedin.com/,safe,Streaming,25,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Banking,53,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Government,42,1,0
+https://www.airtel.in/,safe,Streaming,22,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,E-commerce,61,0,0
+https://www.axisbank.com/,safe,Banking,25,1,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+https://www.apple.com/in/,safe,Tech,25,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+http://secure-paypal-login.ga/account,phishing,E-commerce,37,0,0
+https://www.airtel.in/,safe,E-commerce,22,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Banking,53,0,0
+https://www.swiggy.com/,safe,Streaming,23,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Banking,56,0,0
+https://www.myntra.com/,safe,Government,23,1,0
+https://www.linkedin.com/,safe,Streaming,25,1,0
+https://www.irctc.co.in/nget/train-search,safe,Government,41,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Government,43,1,0
+https://www.nsdl.com/,safe,Streaming,21,1,0
+http://161.98.8.214/phishing/login,phishing,Payment,34,0,1
+https://stackoverflow.com/,safe,Social Media,26,1,0
+https://github.com/,safe,Banking,19,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Government,42,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,E-commerce,47,0,0
+https://www.zomato.com/,safe,Social Media,23,1,0
+https://www.paypal.com/in/home,safe,E-commerce,30,1,0
+https://www.nsdl.com/,safe,Payment,21,1,0
+http://161.98.8.214/phishing/login,phishing,Banking,34,0,1
+https://www.swiggy.com/,safe,Tech,23,1,0
+http://sbi-online-secure.digital/login,phishing,Government,38,0,0
+https://stackoverflow.com/,safe,Streaming,26,1,0
+http://secure-paypal-login.ga/account,phishing,Streaming,37,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Payment,48,0,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Social Media,47,0,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Government,38,0,0
+https://www.google.com/,safe,Banking,23,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Government,52,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Social Media,42,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Banking,52,0,0
+https://www.google.com/,safe,Streaming,23,1,0
+http://secure-paypal-login.ga/account,phishing,E-commerce,37,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Payment,55,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Streaming,47,0,0
+https://stackoverflow.com/,safe,Streaming,26,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Social Media,53,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Government,56,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Tech Support,55,0,0
+http://g00gle-security.com/alert,phishing,Government,32,0,0
+https://www.google.com/,safe,Social Media,23,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Streaming,50,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Government,48,0,0
+https://myaadhaar.uidai.gov.in/,safe,Government,31,1,0
+https://www.axisbank.com/,safe,Government,25,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Social Media,42,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Tech Support,49,0,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Payment,47,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Government,50,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Payment,48,0,0
+https://www.youtube.com/,safe,E-commerce,24,1,0
+https://www.wikipedia.org/,safe,E-commerce,26,1,0
+http://arnazon-deals.tk/offer/redeem,phishing,Banking,36,0,0
+https://www.icicibank.com/online-services,safe,Social Media,41,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Tech,42,1,0
+https://www.zomato.com/,safe,Tech,23,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Social Media,51,0,0
+https://www.netflix.com/in/,safe,Payment,27,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Payment,42,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Social Media,61,0,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Government,47,0,0
+http://arnazon-deals.tk/offer/redeem,phishing,Government,36,0,0
+https://www.myntra.com/,safe,Government,23,1,0
+https://www.youtube.com/,safe,Social Media,24,1,0
+https://www.axisbank.com/,safe,Tech,25,1,0
+https://www.youtube.com/,safe,Payment,24,1,0
+https://myaadhaar.uidai.gov.in/,safe,Payment,31,1,0
+https://www.youtube.com/,safe,Streaming,24,1,0
+http://161.98.8.214/phishing/login,phishing,Government,34,0,1
+http://sbi-netbanking-secure.digital/login/auth,phishing,Streaming,47,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Streaming,57,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Streaming,61,0,0
+https://www.incometax.gov.in/iec/foportal/,safe,Streaming,42,1,0
+https://www.apple.com/in/,safe,Streaming,25,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Government,47,0,0
+https://www.swiggy.com/,safe,Banking,23,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Streaming,53,0,0
+https://myaadhaar.uidai.gov.in/,safe,Tech,31,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Banking,61,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Banking,57,0,0
+https://www.netflix.com/in/,safe,Streaming,27,1,0
+https://paytm.com/,safe,Streaming,18,1,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+https://stackoverflow.com/,safe,Banking,26,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Banking,27,0,0
+https://www.incometax.gov.in/iec/foportal/,safe,Social Media,42,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Streaming,49,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+https://www.icicibank.com/online-services,safe,Streaming,41,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Government,42,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Banking,61,0,0
+https://paytm.com/,safe,Government,18,1,0
+http://sbi-online-secure.digital/login,phishing,Social Media,38,0,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Tech Support,52,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Payment,53,0,0
+https://www.zomato.com/,safe,E-commerce,23,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Government,39,0,0
+https://www.apple.com/in/,safe,Social Media,25,1,0
+https://www.microsoft.com/en-in/,safe,Banking,32,1,0
+http://sbi-online-secure.digital/login,phishing,Tech Support,38,0,0
+https://www.jio.com/,safe,E-commerce,20,1,0
+http://paypa1-secure.xyz/verify,phishing,Government,31,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Government,51,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Banking,43,1,0
+https://www.airtel.in/,safe,Streaming,22,1,0
+https://tatacliq.com/,safe,Payment,21,1,0
+http://160.118.156.33/bank/secure/verify,phishing,Social Media,40,0,1
+https://www.onlinesbi.sbi/,safe,Streaming,26,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,E-commerce,54,0,0
+https://myaadhaar.uidai.gov.in/,safe,Banking,31,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Social Media,27,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Payment,61,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Government,53,0,0
+https://stackoverflow.com/,safe,Payment,26,1,0
+https://www.kotak.com/,safe,Banking,22,1,0
+http://secure-paypal-login.ga/account,phishing,E-commerce,37,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Payment,56,0,0
+https://www.youtube.com/,safe,E-commerce,24,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+http://161.98.8.214/phishing/login,phishing,Streaming,34,0,1
+https://unifiedportal-mem.epfindia.gov.in/,safe,Banking,42,1,0
+https://www.linkedin.com/,safe,Streaming,25,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,E-commerce,49,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Tech Support,56,0,0
+http://paypa1-secure.xyz/verify,phishing,Banking,31,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Banking,43,1,0
+http://bit.ly/3xF9zQp,phishing,Payment,21,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Banking,61,0,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Tech,42,1,0
+https://www.paypal.com/in/home,safe,Tech,30,1,0
+http://bit.ly/3xF9zQp,phishing,Government,21,0,0
+https://github.com/,safe,E-commerce,19,1,0
+https://www.paypal.com/in/home,safe,Government,30,1,0
+https://www.airtel.in/,safe,E-commerce,22,1,0
+https://www.zomato.com/,safe,Banking,23,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Social Media,56,0,0
+https://www.myntra.com/,safe,Tech,23,1,0
+http://g00gle-security.com/alert,phishing,E-commerce,32,0,0
+https://www.kotak.com/,safe,E-commerce,22,1,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+https://www.paypal.com/in/home,safe,Tech,30,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Government,43,1,0
+https://www.airtel.in/,safe,Streaming,22,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Payment,49,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Tech Support,55,0,0
+https://www.axisbank.com/,safe,Social Media,25,1,0
+https://www.microsoft.com/en-in/,safe,E-commerce,32,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Streaming,61,0,0
+http://login-icici-bank.ml/verify/otp,phishing,E-commerce,37,0,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Government,54,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,E-commerce,56,0,0
+https://www.paypal.com/in/home,safe,Government,30,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Banking,39,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Banking,55,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Social Media,56,0,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,E-commerce,49,0,0
+http://tinyurl.com/y8kqjwz4,phishing,E-commerce,27,0,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Social Media,61,0,0
+http://g00gle-security.com/alert,phishing,E-commerce,32,0,0
+https://www.swiggy.com/,safe,Government,23,1,0
+https://www.jio.com/,safe,E-commerce,20,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Streaming,42,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Banking,48,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Government,43,1,0
+http://bit.ly/3xF9zQp,phishing,Tech Support,21,0,0
+https://paytm.com/,safe,Tech,18,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,E-commerce,48,0,0
+http://bit.ly/3xF9zQp,phishing,Streaming,21,0,0
+http://micros0ft-support.cf/ticket/open,phishing,Payment,39,0,0
+https://www.amazon.in/,safe,Banking,22,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Payment,38,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Banking,61,0,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Tech,43,1,0
+https://www.nsdl.com/,safe,E-commerce,21,1,0
+https://www.apple.com/in/,safe,Banking,25,1,0
+https://www.paypal.com/in/home,safe,Payment,30,1,0
+https://www.paypal.com/in/home,safe,E-commerce,30,1,0
+http://161.98.8.214/phishing/login,phishing,Government,34,0,1
+https://www.icicibank.com/online-services,safe,Social Media,41,1,0
+http://arnazon-deals.tk/offer/redeem,phishing,Streaming,36,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Banking,61,0,0
+https://www.swiggy.com/,safe,Banking,23,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,E-commerce,42,1,0
+https://stackoverflow.com/,safe,Banking,26,1,0
+https://myaadhaar.uidai.gov.in/,safe,Streaming,31,1,0
+https://www.microsoft.com/en-in/,safe,Streaming,32,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Government,51,0,0
+https://www.jio.com/,safe,Government,20,1,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Social Media,42,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Payment,56,0,0
+http://micros0ft-support.cf/ticket/open,phishing,Banking,39,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Social Media,49,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Tech Support,56,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Banking,50,0,0
+https://www.axisbank.com/,safe,Government,25,1,0
+https://myaadhaar.uidai.gov.in/,safe,Tech,31,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Government,38,0,0
+https://www.wikipedia.org/,safe,Banking,26,1,0
+https://www.kotak.com/,safe,Social Media,22,1,0
+https://www.icicibank.com/online-services,safe,Streaming,41,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Streaming,57,0,0
+https://www.axisbank.com/,safe,Social Media,25,1,0
+https://www.myntra.com/,safe,Tech,23,1,0
+https://www.google.com/,safe,Streaming,23,1,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Social Media,42,1,0
+https://www.apple.com/in/,safe,Tech,25,1,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Tech,42,1,0
+https://www.jio.com/,safe,Streaming,20,1,0
+https://www.nsdl.com/,safe,Streaming,21,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Tech Support,56,0,0
+http://sbi-online-secure.digital/login,phishing,Government,38,0,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Payment,49,0,0
+https://www.jio.com/,safe,Payment,20,1,0
+https://www.flipkart.com/,safe,E-commerce,25,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Streaming,39,0,0
+http://secure-paypal-login.ga/account,phishing,Banking,37,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Social Media,42,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Banking,42,1,0
+https://www.myntra.com/,safe,Social Media,23,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Tech Support,49,0,0
+https://www.amazon.in/,safe,Payment,22,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Tech Support,47,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Payment,43,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,E-commerce,61,0,0
+https://www.jio.com/,safe,Payment,20,1,0
+http://g00gle-security.com/alert,phishing,Social Media,32,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Tech Support,56,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Government,40,0,1
+https://paytm.com/,safe,Streaming,18,1,0
+https://stackoverflow.com/,safe,Tech,26,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Streaming,53,0,0
+https://www.amazon.in/,safe,Social Media,22,1,0
+https://www.microsoft.com/en-in/,safe,Payment,32,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Tech Support,56,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Payment,50,0,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+http://161.98.8.214/phishing/login,phishing,Tech Support,34,0,1
+https://tatacliq.com/,safe,Banking,21,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Streaming,39,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Government,51,0,0
+https://www.paypal.com/in/home,safe,E-commerce,30,1,0
+https://www.netflix.com/in/,safe,Social Media,27,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Banking,48,0,0
+https://www.youtube.com/,safe,Banking,24,1,0
+https://www.axisbank.com/,safe,Government,25,1,0
+https://www.amazon.in/,safe,Streaming,22,1,0
+https://www.nsdl.com/,safe,Tech,21,1,0
+https://www.irctc.co.in/nget/train-search,safe,Tech,41,1,0
+https://www.nsdl.com/,safe,Payment,21,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,E-commerce,42,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Government,56,0,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Streaming,47,0,0
+http://arnazon-deals.tk/offer/redeem,phishing,Government,36,0,0
+https://www.apple.com/in/,safe,Streaming,25,1,0
+https://www.youtube.com/,safe,Banking,24,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Payment,56,0,0
+https://www.jio.com/,safe,Social Media,20,1,0
+https://www.paypal.com/in/home,safe,Streaming,30,1,0
+https://www.linkedin.com/,safe,Banking,25,1,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Social Media,47,0,0
+https://www.flipkart.com/,safe,Government,25,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Banking,56,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+https://www.google.com/,safe,Streaming,23,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Government,48,0,0
+https://paytm.com/,safe,Streaming,18,1,0
+http://g00gle-security.com/alert,phishing,Social Media,32,0,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Streaming,38,0,0
+https://www.axisbank.com/,safe,Payment,25,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Banking,61,0,0
+https://www.zomato.com/,safe,Social Media,23,1,0
+http://paypa1-secure.xyz/verify,phishing,Streaming,31,0,0
+https://www.zomato.com/,safe,Social Media,23,1,0
+https://github.com/,safe,Social Media,19,1,0
+https://www.jio.com/,safe,Government,20,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Streaming,42,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Government,27,0,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Streaming,47,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Payment,48,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Banking,49,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Banking,47,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Banking,40,0,1
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Social Media,52,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,E-commerce,43,1,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+http://bit.ly/3xF9zQp,phishing,Payment,21,0,0
+https://tatacliq.com/,safe,E-commerce,21,1,0
+https://www.icicibank.com/online-services,safe,E-commerce,41,1,0
+https://www.jio.com/,safe,Tech,20,1,0
+https://www.axisbank.com/,safe,Banking,25,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Streaming,61,0,0
+https://www.amazon.in/,safe,E-commerce,22,1,0
+https://www.onlinesbi.sbi/,safe,Streaming,26,1,0
+https://stackoverflow.com/,safe,Banking,26,1,0
+http://bit.ly/3xF9zQp,phishing,Tech Support,21,0,0
+https://www.irctc.co.in/nget/train-search,safe,Tech,41,1,0
+https://www.wikipedia.org/,safe,E-commerce,26,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Payment,47,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Social Media,61,0,0
+https://www.jio.com/,safe,Tech,20,1,0
+https://www.wikipedia.org/,safe,Government,26,1,0
+http://paypa1-secure.xyz/verify,phishing,Payment,31,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Banking,53,0,0
+https://tatacliq.com/,safe,E-commerce,21,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Social Media,57,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Social Media,49,0,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Streaming,47,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Tech Support,53,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Government,50,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Social Media,51,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Tech,42,1,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Government,47,0,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Social Media,47,0,0
+https://github.com/,safe,E-commerce,19,1,0
+http://160.118.156.33/bank/secure/verify,phishing,Tech Support,40,0,1
+https://www.jio.com/,safe,Streaming,20,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Social Media,27,0,0
+http://paypa1-secure.xyz/verify,phishing,Streaming,31,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Banking,51,0,0
+http://161.98.8.214/phishing/login,phishing,Tech Support,34,0,1
+https://www.jio.com/,safe,Banking,20,1,0
+http://161.98.8.214/phishing/login,phishing,E-commerce,34,0,1
+http://arnazon-deals.tk/offer/redeem,phishing,Banking,36,0,0
+https://www.nsdl.com/,safe,Government,21,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Banking,27,0,0
+https://www.onlinesbi.sbi/,safe,Streaming,26,1,0
+https://stackoverflow.com/,safe,Payment,26,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://www.icicibank.com/online-services,safe,Tech,41,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,E-commerce,56,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Streaming,40,0,1
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Streaming,51,0,0
+https://www.youtube.com/,safe,Tech,24,1,0
+https://www.youtube.com/,safe,Tech,24,1,0
+https://myaadhaar.uidai.gov.in/,safe,Streaming,31,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,E-commerce,47,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,E-commerce,55,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,E-commerce,53,0,0
+https://www.microsoft.com/en-in/,safe,Government,32,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Social Media,42,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Payment,39,0,0
+https://www.onlinesbi.sbi/,safe,Social Media,26,1,0
+http://bit.ly/3xF9zQp,phishing,Banking,21,0,0
+https://stackoverflow.com/,safe,Social Media,26,1,0
+https://www.apple.com/in/,safe,Tech,25,1,0
+https://www.nsdl.com/,safe,E-commerce,21,1,0
+https://www.irctc.co.in/nget/train-search,safe,Streaming,41,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Payment,42,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Tech Support,39,0,0
+https://www.wikipedia.org/,safe,Banking,26,1,0
+https://www.swiggy.com/,safe,Payment,23,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Tech,42,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Social Media,56,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Social Media,42,1,0
+https://tatacliq.com/,safe,Streaming,21,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Social Media,58,0,0
+https://www.onlinesbi.sbi/,safe,Social Media,26,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Social Media,49,0,0
+https://www.myntra.com/,safe,Social Media,23,1,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+https://www.axisbank.com/,safe,Social Media,25,1,0
+https://www.jio.com/,safe,Payment,20,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Social Media,39,0,0
+https://www.nsdl.com/,safe,Tech,21,1,0
+https://www.netflix.com/in/,safe,Payment,27,1,0
+http://secure-paypal-login.ga/account,phishing,Streaming,37,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Payment,42,1,0
+https://www.amazon.in/,safe,Social Media,22,1,0
+https://paytm.com/,safe,Streaming,18,1,0
+http://161.98.8.214/phishing/login,phishing,Tech Support,34,0,1
+https://www.kotak.com/,safe,Social Media,22,1,0
+https://www.kotak.com/,safe,Social Media,22,1,0
+https://www.swiggy.com/,safe,Tech,23,1,0
+https://www.google.com/,safe,Tech,23,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Payment,42,1,0
+https://www.google.com/,safe,Streaming,23,1,0
+https://www.kotak.com/,safe,Payment,22,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Banking,61,0,0
+https://www.zomato.com/,safe,Banking,23,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Tech Support,61,0,0
+https://github.com/,safe,Tech,19,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Social Media,50,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Streaming,47,0,0
+https://www.netflix.com/in/,safe,Government,27,1,0
+https://www.netflix.com/in/,safe,Tech,27,1,0
+https://github.com/,safe,Social Media,19,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Tech Support,51,0,0
+https://www.flipkart.com/,safe,Social Media,25,1,0
+https://www.zomato.com/,safe,E-commerce,23,1,0
+https://www.jio.com/,safe,Government,20,1,0
+https://www.paypal.com/in/home,safe,Tech,30,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Government,48,0,0
+https://www.onlinesbi.sbi/,safe,Tech,26,1,0
+https://www.swiggy.com/,safe,Payment,23,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Tech Support,39,0,0
+https://www.swiggy.com/,safe,Streaming,23,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Banking,49,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Banking,40,0,1
+http://160.118.156.33/bank/secure/verify,phishing,E-commerce,40,0,1
+http://secure-paypal-login.ga/account,phishing,E-commerce,37,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Social Media,58,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Tech Support,50,0,0
+http://bit.ly/3xF9zQp,phishing,Banking,21,0,0
+https://www.nsdl.com/,safe,Government,21,1,0
+https://www.wikipedia.org/,safe,Tech,26,1,0
+https://www.amazon.in/,safe,E-commerce,22,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://tatacliq.com/,safe,Banking,21,1,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Tech Support,55,0,0
+https://www.linkedin.com/,safe,Tech,25,1,0
+https://www.swiggy.com/,safe,E-commerce,23,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Social Media,53,0,0
+https://www.wikipedia.org/,safe,Streaming,26,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,E-commerce,61,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Payment,55,0,0
+https://www.youtube.com/,safe,E-commerce,24,1,0
+https://www.kotak.com/,safe,Tech,22,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Streaming,53,0,0
+https://paytm.com/,safe,E-commerce,18,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Banking,47,0,0
+https://www.swiggy.com/,safe,Social Media,23,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Social Media,56,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Government,42,1,0
+https://www.myntra.com/,safe,Payment,23,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Banking,38,0,0
+http://login-icici-bank.ml/verify/otp,phishing,Payment,37,0,0
+https://www.amazon.in/,safe,Banking,22,1,0
+https://www.irctc.co.in/nget/train-search,safe,Banking,41,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Payment,47,0,0
+https://www.irctc.co.in/nget/train-search,safe,Government,41,1,0
+https://www.youtube.com/,safe,Government,24,1,0
+https://www.linkedin.com/,safe,Banking,25,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Banking,38,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,E-commerce,56,0,0
+https://www.nsdl.com/,safe,Streaming,21,1,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Streaming,42,1,0
+https://www.sbi.co.in/web/personal-banking,safe,Social Media,42,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Social Media,38,0,0
+https://www.zomato.com/,safe,Tech,23,1,0
+http://secure-paypal-login.ga/account,phishing,Streaming,37,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Banking,42,1,0
+https://myaadhaar.uidai.gov.in/,safe,Payment,31,1,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://www.microsoft.com/en-in/,safe,E-commerce,32,1,0
+https://www.paypal.com/in/home,safe,Government,30,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,E-commerce,51,0,0
+http://g00gle-security.com/alert,phishing,Social Media,32,0,0
+https://www.paypal.com/in/home,safe,E-commerce,30,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Tech Support,58,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Banking,56,0,0
+https://www.google.com/,safe,Government,23,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Tech Support,50,0,0
+https://stackoverflow.com/,safe,Social Media,26,1,0
+https://github.com/,safe,Payment,19,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Payment,56,0,0
+http://paypa1-secure.xyz/verify,phishing,Banking,31,0,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Government,47,0,0
+https://www.apple.com/in/,safe,Government,25,1,0
+http://arnazon-deals.tk/offer/redeem,phishing,E-commerce,36,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Payment,42,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,E-commerce,51,0,0
+https://www.myntra.com/,safe,Payment,23,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Government,49,0,0
+https://www.youtube.com/,safe,Social Media,24,1,0
+https://www.apple.com/in/,safe,Payment,25,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Government,61,0,0
+https://www.airtel.in/,safe,Streaming,22,1,0
+https://myaadhaar.uidai.gov.in/,safe,Streaming,31,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Government,61,0,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Social Media,47,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Tech Support,61,0,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Social Media,52,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Payment,42,1,0
+https://www.kotak.com/,safe,E-commerce,22,1,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Government,56,0,0
+https://www.onlinesbi.sbi/,safe,Banking,26,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Government,43,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Banking,52,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Streaming,61,0,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://www.icicibank.com/online-services,safe,Social Media,41,1,0
+https://www.linkedin.com/,safe,Banking,25,1,0
+http://login-icici-bank.ml/verify/otp,phishing,Social Media,37,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Tech Support,40,0,1
+http://google-account-verify.ga/security/alert?code=7821,phishing,Social Media,56,0,0
+https://www.myntra.com/,safe,Government,23,1,0
+https://www.swiggy.com/,safe,Government,23,1,0
+https://www.myntra.com/,safe,Banking,23,1,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Government,49,0,0
+https://www.myntra.com/,safe,Tech,23,1,0
+http://paypa1-secure.xyz/verify,phishing,Streaming,31,0,0
+https://www.wikipedia.org/,safe,Payment,26,1,0
+https://www.irctc.co.in/nget/train-search,safe,Banking,41,1,0
+https://www.flipkart.com/,safe,Social Media,25,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+https://www.amazon.in/,safe,E-commerce,22,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+https://myaadhaar.uidai.gov.in/,safe,Social Media,31,1,0
+http://secure-paypal-login.ga/account,phishing,Payment,37,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Banking,40,0,1
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Government,61,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Payment,49,0,0
+https://www.wikipedia.org/,safe,Tech,26,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Payment,52,0,0
+https://www.netflix.com/in/,safe,E-commerce,27,1,0
+http://tinyurl.com/y8kqjwz4,phishing,Social Media,27,0,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,E-commerce,53,0,0
+http://160.118.156.33/bank/secure/verify,phishing,Social Media,40,0,1
+https://www.icicibank.com/online-services,safe,Streaming,41,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,E-commerce,42,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Streaming,52,0,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+https://www.onlinesbi.sbi/,safe,Government,26,1,0
+https://www.myntra.com/,safe,Payment,23,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,E-commerce,57,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Banking,42,1,0
+https://github.com/,safe,E-commerce,19,1,0
+http://sbi-online-secure.digital/login,phishing,Tech Support,38,0,0
+https://paytm.com/,safe,Government,18,1,0
+https://www.wikipedia.org/,safe,E-commerce,26,1,0
+http://sbi-online-secure.digital/login,phishing,E-commerce,38,0,0
+http://161.98.8.214/phishing/login,phishing,Streaming,34,0,1
+http://icici-bank-kyc.tk/update/mobile?ref=notify,phishing,Government,49,0,0
+https://www.axisbank.com/,safe,Social Media,25,1,0
+https://www.myntra.com/,safe,Tech,23,1,0
+https://www.flipkart.com/,safe,Streaming,25,1,0
+https://www.flipkart.com/,safe,Tech,25,1,0
+https://www.axisbank.com/,safe,Streaming,25,1,0
+https://www.nsdl.com/,safe,Government,21,1,0
+https://www.zomato.com/,safe,Tech,23,1,0
+http://g00gle-security.com/alert,phishing,Streaming,32,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Government,56,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Tech Support,49,0,0
+https://www.linkedin.com/,safe,Streaming,25,1,0
+https://www.sbi.co.in/web/personal-banking,safe,E-commerce,42,1,0
+https://www.paypal.com/in/home,safe,Government,30,1,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Social Media,43,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+https://www.axisbank.com/,safe,Payment,25,1,0
+https://www.airtel.in/,safe,Banking,22,1,0
+http://apple-id-locked.top/unlock/account?step=verify,phishing,Social Media,53,0,0
+https://paytm.com/,safe,Payment,18,1,0
+https://www.youtube.com/,safe,Social Media,24,1,0
+https://www.kotak.com/,safe,Tech,22,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Streaming,47,0,0
+https://www.axisbank.com/,safe,Banking,25,1,0
+https://www.jio.com/,safe,Banking,20,1,0
+https://www.swiggy.com/,safe,E-commerce,23,1,0
+https://www.netflix.com/in/,safe,Government,27,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Banking,42,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Social Media,52,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Payment,58,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Streaming,49,0,0
+https://www.irctc.co.in/nget/train-search,safe,Government,41,1,0
+http://sbi-online-secure.digital/login,phishing,Tech Support,38,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Tech Support,56,0,0
+https://www.google.com/,safe,Streaming,23,1,0
+https://www.kotak.com/,safe,E-commerce,22,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Social Media,52,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Government,57,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Tech Support,57,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Streaming,51,0,0
+http://login-icici-bank.ml/verify/otp,phishing,Payment,37,0,0
+http://sbi-online-secure.digital/login,phishing,Streaming,38,0,0
+https://www.kotak.com/,safe,E-commerce,22,1,0
+http://sbi-online-secure.digital/login,phishing,Social Media,38,0,0
+https://www.irctc.co.in/nget/train-search,safe,E-commerce,41,1,0
+https://www.amazon.in/,safe,Social Media,22,1,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Payment,55,0,0
+https://www.paypal.com/in/home,safe,Payment,30,1,0
+https://github.com/,safe,Payment,19,1,0
+https://www.nsdl.com/,safe,Banking,21,1,0
+https://www.linkedin.com/,safe,Tech,25,1,0
+http://micros0ft-support.cf/ticket/open,phishing,Social Media,39,0,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Government,38,0,0
+http://sbi-online-secure.digital/login,phishing,Government,38,0,0
+https://www.flipkart.com/,safe,Social Media,25,1,0
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,Payment,52,0,0
+https://www.onlinesbi.sbi/,safe,Streaming,26,1,0
+https://www.flipkart.com/,safe,E-commerce,25,1,0
+https://www.irctc.co.in/nget/train-search,safe,E-commerce,41,1,0
+https://tatacliq.com/,safe,Government,21,1,0
+http://g00gle-security.com/alert,phishing,Payment,32,0,0
+https://paytm.com/,safe,Streaming,18,1,0
+https://www.kotak.com/,safe,Tech,22,1,0
+http://uidai-aadhaar-lock.top/unlock?uid=secure,phishing,Payment,47,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,E-commerce,43,1,0
+https://www.paypal.com/in/home,safe,Streaming,30,1,0
+https://www.flipkart.com/,safe,E-commerce,25,1,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Banking,51,0,0
+https://www.apple.com/in/,safe,Government,25,1,0
+https://www.swiggy.com/,safe,E-commerce,23,1,0
+https://tatacliq.com/,safe,Payment,21,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Banking,48,0,0
+http://tinyurl.com/y8kqjwz4,phishing,E-commerce,27,0,0
+https://unifiedportal-mem.epfindia.gov.in/,safe,Banking,42,1,0
+https://www.flipkart.com/,safe,Social Media,25,1,0
+https://www.kotak.com/,safe,Banking,22,1,0
+https://www.amazon.in/,safe,Streaming,22,1,0
+https://www.google.com/,safe,Social Media,23,1,0
+https://www.microsoft.com/en-in/,safe,Streaming,32,1,0
+https://www.irctc.co.in/nget/train-search,safe,Banking,41,1,0
+https://www.axisbank.com/,safe,Tech,25,1,0
+https://www.amazon.in/,safe,Government,22,1,0
+https://www.zomato.com/,safe,Banking,23,1,0
+https://www.nsdl.com/,safe,Social Media,21,1,0
+https://www.jio.com/,safe,Banking,20,1,0
+https://www.irctc.co.in/nget/train-search,safe,Government,41,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Streaming,57,0,0
+https://www.flipkart.com/,safe,Social Media,25,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Social Media,38,0,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Tech Support,61,0,0
+https://tatacliq.com/,safe,Government,21,1,0
+https://www.irctc.co.in/nget/train-search,safe,Payment,41,1,0
+https://www.jio.com/,safe,Government,20,1,0
+https://www.netflix.com/in/,safe,Banking,27,1,0
+https://www.airtel.in/,safe,Streaming,22,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Social Media,54,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,Banking,56,0,0
+https://www.nsdl.com/,safe,E-commerce,21,1,0
+http://sbi-online-secure.digital/login,phishing,Banking,38,0,0
+https://www.sbi.co.in/web/personal-banking,safe,Social Media,42,1,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Social Media,57,0,0
+http://amazon-order-cancel.ml/order/refund?id=38821,phishing,Tech Support,51,0,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Tech Support,48,0,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Tech Support,56,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Payment,58,0,0
+https://www.google.com/,safe,Streaming,23,1,0
+https://www.zomato.com/,safe,Payment,23,1,0
+http://flipkart-offer-claim.cf/deal/redeem?coupon=WIN500,phishing,Banking,56,0,0
+https://www.linkedin.com/,safe,Streaming,25,1,0
+http://bit.ly/3xF9zQp,phishing,E-commerce,21,0,0
+http://google-account-verify.ga/security/alert?code=7821,phishing,E-commerce,56,0,0
+https://stackoverflow.com/,safe,Payment,26,1,0
+https://tatacliq.com/,safe,E-commerce,21,1,0
+https://www.netflix.com/in/,safe,Banking,27,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Social Media,47,0,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+http://paypa1-secure.xyz/verify,phishing,Government,31,0,0
+https://stackoverflow.com/,safe,E-commerce,26,1,0
+https://www.netflix.com/in/,safe,Tech,27,1,0
+https://tatacliq.com/,safe,Streaming,21,1,0
+https://www.irctc.co.in/nget/train-search,safe,Social Media,41,1,0
+https://tatacliq.com/,safe,Payment,21,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Banking,48,0,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Payment,54,0,0
+https://paytm.com/,safe,Tech,18,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Government,47,0,0
+http://sbi-netbanking-secure.digital/login/auth,phishing,Banking,47,0,0
+https://www.amazon.in/,safe,Social Media,22,1,0
+http://160.118.156.33/bank/secure/verify,phishing,E-commerce,40,0,1
+http://axisbank-login-verify.ga/auth?redirect=secure,phishing,E-commerce,52,0,0
+https://www.incometax.gov.in/iec/foportal/,safe,Banking,42,1,0
+http://bit.ly/3xF9zQp,phishing,E-commerce,21,0,0
+https://www.youtube.com/,safe,Streaming,24,1,0
+https://www.onlinesbi.sbi/,safe,Streaming,26,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,Government,58,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,Social Media,55,0,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,E-commerce,50,0,0
+https://www.microsoft.com/en-in/,safe,Streaming,32,1,0
+https://github.com/,safe,Tech,19,1,0
+https://www.airtel.in/,safe,E-commerce,22,1,0
+http://hdfc-bank-secure-login.xyz/auth,phishing,Streaming,38,0,0
+https://www.netflix.com/in/,safe,Social Media,27,1,0
+https://www.kotak.com/,safe,Tech,22,1,0
+https://www.apple.com/in/,safe,E-commerce,25,1,0
+https://www.netflix.com/in/,safe,Payment,27,1,0
+https://github.com/,safe,Banking,19,1,0
+https://www.myntra.com/,safe,Streaming,23,1,0
+https://github.com/,safe,Streaming,19,1,0
+https://stackoverflow.com/,safe,E-commerce,26,1,0
+https://www.axisbank.com/,safe,Social Media,25,1,0
+https://www.wikipedia.org/,safe,Payment,26,1,0
+http://bit.ly/3xF9zQp,phishing,Banking,21,0,0
+http://microsoft-support-1800.pw/windows/alert?ticket=990,phishing,Government,57,0,0
+http://paypa1-secure.xyz/verify,phishing,Tech Support,31,0,0
+https://www.amazon.in/,safe,Streaming,22,1,0
+http://irctc-ticket-cancel.pw/refund?pnr=random,phishing,Tech Support,47,0,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,E-commerce,55,0,0
+https://www.airtel.in/,safe,Payment,22,1,0
+http://hdfc-account-block.ml/unblock?ref=sms_alert,phishing,Payment,50,0,0
+https://www.irctc.co.in/nget/train-search,safe,Payment,41,1,0
+http://income-tax-refund2024.ml/claim?pan=verify,phishing,Payment,48,0,0
+http://secure-paypal-login.ga/account,phishing,Social Media,37,0,0
+https://www.kotak.com/,safe,E-commerce,22,1,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,Tech Support,54,0,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Tech Support,61,0,0
+https://myaadhaar.uidai.gov.in/,safe,E-commerce,31,1,0
+https://www.microsoft.com/en-in/,safe,Social Media,32,1,0
+https://www.youtube.com/,safe,Streaming,24,1,0
+https://github.com/,safe,E-commerce,19,1,0
+https://www.flipkart.com/,safe,Banking,25,1,0
+http://onlinesbi.digital/auth/login?redirect=true&session=new,phishing,Social Media,61,0,0
+http://161.98.8.214/phishing/login,phishing,Banking,34,0,1
+https://tatacliq.com/,safe,Social Media,21,1,0
+https://www.linkedin.com/,safe,Social Media,25,1,0
+http://paypa1-secure.xyz/verify,phishing,E-commerce,31,0,0
+https://netbanking.hdfcbank.com/netbanking/,safe,Banking,43,1,0
+https://www.airtel.in/,safe,E-commerce,22,1,0
+https://www.irctc.co.in/nget/train-search,safe,Streaming,41,1,0
+https://www.incometax.gov.in/iec/foportal/,safe,Tech,42,1,0
+http://paypa1-secure.xyz/verify,phishing,Streaming,31,0,0
+https://www.wikipedia.org/,safe,Streaming,26,1,0
+http://netflx-billing.xyz/update/payment?session=expire,phishing,E-commerce,55,0,0
+http://epf-withdrawal-portal.cf/claim?uan=pending,phishing,Tech Support,49,0,0
+http://paytm-kyc-expired.tk/update/now?mobile=complete,phishing,E-commerce,54,0,0
+https://www.onlinesbi.sbi/,safe,Government,26,1,0
+https://www.jio.com/,safe,Government,20,1,0
+https://www.onlinesbi.sbi/,safe,Payment,26,1,0
+http://hdfcbank-secure-update.xyz/verify/account?token=abc123,phishing,Government,61,0,0
+https://www.swiggy.com/,safe,Banking,23,1,0
+https://www.airtel.in/,safe,Government,22,1,0
+https://github.com/,safe,Tech,19,1,0
+https://www.icicibank.com/online-services,safe,Government,41,1,0
+https://www.nsdl.com/,safe,Payment,21,1,0
+http://paypal-secure-login.cf/account/suspended?verify=now,phishing,E-commerce,58,0,0

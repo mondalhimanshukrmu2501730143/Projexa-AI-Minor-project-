@@ -1,0 +1,801 @@
+subject,sender,url,has_urgency_word,has_suspicious_sender,url_has_https,url_has_ip,url_length,suspicious_tld,brand_name_in_url,num_links,has_attachment,label
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.facebook.com/,0,0,1,0,25,0,0,3,0,safe
+Amazon: Your order has been shipped,no_reply@email.apple.com,https://www.github.com/,0,0,1,0,23,0,0,3,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,deals@flipkart-offer.cf,onlinesbi.digital,1,1,0,0,17,1,1,3,1,phishing
+LinkedIn: You have 3 new connection requests,account-security-noreply@accountprotection.microsoft.com,https://www.kotak.com/,1,0,1,0,22,0,0,2,1,safe
+HDFC Bank: Your credit card bill is generated,account-security-noreply@accountprotection.microsoft.com,https://www.tatacliq.com/,1,0,1,0,25,0,0,1,0,safe
+PayPal: You sent a payment,account-security-noreply@accountprotection.microsoft.com,https://www.myntra.com/,1,0,1,0,23,0,0,2,0,safe
+GitHub: Security advisory for your repository,info@netflix.com,https://www.microsoft.com/,1,0,1,0,26,0,0,1,0,safe
+Microsoft 365: Your subscription renewed,noreply@flipkart.com,https://www.netflix.com/,0,0,1,0,24,0,0,3,1,safe
+PayPal: You sent a payment,info@netflix.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,2,0,safe
+Your Paytm wallet is blocked,support@microsoft-help.pw,amazon-order-verify.ml,1,1,0,0,22,1,1,5,0,phishing
+GitHub: Security advisory for your repository,shipment-tracking@amazon.in,https://www.tatacliq.com/,0,0,1,0,25,0,0,2,1,safe
+ICICI: Your credit card is blocked,support@microsoft-help.pw,epf-claim-update.cf,1,1,0,0,19,1,1,3,1,phishing
+Amazon Order Cancelled — Click to verify,alert@hdfcbank-update.xyz,amazon-order-verify.ml,1,1,0,1,22,1,1,3,1,phishing
+Amazon: Your order has been shipped,info@netflix.com,https://www.nsdl.com/,0,0,1,0,21,0,0,3,1,safe
+ICICI: Your credit card is blocked,support@microsoft-help.pw,paypal-secure-login.cf,1,1,0,0,22,1,1,5,0,phishing
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.stackoverflow.com/,0,0,1,0,30,0,0,1,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,service@paypal.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,0,safe
+Zomato: Your order is on the way!,info@netflix.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,3,1,safe
+Your SBI account statement is ready,no-reply@accounts.google.com,https://www.google.com/,0,0,1,0,23,0,0,1,0,safe
+Microsoft 365: Your subscription renewed,no_reply@email.apple.com,https://www.zomato.com/,1,0,1,0,23,0,0,2,0,safe
+Google: Your monthly Google One summary,shipment-tracking@amazon.in,https://www.reddit.com/,0,0,1,0,23,0,0,2,0,safe
+ICICI: Your credit card is blocked,support@microsoft-help.pw,paytm-kyc-update.tk,1,1,0,0,19,1,1,1,0,phishing
+Google: Your monthly Google One summary,noreply@flipkart.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,2,1,safe
+Netflix: New shows added this month,no-reply@accounts.google.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,3,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,billing@apple-id.top,icici-secure-banking.ga,1,1,0,0,23,1,1,5,0,phishing
+Your Paytm wallet is blocked,billing@apple-id.top,login-flipkart-secure.cf,1,1,0,0,24,1,1,3,1,phishing
+Your Paytm wallet is blocked,alert@hdfcbank-update.xyz,amazon-order-verify.ml,1,1,0,1,22,1,1,1,1,phishing
+Google: Sign-in attempt from unknown device,service@paypal-secure.cf,google-verify-now.ga,1,1,0,0,20,1,1,5,0,phishing
+Netflix: New shows added this month,noreply@flipkart.com,https://www.kotak.com/,1,0,1,0,22,0,0,1,0,safe
+URGENT: Verify your HDFC account now,billing@apple-id.top,login-flipkart-secure.cf,1,1,0,0,24,1,1,1,0,phishing
+HDFC Bank: Your credit card bill is generated,noreply@flipkart.com,https://www.reddit.com/,1,0,1,0,23,0,0,1,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,alert@hdfcbank-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,1,phishing
+Amazon: Your order has been shipped,no-reply@accounts.google.com,https://www.amazon.com/,0,0,1,0,23,0,0,1,0,safe
+Income Tax: Your ITR has been processed,service@paypal.com,https://www.jio.com/,0,0,1,0,20,0,0,2,1,safe
+Your SBI account statement is ready,alerts@onlinesbi.sbi,https://www.netflix.com/,0,0,1,0,24,0,0,1,1,safe
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,axisbank-login-verify.xyz,1,1,0,0,25,1,1,5,1,phishing
+PayPal: Unusual login detected,noreply@sbi-secure.digital,epf-claim-update.cf,1,1,0,0,19,1,1,3,0,phishing
+Your Netflix subscription has expired,alert@hdfcbank-update.xyz,google-verify-now.ga,1,1,0,1,20,1,1,5,1,phishing
+Flipkart: Your order is out for delivery,noreply@flipkart.com,https://www.paypal.com/,0,0,1,0,23,0,0,2,1,safe
+Zomato: Your order is on the way!,noreply@hdfcbank.com,https://www.myntra.com/,0,0,1,0,23,0,0,1,1,safe
+Your Netflix subscription has expired,alert@hdfcbank-update.xyz,sbi-net-banking.digital,1,1,0,0,23,1,1,5,1,phishing
+Income Tax: Your ITR has been processed,noreply@icicibank.com,https://www.axisbank.com/,0,0,1,0,25,0,0,3,1,safe
+Flipkart: Your order is out for delivery,noreply@hdfcbank.com,https://www.swiggy.com/,0,0,1,0,23,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,noreply@hdfcbank.com,https://www.incometax.gov.in/,0,0,1,0,29,0,0,3,0,safe
+PayPal: Unusual login detected,billing@apple-id.top,hdfc-account-blocked.ml,1,1,0,1,23,1,1,2,0,phishing
+EPFO: Monthly PF contribution credited,account-security-noreply@accountprotection.microsoft.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,account-security-noreply@accountprotection.microsoft.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,1,1,safe
+UIDAI: Update your Aadhaar mobile number,service@paypal-secure.cf,irctc-booking-confirm.tk,1,1,0,1,24,1,1,4,0,phishing
+Paytm: Transaction successful ₹250,noreply@flipkart.com,https://www.axisbank.com/,0,0,1,0,25,0,0,1,0,safe
+UIDAI: Update your Aadhaar mobile number,billing@apple-id.top,sbi-net-banking.digital,1,1,0,0,23,1,1,2,1,phishing
+Microsoft: Your account will be deleted in 24 hours,service@paypal-secure.cf,axisbank-login-verify.xyz,1,1,0,0,25,1,1,5,1,phishing
+Google: Sign-in attempt from unknown device,orders@amazon-verify.ml,epf-claim-update.cf,1,1,0,0,19,1,1,4,0,phishing
+Your SBI account statement is ready,noreply@icicibank.com,https://www.netflix.com/,1,0,1,0,24,0,0,3,1,safe
+Income Tax: Your ITR has been processed,no-reply@accounts.google.com,https://www.stackoverflow.com/,0,0,1,0,30,0,0,2,1,safe
+Your SBI account statement is ready,noreply@icicibank.com,https://www.nsdl.com/,1,0,1,0,21,0,0,2,1,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",info@netflx-update.xyz,icici-bank-update.tk,1,1,0,0,20,1,1,1,1,phishing
+GitHub: Security advisory for your repository,account-security-noreply@accountprotection.microsoft.com,https://www.stackoverflow.com/,1,0,1,0,30,0,0,2,1,safe
+Your SBI account statement is ready,noreply@icicibank.com,https://www.instagram.com/,0,0,1,0,26,0,0,1,0,safe
+EPFO Alert: KYC verification required,billing@apple-id.top,hdfcbank-secure.xyz,1,1,0,0,19,1,1,1,1,phishing
+Google: Sign-in attempt from unknown device,no-reply@google-alerts.ga,hdfc-account-blocked.ml,1,1,0,0,23,1,1,5,1,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",billing@apple-id.top,netflx-account.xyz,1,1,0,0,18,1,1,3,1,phishing
+LinkedIn: You have 3 new connection requests,service@paypal.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,3,1,safe
+Zomato: Your order is on the way!,noreply@flipkart.com,https://www.epfindia.gov.in/,1,0,1,0,28,0,0,1,1,safe
+Amazon Order Cancelled — Click to verify,noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,0,26,1,1,1,1,phishing
+URGENT: Verify your HDFC account now,orders@amazon-verify.ml,sbi-net-banking.digital,1,1,0,0,23,1,1,4,1,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",service@paypal-secure.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,4,0,phishing
+ICICI: Your credit card is blocked,service@paypal-secure.cf,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,5,0,phishing
+Your Paytm wallet is blocked,noreply@sbi-secure.digital,paypal-secure-login.cf,1,1,0,0,22,1,1,3,0,phishing
+EPFO Alert: KYC verification required,support@microsoft-help.pw,epf-claim-update.cf,1,1,0,0,19,1,1,3,1,phishing
+Google: Your monthly Google One summary,alerts@onlinesbi.sbi,https://www.youtube.com/,0,0,1,0,24,0,0,3,0,safe
+Google: Your monthly Google One summary,info@netflix.com,https://www.flipkart.com/,0,0,1,0,25,0,0,3,0,safe
+Amazon Order Cancelled — Click to verify,alert@hdfcbank-update.xyz,hdfcbank-secure.xyz,1,1,0,0,19,1,1,2,1,phishing
+Microsoft: Your account will be deleted in 24 hours,orders@amazon-verify.ml,epf-claim-update.cf,1,1,0,0,19,1,1,4,0,phishing
+Axis Bank: Transaction declined — Verify now,orders@amazon-verify.ml,irctc-booking-confirm.tk,1,1,0,1,24,1,1,4,1,phishing
+Zomato: Your order is on the way!,noreply@icicibank.com,https://www.twitter.com/,0,0,1,0,24,0,0,2,1,safe
+Microsoft 365: Your subscription renewed,info@netflix.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,3,0,safe
+Google: Your monthly Google One summary,info@netflix.com,https://www.irctc.co.in/,0,0,1,0,24,0,0,1,1,safe
+PayPal: You sent a payment,noreply@flipkart.com,https://www.nsdl.com/,0,0,1,0,21,0,0,1,1,safe
+EPFO: Monthly PF contribution credited,shipment-tracking@amazon.in,https://www.github.com/,0,0,1,0,23,0,0,2,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,deals@flipkart-offer.cf,netflx-account.xyz,1,1,0,1,18,1,1,1,1,phishing
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,sbi-net-banking.digital,1,1,0,0,23,1,1,2,0,phishing
+"Income Tax Refund ₹8,200 — Claim Now",orders@amazon-verify.ml,amazon-order-verify.ml,1,1,0,1,22,1,1,4,1,phishing
+Zomato: Your order is on the way!,noreply@hdfcbank.com,https://www.nsdl.com/,0,0,1,0,21,0,0,1,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,service@paypal.com,https://www.apple.com/,0,0,1,0,22,0,0,1,1,safe
+Flipkart: Your order is out for delivery,noreply@hdfcbank.com,https://www.reddit.com/,1,0,1,0,23,0,0,3,0,safe
+Zomato: Your order is on the way!,noreply@hdfcbank.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,0,safe
+PayPal: Unusual login detected,no-reply@google-alerts.ga,axisbank-login-verify.xyz,1,1,0,0,25,1,1,1,1,phishing
+GitHub: Security advisory for your repository,no_reply@email.apple.com,https://www.linkedin.com/,0,0,1,0,25,0,0,2,0,safe
+GitHub: Security advisory for your repository,noreply@flipkart.com,https://www.tatacliq.com/,1,0,1,0,25,0,0,2,1,safe
+Amazon: Your order has been shipped,noreply@icicibank.com,https://www.microsoft.com/,0,0,1,0,26,0,0,1,1,safe
+Flipkart: Your order is out for delivery,service@paypal.com,https://www.netflix.com/,1,0,1,0,24,0,0,3,0,safe
+Axis Bank: Transaction declined — Verify now,alert@hdfcbank-update.xyz,netflx-account.xyz,1,1,0,0,18,1,1,5,1,phishing
+Microsoft: Your account will be deleted in 24 hours,noreply@sbi-secure.digital,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,4,1,phishing
+UIDAI: Update your Aadhaar mobile number,service@paypal-secure.cf,hdfc-account-blocked.ml,1,1,0,1,23,1,1,1,0,phishing
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.flipkart.com/,1,0,1,0,25,0,0,1,0,safe
+Income Tax: Your ITR has been processed,noreply@flipkart.com,https://www.apple.com/,1,0,1,0,22,0,0,1,0,safe
+Microsoft: Your account will be deleted in 24 hours,support@microsoft-help.pw,paytm-kyc-update.tk,1,1,0,1,19,1,1,3,0,phishing
+Zomato: Your order is on the way!,alerts@onlinesbi.sbi,https://www.amazon.com/,0,0,1,0,23,0,0,2,1,safe
+UIDAI: Update your Aadhaar mobile number,noreply@sbi-secure.digital,icici-bank-update.tk,1,1,0,0,20,1,1,3,0,phishing
+Google: Sign-in attempt from unknown device,alert@hdfcbank-update.xyz,hdfc-account-blocked.ml,1,1,0,0,23,1,1,1,1,phishing
+Google: Your monthly Google One summary,no_reply@email.apple.com,https://www.kotak.com/,1,0,1,0,22,0,0,3,1,safe
+Your Paytm wallet is blocked,billing@apple-id.top,epf-claim-update.cf,1,1,0,1,19,1,1,1,0,phishing
+Microsoft: Your account will be deleted in 24 hours,deals@flipkart-offer.cf,paypal-secure-login.cf,1,1,0,0,22,1,1,3,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,account-security-noreply@accountprotection.microsoft.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,2,1,safe
+Paytm: Transaction successful ₹250,info@netflix.com,https://www.microsoft.com/,0,0,1,0,26,0,0,1,1,safe
+Your Paytm wallet is blocked,billing@apple-id.top,login-flipkart-secure.cf,1,1,0,0,24,1,1,5,1,phishing
+Income Tax: Your ITR has been processed,service@paypal.com,https://www.linkedin.com/,0,0,1,0,25,0,0,1,0,safe
+Axis Bank: Transaction declined — Verify now,no-reply@google-alerts.ga,icici-secure-banking.ga,1,1,0,0,23,1,1,2,1,phishing
+Your Netflix subscription has expired,deals@flipkart-offer.cf,sbi-net-banking.digital,1,1,0,0,23,1,1,2,1,phishing
+PayPal: Unusual login detected,support@microsoft-help.pw,hdfc-account-blocked.ml,1,1,0,0,23,1,1,3,1,phishing
+PayPal: You sent a payment,account-security-noreply@accountprotection.microsoft.com,https://www.paytm.com/,0,0,1,0,22,0,0,1,0,safe
+EPFO Alert: KYC verification required,deals@flipkart-offer.cf,sbi-net-banking.digital,1,1,0,1,23,1,1,4,1,phishing
+EPFO Alert: KYC verification required,alert@hdfcbank-update.xyz,paypal-secure-login.cf,1,1,0,1,22,1,1,1,1,phishing
+Microsoft 365: Your subscription renewed,service@paypal.com,https://www.airtel.in/,0,0,1,0,22,0,0,2,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.reddit.com/,1,0,1,0,23,0,0,3,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",info@netflx-update.xyz,apple-id-suspended.top,1,1,0,0,22,1,1,3,0,phishing
+Axis Bank: Transaction declined — Verify now,service@paypal-secure.cf,epf-claim-update.cf,1,1,0,1,19,1,1,5,1,phishing
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.wikipedia.org/,1,0,1,0,26,0,0,3,1,safe
+PayPal: You sent a payment,account-security-noreply@accountprotection.microsoft.com,https://www.instagram.com/,0,0,1,0,26,0,0,3,1,safe
+EPFO Alert: KYC verification required,support@icici-bank.tk,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,3,1,phishing
+PayPal: You sent a payment,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,3,1,safe
+Google: Your monthly Google One summary,alerts@onlinesbi.sbi,https://www.amazon.com/,0,0,1,0,23,0,0,3,1,safe
+Flipkart: Your order is out for delivery,noreply@flipkart.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,1,safe
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.kotak.com/,1,0,1,0,22,0,0,3,0,safe
+Google: Your monthly Google One summary,noreply@flipkart.com,https://www.google.com/,1,0,1,0,23,0,0,2,1,safe
+Microsoft: Your account will be deleted in 24 hours,alert@hdfcbank-update.xyz,hdfcbank-secure.xyz,1,1,0,1,19,1,1,1,0,phishing
+Zomato: Your order is on the way!,alerts@onlinesbi.sbi,https://www.nsdl.com/,0,0,1,0,21,0,0,1,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",alert@hdfcbank-update.xyz,login-flipkart-secure.cf,1,1,0,1,24,1,1,1,1,phishing
+Microsoft 365: Your subscription renewed,noreply@hdfcbank.com,https://www.myntra.com/,0,0,1,0,23,0,0,2,0,safe
+HDFC Bank: Your credit card bill is generated,info@netflix.com,https://www.twitter.com/,1,0,1,0,24,0,0,2,0,safe
+Microsoft 365: Your subscription renewed,info@netflix.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,2,1,safe
+Your SBI account has been suspended,orders@amazon-verify.ml,epf-claim-update.cf,1,1,0,1,19,1,1,4,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,info@netflx-update.xyz,google-verify-now.ga,1,1,0,1,20,1,1,3,0,phishing
+Your SBI account statement is ready,noreply@hdfcbank.com,https://www.swiggy.com/,0,0,1,0,23,0,0,2,1,safe
+Netflix: New shows added this month,noreply@hdfcbank.com,https://www.paypal.com/,0,0,1,0,23,0,0,1,1,safe
+Paytm: Transaction successful ₹250,account-security-noreply@accountprotection.microsoft.com,https://www.axisbank.com/,0,0,1,0,25,0,0,2,1,safe
+Your SBI account has been suspended,service@paypal-secure.cf,google-verify-now.ga,1,1,0,1,20,1,1,4,1,phishing
+Zomato: Your order is on the way!,shipment-tracking@amazon.in,https://www.youtube.com/,1,0,1,0,24,0,0,3,0,safe
+ICICI: Your credit card is blocked,support@microsoft-help.pw,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+Google: Your monthly Google One summary,noreply@hdfcbank.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,2,1,safe
+Zomato: Your order is on the way!,noreply@hdfcbank.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,1,1,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,1,26,1,1,3,0,phishing
+GitHub: Security advisory for your repository,no_reply@email.apple.com,https://www.kotak.com/,1,0,1,0,22,0,0,2,1,safe
+EPFO: Monthly PF contribution credited,service@paypal.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,3,0,safe
+EPFO Alert: KYC verification required,info@netflx-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,1,0,phishing
+Microsoft 365: Your subscription renewed,no_reply@email.apple.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,0,safe
+Your Netflix subscription has expired,support@icici-bank.tk,apple-id-suspended.top,1,1,0,0,22,1,1,4,1,phishing
+EPFO: Monthly PF contribution credited,noreply@flipkart.com,https://www.axisbank.com/,1,0,1,0,25,0,0,2,0,safe
+Amazon Order Cancelled — Click to verify,no-reply@google-alerts.ga,income-tax-refund-portal.ml,1,1,0,1,27,1,1,2,1,phishing
+Netflix: New shows added this month,noreply@hdfcbank.com,https://www.icicibank.com/,0,0,1,0,26,0,0,1,0,safe
+URGENT: Verify your HDFC account now,no-reply@google-alerts.ga,hdfc-account-blocked.ml,1,1,0,0,23,1,1,1,0,phishing
+Your Paytm wallet is blocked,info@netflx-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,0,phishing
+UIDAI: Update your Aadhaar mobile number,alert@hdfcbank-update.xyz,microsoft-support-alert.pw,1,1,0,0,26,1,1,1,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,alerts@onlinesbi.sbi,https://www.stackoverflow.com/,0,0,1,0,30,0,0,2,1,safe
+Microsoft 365: Your subscription renewed,account-security-noreply@accountprotection.microsoft.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,noreply@hdfcbank.com,https://www.stackoverflow.com/,0,0,1,0,30,0,0,1,1,safe
+GitHub: Security advisory for your repository,info@netflix.com,https://www.myntra.com/,1,0,1,0,23,0,0,3,1,safe
+EPFO: Monthly PF contribution credited,noreply@flipkart.com,https://www.netflix.com/,1,0,1,0,24,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,noreply@flipkart.com,https://www.instagram.com/,1,0,1,0,26,0,0,3,1,safe
+UIDAI: Update your Aadhaar mobile number,info@netflx-update.xyz,paypal-secure-login.cf,1,1,0,0,22,1,1,5,0,phishing
+Amazon: Your order has been shipped,no-reply@accounts.google.com,https://www.flipkart.com/,0,0,1,0,25,0,0,1,1,safe
+EPFO Alert: KYC verification required,alert@hdfcbank-update.xyz,paypal-secure-login.cf,1,1,0,1,22,1,1,2,1,phishing
+PayPal: Unusual login detected,orders@amazon-verify.ml,netflx-account.xyz,1,1,0,1,18,1,1,4,1,phishing
+Google: Your monthly Google One summary,noreply@icicibank.com,https://www.youtube.com/,1,0,1,0,24,0,0,3,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,0,26,1,1,5,1,phishing
+HDFC Bank: Your credit card bill is generated,no_reply@email.apple.com,https://www.onlinesbi.sbi/,0,0,1,0,26,0,0,3,0,safe
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,1,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,no-reply@google-alerts.ga,hdfc-account-blocked.ml,1,1,0,1,23,1,1,2,1,phishing
+Netflix: New shows added this month,alerts@onlinesbi.sbi,https://www.bsnl.co.in/,1,0,1,0,23,0,0,3,0,safe
+EPFO Alert: KYC verification required,support@microsoft-help.pw,hdfc-account-blocked.ml,1,1,0,1,23,1,1,5,1,phishing
+Income Tax: Your ITR has been processed,noreply@hdfcbank.com,https://www.kotak.com/,0,0,1,0,22,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no_reply@email.apple.com,https://www.paypal.com/,0,0,1,0,23,0,0,2,1,safe
+Google: Sign-in attempt from unknown device,service@paypal-secure.cf,uidai-update-mobile.online,1,1,0,0,26,1,1,5,1,phishing
+PayPal: You sent a payment,noreply@icicibank.com,https://www.instagram.com/,1,0,1,0,26,0,0,2,1,safe
+Flipkart: Your order is out for delivery,alerts@onlinesbi.sbi,https://www.netflix.com/,1,0,1,0,24,0,0,1,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,alert@hdfcbank-update.xyz,hdfc-account-blocked.ml,1,1,0,0,23,1,1,2,0,phishing
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.epfindia.gov.in/,1,0,1,0,28,0,0,3,0,safe
+Netflix: New shows added this month,no_reply@email.apple.com,https://www.stackoverflow.com/,0,0,1,0,30,0,0,1,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",deals@flipkart-offer.cf,amazon-order-verify.ml,1,1,0,1,22,1,1,5,1,phishing
+UIDAI: Update your Aadhaar mobile number,alert@hdfcbank-update.xyz,income-tax-refund-portal.ml,1,1,0,0,27,1,1,1,0,phishing
+Netflix: New shows added this month,alerts@onlinesbi.sbi,https://www.wikipedia.org/,1,0,1,0,26,0,0,1,1,safe
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,2,1,safe
+Zomato: Your order is on the way!,alerts@onlinesbi.sbi,https://www.kotak.com/,1,0,1,0,22,0,0,1,0,safe
+Your SBI account statement is ready,noreply@hdfcbank.com,https://www.vodafone.in/,0,0,1,0,24,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,alerts@onlinesbi.sbi,https://www.airtel.in/,1,0,1,0,22,0,0,3,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,account-security-noreply@accountprotection.microsoft.com,https://www.nsdl.com/,0,0,1,0,21,0,0,3,0,safe
+Your SBI account statement is ready,no_reply@email.apple.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,3,1,safe
+Microsoft: Your account will be deleted in 24 hours,support@microsoft-help.pw,irctc-booking-confirm.tk,1,1,0,0,24,1,1,5,0,phishing
+Your Netflix subscription has expired,service@paypal-secure.cf,login-flipkart-secure.cf,1,1,0,0,24,1,1,3,1,phishing
+Your SBI account statement is ready,noreply@icicibank.com,https://www.linkedin.com/,0,0,1,0,25,0,0,2,0,safe
+Microsoft 365: Your subscription renewed,noreply@flipkart.com,https://www.microsoft.com/,0,0,1,0,26,0,0,3,0,safe
+Microsoft: Your account will be deleted in 24 hours,no-reply@google-alerts.ga,icici-secure-banking.ga,1,1,0,1,23,1,1,3,0,phishing
+Your SBI account statement is ready,no-reply@accounts.google.com,https://www.zomato.com/,0,0,1,0,23,0,0,2,0,safe
+Amazon Order Cancelled — Click to verify,noreply@sbi-secure.digital,amazon-order-verify.ml,1,1,0,0,22,1,1,2,0,phishing
+LinkedIn: You have 3 new connection requests,account-security-noreply@accountprotection.microsoft.com,https://www.swiggy.com/,1,0,1,0,23,0,0,2,0,safe
+Your SBI account statement is ready,service@paypal.com,https://www.paytm.com/,1,0,1,0,22,0,0,3,0,safe
+Your SBI account has been suspended,orders@amazon-verify.ml,income-tax-refund-portal.ml,1,1,0,0,27,1,1,4,1,phishing
+Axis Bank: Transaction declined — Verify now,billing@apple-id.top,login-flipkart-secure.cf,1,1,0,0,24,1,1,5,0,phishing
+Income Tax: Your ITR has been processed,account-security-noreply@accountprotection.microsoft.com,https://www.axisbank.com/,1,0,1,0,25,0,0,2,0,safe
+Axis Bank: Transaction declined — Verify now,support@icici-bank.tk,axisbank-login-verify.xyz,1,1,0,1,25,1,1,1,0,phishing
+PayPal: Unusual login detected,deals@flipkart-offer.cf,microsoft-support-alert.pw,1,1,0,0,26,1,1,1,0,phishing
+URGENT: Verify your HDFC account now,info@netflx-update.xyz,netflx-account.xyz,1,1,0,1,18,1,1,1,0,phishing
+Amazon Order Cancelled — Click to verify,orders@amazon-verify.ml,hdfcbank-secure.xyz,1,1,0,0,19,1,1,2,1,phishing
+Axis Bank: Transaction declined — Verify now,noreply@sbi-secure.digital,netflx-account.xyz,1,1,0,0,18,1,1,2,0,phishing
+Your Netflix subscription has expired,support@icici-bank.tk,netflx-account.xyz,1,1,0,1,18,1,1,3,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@microsoft-help.pw,epf-claim-update.cf,1,1,0,0,19,1,1,2,0,phishing
+Your SBI account statement is ready,noreply@flipkart.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,3,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",no-reply@google-alerts.ga,apple-id-suspended.top,1,1,0,1,22,1,1,2,1,phishing
+Paytm: Transaction successful ₹250,alerts@onlinesbi.sbi,https://www.paytm.com/,1,0,1,0,22,0,0,2,0,safe
+HDFC Bank: Your credit card bill is generated,account-security-noreply@accountprotection.microsoft.com,https://www.apple.com/,1,0,1,0,22,0,0,1,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,noreply@flipkart.com,https://www.apple.com/,1,0,1,0,22,0,0,3,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",no-reply@google-alerts.ga,google-verify-now.ga,1,1,0,1,20,1,1,2,0,phishing
+PayPal: You sent a payment,noreply@icicibank.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,1,0,safe
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,5,0,phishing
+Microsoft 365: Your subscription renewed,service@paypal.com,https://www.kotak.com/,0,0,1,0,22,0,0,3,0,safe
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.paypal.com/,1,0,1,0,23,0,0,3,0,safe
+Flipkart: Your order is out for delivery,service@paypal.com,https://www.myntra.com/,0,0,1,0,23,0,0,1,1,safe
+Microsoft: Your account will be deleted in 24 hours,orders@amazon-verify.ml,hdfcbank-secure.xyz,1,1,0,0,19,1,1,5,1,phishing
+Google: Sign-in attempt from unknown device,deals@flipkart-offer.cf,paypal-secure-login.cf,1,1,0,0,22,1,1,2,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@microsoft-help.pw,icici-secure-banking.ga,1,1,0,1,23,1,1,1,1,phishing
+Amazon Order Cancelled — Click to verify,billing@apple-id.top,apple-id-suspended.top,1,1,0,0,22,1,1,1,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,alert@hdfcbank-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,1,0,phishing
+Your SBI account statement is ready,noreply@flipkart.com,https://www.irctc.co.in/,1,0,1,0,24,0,0,1,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,info@netflix.com,https://www.flipkart.com/,1,0,1,0,25,0,0,1,1,safe
+Amazon: Your order has been shipped,noreply@icicibank.com,https://www.bsnl.co.in/,0,0,1,0,23,0,0,2,1,safe
+Netflix: New shows added this month,no_reply@email.apple.com,https://www.vodafone.in/,0,0,1,0,24,0,0,2,0,safe
+HDFC Bank: Your credit card bill is generated,noreply@hdfcbank.com,https://www.microsoft.com/,0,0,1,0,26,0,0,3,0,safe
+Flipkart: Your order is out for delivery,no-reply@accounts.google.com,https://www.twitter.com/,0,0,1,0,24,0,0,3,1,safe
+Axis Bank: Transaction declined — Verify now,alert@hdfcbank-update.xyz,hdfcbank-secure.xyz,1,1,0,1,19,1,1,1,0,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,netflx-account.xyz,1,1,0,0,18,1,1,2,1,phishing
+ICICI: Your credit card is blocked,deals@flipkart-offer.cf,icici-secure-banking.ga,1,1,0,0,23,1,1,3,0,phishing
+Google: Your monthly Google One summary,noreply@icicibank.com,https://www.amazon.com/,0,0,1,0,23,0,0,3,1,safe
+Flipkart: Your order is out for delivery,account-security-noreply@accountprotection.microsoft.com,https://www.google.com/,0,0,1,0,23,0,0,3,0,safe
+URGENT: Verify your HDFC account now,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,1,22,1,1,5,1,phishing
+Netflix: New shows added this month,account-security-noreply@accountprotection.microsoft.com,https://www.swiggy.com/,0,0,1,0,23,0,0,3,0,safe
+Google: Your monthly Google One summary,shipment-tracking@amazon.in,https://www.uidai.gov.in/,0,0,1,0,25,0,0,3,1,safe
+Zomato: Your order is on the way!,shipment-tracking@amazon.in,https://www.wikipedia.org/,0,0,1,0,26,0,0,1,1,safe
+Flipkart: Your order is out for delivery,noreply@hdfcbank.com,https://www.onlinesbi.sbi/,0,0,1,0,26,0,0,2,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",service@paypal-secure.cf,login-flipkart-secure.cf,1,1,0,0,24,1,1,2,0,phishing
+LinkedIn: You have 3 new connection requests,service@paypal.com,https://www.swiggy.com/,0,0,1,0,23,0,0,3,0,safe
+Flipkart: Your order is out for delivery,no-reply@accounts.google.com,https://www.apple.com/,1,0,1,0,22,0,0,3,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",service@paypal-secure.cf,paytm-kyc-update.tk,1,1,0,1,19,1,1,3,0,phishing
+"Income Tax Refund ₹8,200 — Claim Now",billing@apple-id.top,hdfcbank-secure.xyz,1,1,0,0,19,1,1,3,0,phishing
+HDFC Bank: Your credit card bill is generated,info@netflix.com,https://www.google.com/,1,0,1,0,23,0,0,2,1,safe
+Amazon Order Cancelled — Click to verify,orders@amazon-verify.ml,hdfc-account-blocked.ml,1,1,0,0,23,1,1,1,0,phishing
+ICICI: Your credit card is blocked,deals@flipkart-offer.cf,paytm-kyc-update.tk,1,1,0,0,19,1,1,1,0,phishing
+Amazon: Your order has been shipped,shipment-tracking@amazon.in,https://www.swiggy.com/,1,0,1,0,23,0,0,2,0,safe
+Amazon: Your order has been shipped,noreply@hdfcbank.com,https://www.github.com/,1,0,1,0,23,0,0,2,0,safe
+Your Netflix subscription has expired,billing@apple-id.top,microsoft-support-alert.pw,1,1,0,0,26,1,1,1,1,phishing
+Amazon Order Cancelled — Click to verify,billing@apple-id.top,epf-claim-update.cf,1,1,0,1,19,1,1,5,0,phishing
+PayPal: Unusual login detected,support@icici-bank.tk,icici-bank-update.tk,1,1,0,0,20,1,1,2,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@icici-bank.tk,onlinesbi.digital,1,1,0,0,17,1,1,1,1,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",noreply@sbi-secure.digital,paypal-secure-login.cf,1,1,0,0,22,1,1,5,0,phishing
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,income-tax-refund-portal.ml,1,1,0,0,27,1,1,5,0,phishing
+PayPal: Unusual login detected,noreply@sbi-secure.digital,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,1,phishing
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,paytm-kyc-update.tk,1,1,0,1,19,1,1,1,0,phishing
+Microsoft 365: Your subscription renewed,noreply@icicibank.com,https://www.paytm.com/,0,0,1,0,22,0,0,2,0,safe
+Amazon: Your order has been shipped,shipment-tracking@amazon.in,https://www.paytm.com/,0,0,1,0,22,0,0,1,1,safe
+Netflix: New shows added this month,no-reply@accounts.google.com,https://www.google.com/,0,0,1,0,23,0,0,3,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,noreply@flipkart.com,https://www.icicibank.com/,0,0,1,0,26,0,0,2,0,safe
+UIDAI: Update your Aadhaar mobile number,support@microsoft-help.pw,irctc-booking-confirm.tk,1,1,0,0,24,1,1,2,0,phishing
+Google: Your monthly Google One summary,info@netflix.com,https://www.uidai.gov.in/,0,0,1,0,25,0,0,1,0,safe
+GitHub: Security advisory for your repository,noreply@icicibank.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,3,0,safe
+Google: Sign-in attempt from unknown device,service@paypal-secure.cf,sbi-net-banking.digital,1,1,0,0,23,1,1,5,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.paypal.com/,1,0,1,0,23,0,0,2,0,safe
+Your SBI account has been suspended,deals@flipkart-offer.cf,hdfc-account-blocked.ml,1,1,0,0,23,1,1,1,1,phishing
+Microsoft 365: Your subscription renewed,noreply@flipkart.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,1,1,safe
+HDFC Bank: Your credit card bill is generated,alerts@onlinesbi.sbi,https://www.google.com/,1,0,1,0,23,0,0,2,0,safe
+Amazon Order Cancelled — Click to verify,info@netflx-update.xyz,epf-claim-update.cf,1,1,0,1,19,1,1,2,0,phishing
+Your Netflix subscription has expired,deals@flipkart-offer.cf,amazon-order-verify.ml,1,1,0,1,22,1,1,3,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,service@paypal.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,1,0,safe
+HDFC Bank: Your credit card bill is generated,noreply@flipkart.com,https://www.axisbank.com/,0,0,1,0,25,0,0,2,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",service@paypal-secure.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,4,1,phishing
+Your SBI account has been suspended,alert@hdfcbank-update.xyz,axisbank-login-verify.xyz,1,1,0,0,25,1,1,5,0,phishing
+Google: Your monthly Google One summary,info@netflix.com,https://www.icicibank.com/,1,0,1,0,26,0,0,1,0,safe
+Income Tax: Your ITR has been processed,alerts@onlinesbi.sbi,https://www.bsnl.co.in/,0,0,1,0,23,0,0,2,1,safe
+Paytm: Transaction successful ₹250,noreply@icicibank.com,https://www.jio.com/,1,0,1,0,20,0,0,2,0,safe
+UIDAI: Update your Aadhaar mobile number,no-reply@google-alerts.ga,icici-bank-update.tk,1,1,0,1,20,1,1,2,1,phishing
+EPFO: Monthly PF contribution credited,noreply@hdfcbank.com,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+EPFO Alert: KYC verification required,no-reply@google-alerts.ga,epf-claim-update.cf,1,1,0,1,19,1,1,3,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,0,22,1,1,5,0,phishing
+EPFO: Monthly PF contribution credited,service@paypal.com,https://www.zomato.com/,0,0,1,0,23,0,0,2,0,safe
+EPFO: Monthly PF contribution credited,noreply@flipkart.com,https://www.microsoft.com/,1,0,1,0,26,0,0,2,0,safe
+Your SBI account has been suspended,orders@amazon-verify.ml,epf-claim-update.cf,1,1,0,1,19,1,1,4,0,phishing
+GitHub: Security advisory for your repository,noreply@hdfcbank.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,2,1,safe
+PayPal: You sent a payment,account-security-noreply@accountprotection.microsoft.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,1,0,safe
+Your SBI account has been suspended,billing@apple-id.top,uidai-update-mobile.online,1,1,0,0,26,1,1,3,0,phishing
+Google: Your monthly Google One summary,no_reply@email.apple.com,https://www.myntra.com/,0,0,1,0,23,0,0,1,0,safe
+Your SBI account statement is ready,noreply@icicibank.com,https://www.epfindia.gov.in/,1,0,1,0,28,0,0,2,0,safe
+PayPal: Unusual login detected,support@icici-bank.tk,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,0,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",info@netflx-update.xyz,onlinesbi.digital,1,1,0,0,17,1,1,5,0,phishing
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.flipkart.com/,0,0,1,0,25,0,0,2,0,safe
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.github.com/,0,0,1,0,23,0,0,2,0,safe
+Your SBI account has been suspended,noreply@sbi-secure.digital,uidai-update-mobile.online,1,1,0,1,26,1,1,5,0,phishing
+HDFC Bank: Your credit card bill is generated,no_reply@email.apple.com,https://www.axisbank.com/,1,0,1,0,25,0,0,2,0,safe
+Netflix: New shows added this month,noreply@icicibank.com,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+URGENT: Verify your HDFC account now,info@netflx-update.xyz,microsoft-support-alert.pw,1,1,0,0,26,1,1,5,1,phishing
+EPFO Alert: KYC verification required,billing@apple-id.top,icici-secure-banking.ga,1,1,0,0,23,1,1,1,1,phishing
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,google-verify-now.ga,1,1,0,0,20,1,1,3,1,phishing
+LinkedIn: You have 3 new connection requests,noreply@icicibank.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,1,1,safe
+Google: Sign-in attempt from unknown device,billing@apple-id.top,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,2,1,phishing
+PayPal: Unusual login detected,billing@apple-id.top,apple-id-suspended.top,1,1,0,0,22,1,1,4,1,phishing
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,netflx-account.xyz,1,1,0,0,18,1,1,2,0,phishing
+Axis Bank: Transaction declined — Verify now,billing@apple-id.top,paypal-secure-login.cf,1,1,0,0,22,1,1,5,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,0,27,1,1,4,1,phishing
+Your SBI account statement is ready,info@netflix.com,https://www.nsdl.com/,0,0,1,0,21,0,0,2,1,safe
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.stackoverflow.com/,1,0,1,0,30,0,0,1,0,safe
+Microsoft 365: Your subscription renewed,account-security-noreply@accountprotection.microsoft.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,2,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",support@icici-bank.tk,hdfc-account-blocked.ml,1,1,0,0,23,1,1,1,0,phishing
+EPFO Alert: KYC verification required,support@microsoft-help.pw,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,3,0,phishing
+Your SBI account has been suspended,billing@apple-id.top,uidai-update-mobile.online,1,1,0,1,26,1,1,3,0,phishing
+PayPal: Unusual login detected,deals@flipkart-offer.cf,sbi-net-banking.digital,1,1,0,0,23,1,1,1,1,phishing
+Google: Sign-in attempt from unknown device,alert@hdfcbank-update.xyz,login-flipkart-secure.cf,1,1,0,1,24,1,1,1,0,phishing
+PayPal: You sent a payment,info@netflix.com,https://www.onlinesbi.sbi/,1,0,1,0,26,0,0,1,0,safe
+Paytm: Transaction successful ₹250,shipment-tracking@amazon.in,https://www.paypal.com/,1,0,1,0,23,0,0,3,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,noreply@flipkart.com,https://www.paypal.com/,1,0,1,0,23,0,0,3,0,safe
+Microsoft 365: Your subscription renewed,noreply@flipkart.com,https://www.amazon.com/,1,0,1,0,23,0,0,1,1,safe
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.paypal.com/,1,0,1,0,23,0,0,2,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.youtube.com/,0,0,1,0,24,0,0,3,0,safe
+Paytm: Transaction successful ₹250,no-reply@accounts.google.com,https://www.github.com/,0,0,1,0,23,0,0,1,0,safe
+Zomato: Your order is on the way!,shipment-tracking@amazon.in,https://www.amazon.com/,1,0,1,0,23,0,0,1,0,safe
+PayPal: Unusual login detected,alert@hdfcbank-update.xyz,apple-id-suspended.top,1,1,0,0,22,1,1,3,1,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,income-tax-refund-portal.ml,1,1,0,0,27,1,1,2,0,phishing
+GitHub: Security advisory for your repository,noreply@hdfcbank.com,https://www.kotak.com/,0,0,1,0,22,0,0,1,0,safe
+EPFO: Monthly PF contribution credited,noreply@icicibank.com,https://www.incometax.gov.in/,1,0,1,0,29,0,0,1,1,safe
+Axis Bank: Transaction declined — Verify now,deals@flipkart-offer.cf,google-verify-now.ga,1,1,0,0,20,1,1,4,1,phishing
+Paytm: Transaction successful ₹250,service@paypal.com,https://www.reddit.com/,1,0,1,0,23,0,0,1,1,safe
+ICICI: Your credit card is blocked,alert@hdfcbank-update.xyz,icici-secure-banking.ga,1,1,0,0,23,1,1,5,1,phishing
+PayPal: Unusual login detected,orders@amazon-verify.ml,icici-secure-banking.ga,1,1,0,0,23,1,1,5,0,phishing
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,axisbank-login-verify.xyz,1,1,0,0,25,1,1,2,0,phishing
+EPFO Alert: KYC verification required,alert@hdfcbank-update.xyz,income-tax-refund-portal.ml,1,1,0,0,27,1,1,3,0,phishing
+Google: Your monthly Google One summary,noreply@flipkart.com,https://www.axisbank.com/,1,0,1,0,25,0,0,3,0,safe
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,hdfc-account-blocked.ml,1,1,0,0,23,1,1,4,0,phishing
+HDFC Bank: Your credit card bill is generated,info@netflix.com,https://www.instagram.com/,1,0,1,0,26,0,0,1,1,safe
+Microsoft 365: Your subscription renewed,info@netflix.com,https://www.linkedin.com/,0,0,1,0,25,0,0,1,1,safe
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,icici-secure-banking.ga,1,1,0,1,23,1,1,1,1,phishing
+Google: Your monthly Google One summary,noreply@hdfcbank.com,https://www.reddit.com/,0,0,1,0,23,0,0,2,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.reddit.com/,1,0,1,0,23,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no_reply@email.apple.com,https://www.icicibank.com/,1,0,1,0,26,0,0,3,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",support@microsoft-help.pw,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,0,phishing
+LinkedIn: You have 3 new connection requests,alerts@onlinesbi.sbi,https://www.jio.com/,1,0,1,0,20,0,0,1,1,safe
+PayPal: You sent a payment,no_reply@email.apple.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,1,1,safe
+UIDAI: Update your Aadhaar mobile number,service@paypal-secure.cf,axisbank-login-verify.xyz,1,1,0,0,25,1,1,5,0,phishing
+Axis Bank: Transaction declined — Verify now,noreply@sbi-secure.digital,onlinesbi.digital,1,1,0,0,17,1,1,4,0,phishing
+Flipkart: Your order is out for delivery,info@netflix.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,1,safe
+GitHub: Security advisory for your repository,account-security-noreply@accountprotection.microsoft.com,https://www.github.com/,1,0,1,0,23,0,0,1,0,safe
+EPFO Alert: KYC verification required,noreply@sbi-secure.digital,onlinesbi.digital,1,1,0,0,17,1,1,2,0,phishing
+PayPal: You sent a payment,no-reply@accounts.google.com,https://www.kotak.com/,1,0,1,0,22,0,0,1,0,safe
+Microsoft: Your account will be deleted in 24 hours,alert@hdfcbank-update.xyz,income-tax-refund-portal.ml,1,1,0,1,27,1,1,3,1,phishing
+URGENT: Verify your HDFC account now,info@netflx-update.xyz,irctc-booking-confirm.tk,1,1,0,0,24,1,1,3,1,phishing
+Microsoft: Your account will be deleted in 24 hours,service@paypal-secure.cf,epf-claim-update.cf,1,1,0,0,19,1,1,3,0,phishing
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,microsoft-support-alert.pw,1,1,0,0,26,1,1,2,1,phishing
+UIDAI: Update your Aadhaar mobile number,no-reply@google-alerts.ga,axisbank-login-verify.xyz,1,1,0,0,25,1,1,5,0,phishing
+Axis Bank: Transaction declined — Verify now,support@icici-bank.tk,apple-id-suspended.top,1,1,0,0,22,1,1,1,0,phishing
+Your SBI account has been suspended,noreply@sbi-secure.digital,apple-id-suspended.top,1,1,0,1,22,1,1,1,0,phishing
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,axisbank-login-verify.xyz,1,1,0,1,25,1,1,1,1,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",service@paypal-secure.cf,onlinesbi.digital,1,1,0,0,17,1,1,2,0,phishing
+Netflix: New shows added this month,no_reply@email.apple.com,https://www.amazon.com/,1,0,1,0,23,0,0,3,0,safe
+Netflix: New shows added this month,shipment-tracking@amazon.in,https://www.youtube.com/,0,0,1,0,24,0,0,3,0,safe
+Amazon Order Cancelled — Click to verify,billing@apple-id.top,hdfc-account-blocked.ml,1,1,0,0,23,1,1,5,0,phishing
+HDFC Bank: Your credit card bill is generated,noreply@hdfcbank.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",no-reply@google-alerts.ga,amazon-order-verify.ml,1,1,0,0,22,1,1,3,0,phishing
+Amazon Order Cancelled — Click to verify,billing@apple-id.top,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,2,0,phishing
+EPFO Alert: KYC verification required,orders@amazon-verify.ml,apple-id-suspended.top,1,1,0,1,22,1,1,1,1,phishing
+Income Tax: Your ITR has been processed,no-reply@accounts.google.com,https://www.zomato.com/,1,0,1,0,23,0,0,2,1,safe
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,microsoft-support-alert.pw,1,1,0,0,26,1,1,5,1,phishing
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,google-verify-now.ga,1,1,0,0,20,1,1,2,1,phishing
+ICICI: Your credit card is blocked,alert@hdfcbank-update.xyz,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,2,1,phishing
+Amazon: Your order has been shipped,noreply@hdfcbank.com,https://www.uidai.gov.in/,1,0,1,0,25,0,0,1,0,safe
+Zomato: Your order is on the way!,noreply@icicibank.com,https://www.swiggy.com/,0,0,1,0,23,0,0,1,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,alerts@onlinesbi.sbi,https://www.onlinesbi.sbi/,0,0,1,0,26,0,0,3,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,service@paypal-secure.cf,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,2,0,phishing
+Microsoft: Your account will be deleted in 24 hours,billing@apple-id.top,uidai-update-mobile.online,1,1,0,0,26,1,1,4,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,no-reply@google-alerts.ga,microsoft-support-alert.pw,1,1,0,0,26,1,1,5,1,phishing
+Paytm: Transaction successful ₹250,alerts@onlinesbi.sbi,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,1,0,safe
+Your SBI account has been suspended,support@microsoft-help.pw,epf-claim-update.cf,1,1,0,0,19,1,1,1,1,phishing
+GitHub: Security advisory for your repository,no_reply@email.apple.com,https://www.facebook.com/,1,0,1,0,25,0,0,2,0,safe
+Your Netflix subscription has expired,noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,0,26,1,1,1,1,phishing
+EPFO Alert: KYC verification required,service@paypal-secure.cf,netflx-account.xyz,1,1,0,0,18,1,1,2,1,phishing
+LinkedIn: You have 3 new connection requests,account-security-noreply@accountprotection.microsoft.com,https://www.wikipedia.org/,1,0,1,0,26,0,0,3,1,safe
+Your Paytm wallet is blocked,orders@amazon-verify.ml,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,deals@flipkart-offer.cf,hdfc-account-blocked.ml,1,1,0,1,23,1,1,5,0,phishing
+Income Tax: Your ITR has been processed,info@netflix.com,https://www.flipkart.com/,1,0,1,0,25,0,0,1,1,safe
+ICICI: Your credit card is blocked,deals@flipkart-offer.cf,hdfcbank-secure.xyz,1,1,0,0,19,1,1,1,0,phishing
+PayPal: You sent a payment,noreply@hdfcbank.com,https://www.microsoft.com/,1,0,1,0,26,0,0,1,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,info@netflx-update.xyz,apple-id-suspended.top,1,1,0,0,22,1,1,5,1,phishing
+Zomato: Your order is on the way!,service@paypal.com,https://www.swiggy.com/,0,0,1,0,23,0,0,2,1,safe
+Amazon: Your order has been shipped,info@netflix.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,3,1,safe
+ICICI: Your credit card is blocked,orders@amazon-verify.ml,paypal-secure-login.cf,1,1,0,0,22,1,1,5,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@icici-bank.tk,irctc-booking-confirm.tk,1,1,0,1,24,1,1,2,0,phishing
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,apple-id-suspended.top,1,1,0,1,22,1,1,2,1,phishing
+PayPal: Unusual login detected,deals@flipkart-offer.cf,sbi-net-banking.digital,1,1,0,0,23,1,1,5,0,phishing
+UIDAI: Update your Aadhaar mobile number,service@paypal-secure.cf,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,0,phishing
+Google: Your monthly Google One summary,noreply@flipkart.com,https://www.flipkart.com/,0,0,1,0,25,0,0,1,0,safe
+Your SBI account statement is ready,no_reply@email.apple.com,https://www.reddit.com/,0,0,1,0,23,0,0,1,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",deals@flipkart-offer.cf,amazon-order-verify.ml,1,1,0,0,22,1,1,1,0,phishing
+LinkedIn: You have 3 new connection requests,noreply@hdfcbank.com,https://www.airtel.in/,0,0,1,0,22,0,0,1,1,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,0,27,1,1,3,1,phishing
+Axis Bank: Transaction declined — Verify now,billing@apple-id.top,amazon-order-verify.ml,1,1,0,0,22,1,1,2,1,phishing
+PayPal: Unusual login detected,support@icici-bank.tk,sbi-net-banking.digital,1,1,0,0,23,1,1,2,1,phishing
+Flipkart: Your order is out for delivery,no-reply@accounts.google.com,https://www.myntra.com/,1,0,1,0,23,0,0,1,1,safe
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,amazon-order-verify.ml,1,1,0,0,22,1,1,2,1,phishing
+Your Netflix subscription has expired,service@paypal-secure.cf,icici-secure-banking.ga,1,1,0,1,23,1,1,2,1,phishing
+Your SBI account has been suspended,info@netflx-update.xyz,hdfcbank-secure.xyz,1,1,0,0,19,1,1,5,1,phishing
+PayPal: Unusual login detected,support@icici-bank.tk,irctc-booking-confirm.tk,1,1,0,1,24,1,1,2,0,phishing
+PayPal: You sent a payment,shipment-tracking@amazon.in,https://www.hdfcbank.com/,0,0,1,0,25,0,0,2,1,safe
+Flipkart: Your order is out for delivery,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,2,1,safe
+Your Netflix subscription has expired,support@icici-bank.tk,amazon-order-verify.ml,1,1,0,0,22,1,1,4,0,phishing
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,0,26,1,1,5,1,phishing
+Microsoft 365: Your subscription renewed,shipment-tracking@amazon.in,https://www.youtube.com/,0,0,1,0,24,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,service@paypal.com,https://www.axisbank.com/,0,0,1,0,25,0,0,2,1,safe
+HDFC Bank: Your credit card bill is generated,noreply@icicibank.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,2,0,safe
+Your SBI account has been suspended,orders@amazon-verify.ml,google-verify-now.ga,1,1,0,0,20,1,1,5,1,phishing
+Axis Bank: Transaction declined — Verify now,noreply@sbi-secure.digital,hdfc-account-blocked.ml,1,1,0,1,23,1,1,2,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@microsoft-help.pw,sbi-net-banking.digital,1,1,0,0,23,1,1,2,0,phishing
+Netflix: New shows added this month,noreply@icicibank.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,2,0,safe
+URGENT: Verify your HDFC account now,support@icici-bank.tk,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,1,1,phishing
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,netflx-account.xyz,1,1,0,1,18,1,1,4,1,phishing
+Google: Your monthly Google One summary,service@paypal.com,https://www.github.com/,1,0,1,0,23,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,info@netflix.com,https://www.amazon.com/,0,0,1,0,23,0,0,2,0,safe
+ICICI: Your credit card is blocked,deals@flipkart-offer.cf,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,1,phishing
+LinkedIn: You have 3 new connection requests,noreply@flipkart.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,2,0,safe
+GitHub: Security advisory for your repository,info@netflix.com,https://www.kotak.com/,0,0,1,0,22,0,0,3,0,safe
+Your Paytm wallet is blocked,support@microsoft-help.pw,uidai-update-mobile.online,1,1,0,0,26,1,1,5,1,phishing
+Microsoft: Your account will be deleted in 24 hours,service@paypal-secure.cf,paypal-secure-login.cf,1,1,0,0,22,1,1,1,0,phishing
+Google: Your monthly Google One summary,noreply@hdfcbank.com,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+PayPal: You sent a payment,noreply@icicibank.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,1,0,safe
+Your Netflix subscription has expired,billing@apple-id.top,epf-claim-update.cf,1,1,0,1,19,1,1,3,1,phishing
+Your Netflix subscription has expired,noreply@sbi-secure.digital,paytm-kyc-update.tk,1,1,0,0,19,1,1,2,1,phishing
+PayPal: Unusual login detected,info@netflx-update.xyz,icici-secure-banking.ga,1,1,0,0,23,1,1,4,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,orders@amazon-verify.ml,onlinesbi.digital,1,1,0,1,17,1,1,2,1,phishing
+Flipkart: Your order is out for delivery,noreply@icicibank.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,3,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,noreply@flipkart.com,https://www.github.com/,0,0,1,0,23,0,0,3,0,safe
+Zomato: Your order is on the way!,service@paypal.com,https://www.google.com/,0,0,1,0,23,0,0,1,0,safe
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,axisbank-login-verify.xyz,1,1,0,0,25,1,1,1,1,phishing
+Axis Bank: Transaction declined — Verify now,deals@flipkart-offer.cf,google-verify-now.ga,1,1,0,1,20,1,1,1,0,phishing
+Your SBI account has been suspended,no-reply@google-alerts.ga,sbi-net-banking.digital,1,1,0,1,23,1,1,2,1,phishing
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.wikipedia.org/,0,0,1,0,26,0,0,1,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",service@paypal-secure.cf,uidai-update-mobile.online,1,1,0,0,26,1,1,5,1,phishing
+GitHub: Security advisory for your repository,noreply@hdfcbank.com,https://www.vodafone.in/,1,0,1,0,24,0,0,1,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no-reply@accounts.google.com,https://www.kotak.com/,0,0,1,0,22,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no_reply@email.apple.com,https://www.facebook.com/,0,0,1,0,25,0,0,3,1,safe
+Your Paytm wallet is blocked,billing@apple-id.top,amazon-order-verify.ml,1,1,0,0,22,1,1,2,1,phishing
+LinkedIn: You have 3 new connection requests,noreply@flipkart.com,https://www.amazon.com/,1,0,1,0,23,0,0,2,0,safe
+Income Tax: Your ITR has been processed,no_reply@email.apple.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,2,0,safe
+Microsoft 365: Your subscription renewed,noreply@flipkart.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,1,safe
+Netflix: New shows added this month,account-security-noreply@accountprotection.microsoft.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,3,0,safe
+UIDAI: Update your Aadhaar mobile number,support@microsoft-help.pw,axisbank-login-verify.xyz,1,1,0,1,25,1,1,2,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,support@icici-bank.tk,onlinesbi.digital,1,1,0,1,17,1,1,4,1,phishing
+LinkedIn: You have 3 new connection requests,shipment-tracking@amazon.in,https://www.netflix.com/,0,0,1,0,24,0,0,2,0,safe
+Microsoft 365: Your subscription renewed,info@netflix.com,https://www.microsoft.com/,0,0,1,0,26,0,0,3,0,safe
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,paytm-kyc-update.tk,1,1,0,0,19,1,1,5,1,phishing
+Google: Your monthly Google One summary,noreply@icicibank.com,https://www.google.com/,0,0,1,0,23,0,0,1,1,safe
+Income Tax: Your ITR has been processed,alerts@onlinesbi.sbi,https://www.vodafone.in/,0,0,1,0,24,0,0,3,1,safe
+ICICI: Your credit card is blocked,support@icici-bank.tk,sbi-net-banking.digital,1,1,0,1,23,1,1,3,1,phishing
+URGENT: Verify your HDFC account now,service@paypal-secure.cf,hdfcbank-secure.xyz,1,1,0,1,19,1,1,5,1,phishing
+Google: Sign-in attempt from unknown device,service@paypal-secure.cf,sbi-net-banking.digital,1,1,0,0,23,1,1,5,1,phishing
+Amazon: Your order has been shipped,service@paypal.com,https://www.microsoft.com/,0,0,1,0,26,0,0,3,0,safe
+Your SBI account has been suspended,orders@amazon-verify.ml,login-flipkart-secure.cf,1,1,0,1,24,1,1,4,0,phishing
+Google: Sign-in attempt from unknown device,alert@hdfcbank-update.xyz,google-verify-now.ga,1,1,0,1,20,1,1,5,0,phishing
+Your SBI account has been suspended,support@icici-bank.tk,axisbank-login-verify.xyz,1,1,0,1,25,1,1,4,1,phishing
+Flipkart: Your order is out for delivery,noreply@icicibank.com,https://www.vodafone.in/,0,0,1,0,24,0,0,2,0,safe
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+Google: Your monthly Google One summary,info@netflix.com,https://www.swiggy.com/,0,0,1,0,23,0,0,1,0,safe
+PayPal: Unusual login detected,alert@hdfcbank-update.xyz,icici-secure-banking.ga,1,1,0,0,23,1,1,4,1,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,icici-secure-banking.ga,1,1,0,1,23,1,1,1,0,phishing
+Netflix: New shows added this month,account-security-noreply@accountprotection.microsoft.com,https://www.swiggy.com/,0,0,1,0,23,0,0,3,1,safe
+Zomato: Your order is on the way!,account-security-noreply@accountprotection.microsoft.com,https://www.apple.com/,1,0,1,0,22,0,0,3,0,safe
+Flipkart: Your order is out for delivery,account-security-noreply@accountprotection.microsoft.com,https://www.microsoft.com/,1,0,1,0,26,0,0,2,0,safe
+Flipkart: Your order is out for delivery,no-reply@accounts.google.com,https://www.swiggy.com/,1,0,1,0,23,0,0,3,0,safe
+Your SBI account has been suspended,support@icici-bank.tk,uidai-update-mobile.online,1,1,0,1,26,1,1,5,0,phishing
+Your SBI account statement is ready,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+Google: Your monthly Google One summary,service@paypal.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,info@netflix.com,https://www.axisbank.com/,1,0,1,0,25,0,0,2,0,safe
+Paytm: Transaction successful ₹250,shipment-tracking@amazon.in,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+PayPal: You sent a payment,info@netflix.com,https://www.instagram.com/,0,0,1,0,26,0,0,2,1,safe
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,income-tax-refund-portal.ml,1,1,0,0,27,1,1,4,0,phishing
+PayPal: Unusual login detected,noreply@sbi-secure.digital,google-verify-now.ga,1,1,0,0,20,1,1,1,0,phishing
+Microsoft: Your account will be deleted in 24 hours,orders@amazon-verify.ml,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+PayPal: Unusual login detected,no-reply@google-alerts.ga,axisbank-login-verify.xyz,1,1,0,1,25,1,1,3,0,phishing
+Income Tax: Your ITR has been processed,info@netflix.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,3,0,safe
+ICICI: Your credit card is blocked,alert@hdfcbank-update.xyz,paytm-kyc-update.tk,1,1,0,1,19,1,1,4,1,phishing
+Amazon: Your order has been shipped,service@paypal.com,https://www.incometax.gov.in/,0,0,1,0,29,0,0,1,1,safe
+EPFO Alert: KYC verification required,support@microsoft-help.pw,uidai-update-mobile.online,1,1,0,0,26,1,1,4,0,phishing
+ICICI: Your credit card is blocked,support@icici-bank.tk,login-flipkart-secure.cf,1,1,0,0,24,1,1,5,1,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,apple-id-suspended.top,1,1,0,1,22,1,1,5,0,phishing
+Zomato: Your order is on the way!,info@netflix.com,https://www.vodafone.in/,0,0,1,0,24,0,0,3,0,safe
+Your Paytm wallet is blocked,noreply@sbi-secure.digital,paypal-secure-login.cf,1,1,0,0,22,1,1,5,1,phishing
+Amazon: Your order has been shipped,account-security-noreply@accountprotection.microsoft.com,https://www.axisbank.com/,0,0,1,0,25,0,0,3,0,safe
+Microsoft 365: Your subscription renewed,account-security-noreply@accountprotection.microsoft.com,https://www.onlinesbi.sbi/,1,0,1,0,26,0,0,2,0,safe
+Your SBI account statement is ready,alerts@onlinesbi.sbi,https://www.nsdl.com/,1,0,1,0,21,0,0,1,0,safe
+Zomato: Your order is on the way!,account-security-noreply@accountprotection.microsoft.com,https://www.flipkart.com/,0,0,1,0,25,0,0,3,1,safe
+GitHub: Security advisory for your repository,alerts@onlinesbi.sbi,https://www.irctc.co.in/,1,0,1,0,24,0,0,3,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,deals@flipkart-offer.cf,icici-secure-banking.ga,1,1,0,1,23,1,1,1,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,no-reply@google-alerts.ga,hdfcbank-secure.xyz,1,1,0,0,19,1,1,5,1,phishing
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,irctc-booking-confirm.tk,1,1,0,0,24,1,1,4,0,phishing
+PayPal: You sent a payment,no_reply@email.apple.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,1,0,safe
+UIDAI: Update your Aadhaar mobile number,support@icici-bank.tk,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,5,1,phishing
+Google: Your monthly Google One summary,account-security-noreply@accountprotection.microsoft.com,https://www.github.com/,1,0,1,0,23,0,0,3,1,safe
+Your IRCTC ticket has been cancelled — Refund pending,no-reply@google-alerts.ga,hdfc-account-blocked.ml,1,1,0,0,23,1,1,4,1,phishing
+Your SBI account has been suspended,info@netflx-update.xyz,irctc-booking-confirm.tk,1,1,0,0,24,1,1,3,1,phishing
+Zomato: Your order is on the way!,noreply@flipkart.com,https://www.zomato.com/,0,0,1,0,23,0,0,2,1,safe
+ICICI: Your credit card is blocked,support@microsoft-help.pw,apple-id-suspended.top,1,1,0,0,22,1,1,3,0,phishing
+Axis Bank: Transaction declined — Verify now,noreply@sbi-secure.digital,hdfc-account-blocked.ml,1,1,0,0,23,1,1,5,0,phishing
+Microsoft: Your account will be deleted in 24 hours,no-reply@google-alerts.ga,microsoft-support-alert.pw,1,1,0,0,26,1,1,4,0,phishing
+Google: Your monthly Google One summary,noreply@icicibank.com,https://www.tatacliq.com/,1,0,1,0,25,0,0,2,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",orders@amazon-verify.ml,sbi-net-banking.digital,1,1,0,0,23,1,1,3,0,phishing
+EPFO Alert: KYC verification required,info@netflx-update.xyz,hdfc-account-blocked.ml,1,1,0,0,23,1,1,5,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,info@netflx-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,4,1,phishing
+Flipkart: Your order is out for delivery,service@paypal.com,https://www.epfindia.gov.in/,1,0,1,0,28,0,0,1,1,safe
+URGENT: Verify your HDFC account now,billing@apple-id.top,paypal-secure-login.cf,1,1,0,1,22,1,1,1,0,phishing
+Your SBI account has been suspended,no-reply@google-alerts.ga,microsoft-support-alert.pw,1,1,0,1,26,1,1,5,1,phishing
+Amazon: Your order has been shipped,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,1,0,safe
+Amazon Order Cancelled — Click to verify,billing@apple-id.top,hdfcbank-secure.xyz,1,1,0,0,19,1,1,4,0,phishing
+Your Netflix subscription has expired,orders@amazon-verify.ml,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,0,phishing
+Amazon: Your order has been shipped,noreply@flipkart.com,https://www.icicibank.com/,1,0,1,0,26,0,0,1,1,safe
+LinkedIn: You have 3 new connection requests,noreply@icicibank.com,https://www.jio.com/,0,0,1,0,20,0,0,2,1,safe
+LinkedIn: You have 3 new connection requests,shipment-tracking@amazon.in,https://www.hdfcbank.com/,0,0,1,0,25,0,0,3,0,safe
+Microsoft: Your account will be deleted in 24 hours,support@microsoft-help.pw,amazon-order-verify.ml,1,1,0,0,22,1,1,4,0,phishing
+UIDAI: Update your Aadhaar mobile number,no-reply@google-alerts.ga,google-verify-now.ga,1,1,0,0,20,1,1,3,1,phishing
+URGENT: Verify your HDFC account now,billing@apple-id.top,icici-bank-update.tk,1,1,0,0,20,1,1,3,0,phishing
+PayPal: Unusual login detected,info@netflx-update.xyz,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+PayPal: Unusual login detected,deals@flipkart-offer.cf,apple-id-suspended.top,1,1,0,0,22,1,1,2,1,phishing
+Axis Bank: Transaction declined — Verify now,service@paypal-secure.cf,hdfc-account-blocked.ml,1,1,0,0,23,1,1,5,0,phishing
+Google: Your monthly Google One summary,no_reply@email.apple.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,1,safe
+Your SBI account has been suspended,support@microsoft-help.pw,paytm-kyc-update.tk,1,1,0,1,19,1,1,5,0,phishing
+HDFC Bank: Your credit card bill is generated,alerts@onlinesbi.sbi,https://www.youtube.com/,1,0,1,0,24,0,0,2,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",alert@hdfcbank-update.xyz,icici-bank-update.tk,1,1,0,1,20,1,1,2,0,phishing
+Your Netflix subscription has expired,support@icici-bank.tk,hdfcbank-secure.xyz,1,1,0,0,19,1,1,4,1,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,2,1,phishing
+Your SBI account has been suspended,support@microsoft-help.pw,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,3,1,phishing
+ICICI: Your credit card is blocked,support@icici-bank.tk,icici-secure-banking.ga,1,1,0,0,23,1,1,4,0,phishing
+Income Tax: Your ITR has been processed,info@netflix.com,https://www.google.com/,0,0,1,0,23,0,0,1,0,safe
+Netflix: New shows added this month,alerts@onlinesbi.sbi,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+Amazon: Your order has been shipped,info@netflix.com,https://www.youtube.com/,0,0,1,0,24,0,0,1,1,safe
+"Income Tax Refund ₹8,200 — Claim Now",info@netflx-update.xyz,netflx-account.xyz,1,1,0,0,18,1,1,4,1,phishing
+Your SBI account has been suspended,info@netflx-update.xyz,axisbank-login-verify.xyz,1,1,0,0,25,1,1,4,1,phishing
+Microsoft: Your account will be deleted in 24 hours,orders@amazon-verify.ml,income-tax-refund-portal.ml,1,1,0,0,27,1,1,1,0,phishing
+Amazon: Your order has been shipped,noreply@hdfcbank.com,https://www.uidai.gov.in/,1,0,1,0,25,0,0,2,0,safe
+Google: Sign-in attempt from unknown device,deals@flipkart-offer.cf,hdfcbank-secure.xyz,1,1,0,0,19,1,1,5,0,phishing
+Flipkart: Your order is out for delivery,shipment-tracking@amazon.in,https://www.linkedin.com/,1,0,1,0,25,0,0,2,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,noreply@flipkart.com,https://www.instagram.com/,0,0,1,0,26,0,0,3,1,safe
+URGENT: Verify your HDFC account now,noreply@sbi-secure.digital,apple-id-suspended.top,1,1,0,0,22,1,1,3,0,phishing
+PayPal: You sent a payment,no-reply@accounts.google.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,2,0,safe
+Amazon: Your order has been shipped,noreply@icicibank.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,0,safe
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,icici-bank-update.tk,1,1,0,1,20,1,1,1,1,phishing
+URGENT: Verify your HDFC account now,no-reply@google-alerts.ga,epf-claim-update.cf,1,1,0,1,19,1,1,5,0,phishing
+GitHub: Security advisory for your repository,noreply@icicibank.com,https://www.tatacliq.com/,1,0,1,0,25,0,0,3,1,safe
+PayPal: You sent a payment,noreply@icicibank.com,https://www.bsnl.co.in/,0,0,1,0,23,0,0,1,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.incometax.gov.in/,0,0,1,0,29,0,0,1,1,safe
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,paytm-kyc-update.tk,1,1,0,1,19,1,1,3,1,phishing
+IRCTC Booking Confirmation — PNR 1234567890,noreply@hdfcbank.com,https://www.tatacliq.com/,0,0,1,0,25,0,0,2,0,safe
+Google: Your monthly Google One summary,noreply@icicibank.com,https://www.reddit.com/,0,0,1,0,23,0,0,3,1,safe
+Your Netflix subscription has expired,deals@flipkart-offer.cf,epf-claim-update.cf,1,1,0,1,19,1,1,4,1,phishing
+UIDAI: Update your Aadhaar mobile number,noreply@sbi-secure.digital,netflx-account.xyz,1,1,0,0,18,1,1,1,1,phishing
+Google: Your monthly Google One summary,shipment-tracking@amazon.in,https://www.jio.com/,0,0,1,0,20,0,0,2,0,safe
+Microsoft: Your account will be deleted in 24 hours,info@netflx-update.xyz,amazon-order-verify.ml,1,1,0,0,22,1,1,1,0,phishing
+EPFO: Monthly PF contribution credited,no_reply@email.apple.com,https://www.swiggy.com/,1,0,1,0,23,0,0,2,0,safe
+Your SBI account statement is ready,no_reply@email.apple.com,https://www.netflix.com/,1,0,1,0,24,0,0,1,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,alerts@onlinesbi.sbi,https://www.instagram.com/,0,0,1,0,26,0,0,2,0,safe
+Google: Sign-in attempt from unknown device,deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,3,1,phishing
+IRCTC Booking Confirmation — PNR 1234567890,info@netflix.com,https://www.github.com/,1,0,1,0,23,0,0,1,0,safe
+EPFO Alert: KYC verification required,no-reply@google-alerts.ga,apple-id-suspended.top,1,1,0,0,22,1,1,3,1,phishing
+HDFC Bank: Your credit card bill is generated,noreply@icicibank.com,https://www.netflix.com/,1,0,1,0,24,0,0,1,1,safe
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,1,phishing
+"Income Tax Refund ₹8,200 — Claim Now",noreply@sbi-secure.digital,microsoft-support-alert.pw,1,1,0,1,26,1,1,3,0,phishing
+Paytm: Transaction successful ₹250,shipment-tracking@amazon.in,https://www.netflix.com/,0,0,1,0,24,0,0,3,1,safe
+HDFC Bank: Your credit card bill is generated,account-security-noreply@accountprotection.microsoft.com,https://www.bsnl.co.in/,0,0,1,0,23,0,0,3,0,safe
+Axis Bank: Transaction declined — Verify now,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,1,22,1,1,2,1,phishing
+EPFO Alert: KYC verification required,billing@apple-id.top,paypal-secure-login.cf,1,1,0,0,22,1,1,4,0,phishing
+GitHub: Security advisory for your repository,no_reply@email.apple.com,https://www.uidai.gov.in/,1,0,1,0,25,0,0,1,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,alert@hdfcbank-update.xyz,onlinesbi.digital,1,1,0,0,17,1,1,1,1,phishing
+Axis Bank: Transaction declined — Verify now,alert@hdfcbank-update.xyz,amazon-order-verify.ml,1,1,0,0,22,1,1,3,1,phishing
+Flipkart: Your order is out for delivery,no_reply@email.apple.com,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+IRCTC Booking Confirmation — PNR 1234567890,shipment-tracking@amazon.in,https://www.microsoft.com/,1,0,1,0,26,0,0,2,1,safe
+Zomato: Your order is on the way!,service@paypal.com,https://www.twitter.com/,0,0,1,0,24,0,0,1,1,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",noreply@sbi-secure.digital,onlinesbi.digital,1,1,0,0,17,1,1,2,1,phishing
+Google: Sign-in attempt from unknown device,billing@apple-id.top,irctc-booking-confirm.tk,1,1,0,1,24,1,1,3,1,phishing
+Your Netflix subscription has expired,orders@amazon-verify.ml,apple-id-suspended.top,1,1,0,0,22,1,1,2,0,phishing
+Google: Your monthly Google One summary,no-reply@accounts.google.com,https://www.linkedin.com/,0,0,1,0,25,0,0,2,0,safe
+Paytm: Transaction successful ₹250,no-reply@accounts.google.com,https://www.microsoft.com/,1,0,1,0,26,0,0,3,0,safe
+Microsoft 365: Your subscription renewed,no-reply@accounts.google.com,https://www.incometax.gov.in/,0,0,1,0,29,0,0,3,0,safe
+Your IRCTC ticket has been cancelled — Refund pending,billing@apple-id.top,hdfc-account-blocked.ml,1,1,0,1,23,1,1,2,1,phishing
+Your Netflix subscription has expired,support@icici-bank.tk,axisbank-login-verify.xyz,1,1,0,1,25,1,1,3,1,phishing
+"Income Tax Refund ₹8,200 — Claim Now",deals@flipkart-offer.cf,icici-secure-banking.ga,1,1,0,0,23,1,1,5,1,phishing
+PayPal: You sent a payment,alerts@onlinesbi.sbi,https://www.reddit.com/,0,0,1,0,23,0,0,2,0,safe
+HDFC Bank: Your credit card bill is generated,noreply@icicibank.com,https://www.icicibank.com/,1,0,1,0,26,0,0,3,0,safe
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,hdfcbank-secure.xyz,1,1,0,0,19,1,1,3,1,phishing
+Zomato: Your order is on the way!,noreply@hdfcbank.com,https://www.onlinesbi.sbi/,1,0,1,0,26,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,info@netflix.com,https://www.icicibank.com/,1,0,1,0,26,0,0,3,1,safe
+Microsoft: Your account will be deleted in 24 hours,no-reply@google-alerts.ga,income-tax-refund-portal.ml,1,1,0,0,27,1,1,2,0,phishing
+Your SBI account statement is ready,noreply@flipkart.com,https://www.google.com/,1,0,1,0,23,0,0,3,1,safe
+Google: Sign-in attempt from unknown device,orders@amazon-verify.ml,irctc-booking-confirm.tk,1,1,0,0,24,1,1,5,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,service@paypal.com,https://www.youtube.com/,1,0,1,0,24,0,0,3,0,safe
+PayPal: Unusual login detected,alert@hdfcbank-update.xyz,icici-secure-banking.ga,1,1,0,0,23,1,1,4,0,phishing
+HDFC Bank: Your credit card bill is generated,noreply@flipkart.com,https://www.stackoverflow.com/,1,0,1,0,30,0,0,3,0,safe
+PayPal: Unusual login detected,noreply@sbi-secure.digital,irctc-booking-confirm.tk,1,1,0,0,24,1,1,3,0,phishing
+EPFO Alert: KYC verification required,support@icici-bank.tk,login-flipkart-secure.cf,1,1,0,1,24,1,1,2,1,phishing
+"Income Tax Refund ₹8,200 — Claim Now",deals@flipkart-offer.cf,paytm-kyc-update.tk,1,1,0,0,19,1,1,3,1,phishing
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,income-tax-refund-portal.ml,1,1,0,0,27,1,1,4,0,phishing
+Netflix: New shows added this month,shipment-tracking@amazon.in,https://www.youtube.com/,0,0,1,0,24,0,0,2,1,safe
+Axis Bank: Transaction declined — Verify now,info@netflx-update.xyz,paypal-secure-login.cf,1,1,0,0,22,1,1,4,1,phishing
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,income-tax-refund-portal.ml,1,1,0,0,27,1,1,5,0,phishing
+Your SBI account has been suspended,alert@hdfcbank-update.xyz,netflx-account.xyz,1,1,0,0,18,1,1,3,1,phishing
+EPFO Alert: KYC verification required,support@icici-bank.tk,epf-claim-update.cf,1,1,0,1,19,1,1,1,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,info@netflx-update.xyz,netflx-account.xyz,1,1,0,1,18,1,1,2,1,phishing
+Income Tax: Your ITR has been processed,noreply@icicibank.com,https://www.jio.com/,1,0,1,0,20,0,0,1,0,safe
+UIDAI: Update your Aadhaar mobile number,service@paypal-secure.cf,hdfcbank-secure.xyz,1,1,0,1,19,1,1,1,1,phishing
+URGENT: Verify your HDFC account now,orders@amazon-verify.ml,paypal-secure-login.cf,1,1,0,0,22,1,1,1,1,phishing
+Google: Your monthly Google One summary,info@netflix.com,https://www.bsnl.co.in/,1,0,1,0,23,0,0,3,1,safe
+Paytm: Transaction successful ₹250,alerts@onlinesbi.sbi,https://www.github.com/,0,0,1,0,23,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,service@paypal.com,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+UIDAI: Update your Aadhaar mobile number,no-reply@google-alerts.ga,uidai-update-mobile.online,1,1,0,1,26,1,1,1,0,phishing
+GitHub: Security advisory for your repository,noreply@flipkart.com,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+Amazon: Your order has been shipped,account-security-noreply@accountprotection.microsoft.com,https://www.reddit.com/,0,0,1,0,23,0,0,2,1,safe
+Your SBI account statement is ready,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,1,1,safe
+Flipkart: Your order is out for delivery,noreply@hdfcbank.com,https://www.nsdl.com/,0,0,1,0,21,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,noreply@flipkart.com,https://www.facebook.com/,0,0,1,0,25,0,0,1,1,safe
+PayPal: You sent a payment,account-security-noreply@accountprotection.microsoft.com,https://www.paypal.com/,0,0,1,0,23,0,0,1,0,safe
+Google: Sign-in attempt from unknown device,support@icici-bank.tk,hdfcbank-secure.xyz,1,1,0,1,19,1,1,4,0,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",info@netflx-update.xyz,income-tax-refund-portal.ml,1,1,0,1,27,1,1,5,1,phishing
+EPFO: Monthly PF contribution credited,info@netflix.com,https://www.instagram.com/,1,0,1,0,26,0,0,3,0,safe
+Axis Bank: Transaction declined — Verify now,billing@apple-id.top,microsoft-support-alert.pw,1,1,0,0,26,1,1,3,1,phishing
+Your SBI account statement is ready,no_reply@email.apple.com,https://www.microsoft.com/,0,0,1,0,26,0,0,1,0,safe
+Your SBI account statement is ready,account-security-noreply@accountprotection.microsoft.com,https://www.stackoverflow.com/,0,0,1,0,30,0,0,2,0,safe
+Your SBI account has been suspended,alert@hdfcbank-update.xyz,amazon-order-verify.ml,1,1,0,0,22,1,1,4,0,phishing
+Google: Sign-in attempt from unknown device,orders@amazon-verify.ml,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,0,phishing
+Your Paytm wallet is blocked,service@paypal-secure.cf,login-flipkart-secure.cf,1,1,0,0,24,1,1,2,1,phishing
+"Income Tax Refund ₹8,200 — Claim Now",billing@apple-id.top,apple-id-suspended.top,1,1,0,1,22,1,1,3,1,phishing
+Paytm: Transaction successful ₹250,service@paypal.com,https://www.facebook.com/,0,0,1,0,25,0,0,1,1,safe
+GitHub: Security advisory for your repository,service@paypal.com,https://www.zomato.com/,0,0,1,0,23,0,0,3,0,safe
+Google: Your monthly Google One summary,noreply@hdfcbank.com,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+HDFC Bank: Your credit card bill is generated,noreply@icicibank.com,https://www.flipkart.com/,0,0,1,0,25,0,0,1,0,safe
+Amazon: Your order has been shipped,account-security-noreply@accountprotection.microsoft.com,https://www.reddit.com/,1,0,1,0,23,0,0,3,0,safe
+PayPal: Unusual login detected,noreply@sbi-secure.digital,amazon-order-verify.ml,1,1,0,0,22,1,1,4,0,phishing
+PayPal: Unusual login detected,service@paypal-secure.cf,irctc-booking-confirm.tk,1,1,0,0,24,1,1,2,1,phishing
+EPFO: Monthly PF contribution credited,noreply@hdfcbank.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,0,safe
+Netflix: New shows added this month,info@netflix.com,https://www.wikipedia.org/,1,0,1,0,26,0,0,2,1,safe
+EPFO: Monthly PF contribution credited,account-security-noreply@accountprotection.microsoft.com,https://www.icicibank.com/,0,0,1,0,26,0,0,1,0,safe
+GitHub: Security advisory for your repository,noreply@icicibank.com,https://www.amazon.com/,1,0,1,0,23,0,0,1,0,safe
+EPFO: Monthly PF contribution credited,alerts@onlinesbi.sbi,https://www.vodafone.in/,0,0,1,0,24,0,0,3,1,safe
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,google-verify-now.ga,1,1,0,0,20,1,1,4,1,phishing
+Axis Bank: Transaction declined — Verify now,no-reply@google-alerts.ga,epf-claim-update.cf,1,1,0,1,19,1,1,3,1,phishing
+URGENT: Verify your HDFC account now,orders@amazon-verify.ml,hdfc-account-blocked.ml,1,1,0,1,23,1,1,5,0,phishing
+EPFO Alert: KYC verification required,no-reply@google-alerts.ga,irctc-booking-confirm.tk,1,1,0,0,24,1,1,4,0,phishing
+Your Netflix subscription has expired,no-reply@google-alerts.ga,epf-claim-update.cf,1,1,0,0,19,1,1,5,0,phishing
+LinkedIn: You have 3 new connection requests,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,3,1,safe
+ICICI: Your credit card is blocked,orders@amazon-verify.ml,icici-secure-banking.ga,1,1,0,0,23,1,1,5,0,phishing
+Amazon: Your order has been shipped,no-reply@accounts.google.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,3,1,safe
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,icici-bank-update.tk,1,1,0,0,20,1,1,5,0,phishing
+Microsoft: Your account will be deleted in 24 hours,info@netflx-update.xyz,axisbank-login-verify.xyz,1,1,0,0,25,1,1,2,0,phishing
+UIDAI: Update your Aadhaar mobile number,alert@hdfcbank-update.xyz,microsoft-support-alert.pw,1,1,0,0,26,1,1,3,0,phishing
+LinkedIn: You have 3 new connection requests,info@netflix.com,https://www.facebook.com/,0,0,1,0,25,0,0,2,0,safe
+EPFO: Monthly PF contribution credited,account-security-noreply@accountprotection.microsoft.com,https://www.reddit.com/,1,0,1,0,23,0,0,2,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no_reply@email.apple.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,3,1,safe
+PayPal: Unusual login detected,service@paypal-secure.cf,paytm-kyc-update.tk,1,1,0,0,19,1,1,4,1,phishing
+Google: Your monthly Google One summary,alerts@onlinesbi.sbi,https://www.instagram.com/,0,0,1,0,26,0,0,1,1,safe
+Paytm: Transaction successful ₹250,noreply@hdfcbank.com,https://www.zomato.com/,0,0,1,0,23,0,0,2,1,safe
+Flipkart: Your order is out for delivery,info@netflix.com,https://www.github.com/,0,0,1,0,23,0,0,3,0,safe
+Netflix: New shows added this month,no-reply@accounts.google.com,https://www.wikipedia.org/,0,0,1,0,26,0,0,2,0,safe
+Google: Your monthly Google One summary,noreply@flipkart.com,https://www.swiggy.com/,1,0,1,0,23,0,0,1,0,safe
+Microsoft: Your account will be deleted in 24 hours,orders@amazon-verify.ml,sbi-net-banking.digital,1,1,0,1,23,1,1,2,0,phishing
+GitHub: Security advisory for your repository,noreply@hdfcbank.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,2,0,safe
+Microsoft: Your account will be deleted in 24 hours,noreply@sbi-secure.digital,icici-bank-update.tk,1,1,0,1,20,1,1,5,0,phishing
+PayPal: You sent a payment,no-reply@accounts.google.com,https://www.instagram.com/,0,0,1,0,26,0,0,3,1,safe
+Microsoft 365: Your subscription renewed,shipment-tracking@amazon.in,https://www.paypal.com/,0,0,1,0,23,0,0,2,0,safe
+PayPal: Unusual login detected,service@paypal-secure.cf,microsoft-support-alert.pw,1,1,0,0,26,1,1,4,1,phishing
+"Income Tax Refund ₹8,200 — Claim Now",support@icici-bank.tk,epf-claim-update.cf,1,1,0,0,19,1,1,1,0,phishing
+Netflix: New shows added this month,alerts@onlinesbi.sbi,https://www.google.com/,1,0,1,0,23,0,0,3,1,safe
+GitHub: Security advisory for your repository,noreply@hdfcbank.com,https://www.tatacliq.com/,1,0,1,0,25,0,0,1,0,safe
+PayPal: You sent a payment,no-reply@accounts.google.com,https://www.youtube.com/,1,0,1,0,24,0,0,3,1,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",noreply@sbi-secure.digital,paytm-kyc-update.tk,1,1,0,0,19,1,1,1,0,phishing
+PayPal: Unusual login detected,deals@flipkart-offer.cf,icici-secure-banking.ga,1,1,0,1,23,1,1,3,0,phishing
+LinkedIn: You have 3 new connection requests,service@paypal.com,https://www.microsoft.com/,0,0,1,0,26,0,0,2,0,safe
+Your SBI account statement is ready,info@netflix.com,https://www.netflix.com/,0,0,1,0,24,0,0,1,0,safe
+PayPal: Unusual login detected,support@microsoft-help.pw,paypal-secure-login.cf,1,1,0,0,22,1,1,3,1,phishing
+Income Tax: Your ITR has been processed,noreply@flipkart.com,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+Flipkart: Your order is out for delivery,alerts@onlinesbi.sbi,https://www.stackoverflow.com/,1,0,1,0,30,0,0,2,1,safe
+Your SBI account statement is ready,shipment-tracking@amazon.in,https://www.youtube.com/,0,0,1,0,24,0,0,1,0,safe
+Income Tax: Your ITR has been processed,no-reply@accounts.google.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,3,0,safe
+EPFO Alert: KYC verification required,support@microsoft-help.pw,login-flipkart-secure.cf,1,1,0,0,24,1,1,4,1,phishing
+URGENT: Verify your HDFC account now,support@icici-bank.tk,epf-claim-update.cf,1,1,0,0,19,1,1,2,0,phishing
+Your SBI account has been suspended,billing@apple-id.top,amazon-order-verify.ml,1,1,0,0,22,1,1,5,1,phishing
+Axis Bank: Transaction declined — Verify now,service@paypal-secure.cf,hdfcbank-secure.xyz,1,1,0,1,19,1,1,3,0,phishing
+"Income Tax Refund ₹8,200 — Claim Now",info@netflx-update.xyz,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,3,0,phishing
+EPFO Alert: KYC verification required,service@paypal-secure.cf,amazon-order-verify.ml,1,1,0,1,22,1,1,1,1,phishing
+Axis Bank: Transaction declined — Verify now,support@icici-bank.tk,icici-bank-update.tk,1,1,0,0,20,1,1,3,1,phishing
+Google: Sign-in attempt from unknown device,noreply@sbi-secure.digital,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,2,1,phishing
+EPFO Alert: KYC verification required,support@microsoft-help.pw,amazon-order-verify.ml,1,1,0,1,22,1,1,4,1,phishing
+LinkedIn: You have 3 new connection requests,noreply@icicibank.com,https://www.facebook.com/,0,0,1,0,25,0,0,2,1,safe
+Microsoft: Your account will be deleted in 24 hours,deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,5,0,phishing
+UIDAI: Update your Aadhaar mobile number,alert@hdfcbank-update.xyz,login-flipkart-secure.cf,1,1,0,1,24,1,1,1,0,phishing
+EPFO Alert: KYC verification required,info@netflx-update.xyz,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,0,phishing
+LinkedIn: You have 3 new connection requests,no_reply@email.apple.com,https://www.flipkart.com/,0,0,1,0,25,0,0,3,1,safe
+URGENT: Verify your HDFC account now,noreply@sbi-secure.digital,icici-secure-banking.ga,1,1,0,1,23,1,1,2,0,phishing
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.zomato.com/,0,0,1,0,23,0,0,2,0,safe
+Flipkart: Your order is out for delivery,noreply@hdfcbank.com,https://www.kotak.com/,0,0,1,0,22,0,0,3,1,safe
+Income Tax: Your ITR has been processed,account-security-noreply@accountprotection.microsoft.com,https://www.github.com/,0,0,1,0,23,0,0,3,1,safe
+Your Netflix subscription has expired,billing@apple-id.top,uidai-aadhaar-verify.pw,1,1,0,1,23,1,1,1,1,phishing
+EPFO: Monthly PF contribution credited,noreply@hdfcbank.com,https://www.google.com/,0,0,1,0,23,0,0,2,0,safe
+Microsoft: Your account will be deleted in 24 hours,billing@apple-id.top,uidai-update-mobile.online,1,1,0,0,26,1,1,1,1,phishing
+Your SBI account has been suspended,info@netflx-update.xyz,epf-claim-update.cf,1,1,0,0,19,1,1,1,0,phishing
+"Income Tax Refund ₹8,200 — Claim Now",alert@hdfcbank-update.xyz,irctc-booking-confirm.tk,1,1,0,1,24,1,1,4,0,phishing
+Income Tax: Your ITR has been processed,alerts@onlinesbi.sbi,https://www.bsnl.co.in/,1,0,1,0,23,0,0,2,0,safe
+Zomato: Your order is on the way!,service@paypal.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,3,1,safe
+Income Tax: Your ITR has been processed,alerts@onlinesbi.sbi,https://www.amazon.com/,0,0,1,0,23,0,0,2,1,safe
+Paytm: Transaction successful ₹250,noreply@flipkart.com,https://www.netflix.com/,1,0,1,0,24,0,0,3,0,safe
+URGENT: Verify your HDFC account now,no-reply@google-alerts.ga,irctc-booking-confirm.tk,1,1,0,0,24,1,1,1,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,billing@apple-id.top,icici-bank-update.tk,1,1,0,0,20,1,1,4,1,phishing
+Microsoft 365: Your subscription renewed,service@paypal.com,https://www.youtube.com/,0,0,1,0,24,0,0,1,0,safe
+URGENT: Verify your HDFC account now,support@microsoft-help.pw,amazon-order-verify.ml,1,1,0,0,22,1,1,2,1,phishing
+EPFO: Monthly PF contribution credited,no_reply@email.apple.com,https://www.linkedin.com/,0,0,1,0,25,0,0,1,0,safe
+Microsoft 365: Your subscription renewed,shipment-tracking@amazon.in,https://www.paytm.com/,0,0,1,0,22,0,0,3,0,safe
+Amazon Order Cancelled — Click to verify,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,1,22,1,1,2,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,info@netflx-update.xyz,hdfcbank-secure.xyz,1,1,0,1,19,1,1,3,1,phishing
+Your Netflix subscription has expired,service@paypal-secure.cf,paypal-secure-login.cf,1,1,0,0,22,1,1,4,0,phishing
+Microsoft 365: Your subscription renewed,no_reply@email.apple.com,https://www.linkedin.com/,0,0,1,0,25,0,0,3,0,safe
+Netflix: New shows added this month,account-security-noreply@accountprotection.microsoft.com,https://www.stackoverflow.com/,0,0,1,0,30,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,noreply@icicibank.com,https://www.netflix.com/,0,0,1,0,24,0,0,2,1,safe
+Income Tax: Your ITR has been processed,no-reply@accounts.google.com,https://www.hdfcbank.com/,1,0,1,0,25,0,0,3,1,safe
+HDFC Bank: Your credit card bill is generated,info@netflix.com,https://www.paytm.com/,0,0,1,0,22,0,0,1,1,safe
+ICICI: Your credit card is blocked,info@netflx-update.xyz,uidai-update-mobile.online,1,1,0,1,26,1,1,5,1,phishing
+Your Paytm wallet is blocked,noreply@sbi-secure.digital,login-flipkart-secure.cf,1,1,0,0,24,1,1,5,0,phishing
+EPFO Alert: KYC verification required,info@netflx-update.xyz,axisbank-login-verify.xyz,1,1,0,1,25,1,1,1,0,phishing
+IRCTC Booking Confirmation — PNR 1234567890,info@netflix.com,https://www.linkedin.com/,1,0,1,0,25,0,0,3,0,safe
+IRCTC Booking Confirmation — PNR 1234567890,no_reply@email.apple.com,https://www.uidai.gov.in/,1,0,1,0,25,0,0,3,1,safe
+Microsoft: Your account will be deleted in 24 hours,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,1,22,1,1,4,0,phishing
+UIDAI: Update your Aadhaar mobile number,orders@amazon-verify.ml,uidai-update-mobile.online,1,1,0,0,26,1,1,4,0,phishing
+Your Paytm wallet is blocked,no-reply@google-alerts.ga,income-tax-refund-portal.ml,1,1,0,0,27,1,1,1,0,phishing
+ICICI: Your credit card is blocked,support@icici-bank.tk,paypal-secure-login.cf,1,1,0,1,22,1,1,2,0,phishing
+Microsoft: Your account will be deleted in 24 hours,alert@hdfcbank-update.xyz,google-verify-now.ga,1,1,0,1,20,1,1,1,1,phishing
+URGENT: Verify your HDFC account now,orders@amazon-verify.ml,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,0,phishing
+HDFC Bank: Your credit card bill is generated,no_reply@email.apple.com,https://www.icicibank.com/,1,0,1,0,26,0,0,1,1,safe
+PayPal: Unusual login detected,deals@flipkart-offer.cf,google-verify-now.ga,1,1,0,0,20,1,1,3,1,phishing
+Your Paytm wallet is blocked,deals@flipkart-offer.cf,irctc-booking-confirm.tk,1,1,0,0,24,1,1,5,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,no-reply@google-alerts.ga,netflx-account.xyz,1,1,0,0,18,1,1,5,0,phishing
+GitHub: Security advisory for your repository,info@netflix.com,https://www.twitter.com/,0,0,1,0,24,0,0,1,0,safe
+LinkedIn: You have 3 new connection requests,shipment-tracking@amazon.in,https://www.paypal.com/,0,0,1,0,23,0,0,2,0,safe
+Google: Your monthly Google One summary,no_reply@email.apple.com,https://www.reddit.com/,1,0,1,0,23,0,0,2,1,safe
+Income Tax: Your ITR has been processed,noreply@flipkart.com,https://www.paypal.com/,1,0,1,0,23,0,0,3,0,safe
+"Flipkart: You won ₹10,000 voucher — Claim today",alert@hdfcbank-update.xyz,uidai-aadhaar-verify.pw,1,1,0,0,23,1,1,1,1,phishing
+EPFO: Monthly PF contribution credited,service@paypal.com,https://www.paypal.com/,0,0,1,0,23,0,0,3,1,safe
+Paytm: Transaction successful ₹250,account-security-noreply@accountprotection.microsoft.com,https://www.twitter.com/,0,0,1,0,24,0,0,1,0,safe
+EPFO Alert: KYC verification required,service@paypal-secure.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,1,1,phishing
+Amazon Order Cancelled — Click to verify,noreply@sbi-secure.digital,paypal-secure-login.cf,1,1,0,0,22,1,1,5,1,phishing
+PayPal: Unusual login detected,service@paypal-secure.cf,paytm-kyc-update.tk,1,1,0,1,19,1,1,3,1,phishing
+Zomato: Your order is on the way!,no-reply@accounts.google.com,https://www.zomato.com/,1,0,1,0,23,0,0,2,0,safe
+Google: Your monthly Google One summary,alerts@onlinesbi.sbi,https://www.reddit.com/,1,0,1,0,23,0,0,1,1,safe
+LinkedIn: You have 3 new connection requests,service@paypal.com,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,epf-claim-update.cf,1,1,0,0,19,1,1,4,1,phishing
+HDFC Bank: Your credit card bill is generated,account-security-noreply@accountprotection.microsoft.com,https://www.kotak.com/,1,0,1,0,22,0,0,3,1,safe
+Income Tax: Your ITR has been processed,noreply@icicibank.com,https://www.flipkart.com/,0,0,1,0,25,0,0,3,1,safe
+UIDAI: Update your Aadhaar mobile number,deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,1,27,1,1,4,0,phishing
+GitHub: Security advisory for your repository,noreply@icicibank.com,https://www.epfindia.gov.in/,0,0,1,0,28,0,0,2,0,safe
+Axis Bank: Transaction declined — Verify now,info@netflx-update.xyz,income-tax-refund-portal.ml,1,1,0,0,27,1,1,1,1,phishing
+HDFC Bank: Your credit card bill is generated,alerts@onlinesbi.sbi,https://www.apple.com/,0,0,1,0,22,0,0,3,0,safe
+LinkedIn: You have 3 new connection requests,shipment-tracking@amazon.in,https://www.netflix.com/,0,0,1,0,24,0,0,3,0,safe
+Axis Bank: Transaction declined — Verify now,info@netflx-update.xyz,onlinesbi.digital,1,1,0,0,17,1,1,2,0,phishing
+Google: Sign-in attempt from unknown device,alert@hdfcbank-update.xyz,icici-secure-banking.ga,1,1,0,1,23,1,1,2,1,phishing
+Your Netflix subscription has expired,noreply@sbi-secure.digital,apple-id-suspended.top,1,1,0,0,22,1,1,5,0,phishing
+HDFC Bank: Your credit card bill is generated,noreply@hdfcbank.com,https://www.youtube.com/,1,0,1,0,24,0,0,2,0,safe
+Microsoft: Your account will be deleted in 24 hours,service@paypal-secure.cf,epf-claim-update.cf,1,1,0,0,19,1,1,3,0,phishing
+PayPal: You sent a payment,service@paypal.com,https://www.uidai.gov.in/,1,0,1,0,25,0,0,2,0,safe
+Amazon Order Cancelled — Click to verify,support@microsoft-help.pw,hdfcbank-secure.xyz,1,1,0,0,19,1,1,4,0,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",service@paypal-secure.cf,netflx-account.xyz,1,1,0,0,18,1,1,1,1,phishing
+EPFO: Monthly PF contribution credited,shipment-tracking@amazon.in,https://www.facebook.com/,0,0,1,0,25,0,0,3,1,safe
+PayPal: Unusual login detected,billing@apple-id.top,google-verify-now.ga,1,1,0,0,20,1,1,2,0,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",deals@flipkart-offer.cf,hdfc-account-blocked.ml,1,1,0,0,23,1,1,4,1,phishing
+ICICI: Your credit card is blocked,info@netflx-update.xyz,axisbank-login-verify.xyz,1,1,0,1,25,1,1,3,1,phishing
+Your SBI account has been suspended,no-reply@google-alerts.ga,paypal-secure-login.cf,1,1,0,0,22,1,1,1,0,phishing
+PayPal: You sent a payment,noreply@icicibank.com,https://www.zomato.com/,0,0,1,0,23,0,0,3,1,safe
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.kotak.com/,0,0,1,0,22,0,0,2,1,safe
+Microsoft 365: Your subscription renewed,noreply@icicibank.com,https://www.youtube.com/,0,0,1,0,24,0,0,3,0,safe
+Google: Your monthly Google One summary,no-reply@accounts.google.com,https://www.bsnl.co.in/,0,0,1,0,23,0,0,1,0,safe
+Flipkart: Your order is out for delivery,service@paypal.com,https://www.myntra.com/,0,0,1,0,23,0,0,2,0,safe
+EPFO Alert: KYC verification required,info@netflx-update.xyz,amazon-order-verify.ml,1,1,0,0,22,1,1,4,1,phishing
+HDFC Bank: Your credit card bill is generated,service@paypal.com,https://www.onlinesbi.sbi/,1,0,1,0,26,0,0,3,0,safe
+Microsoft 365: Your subscription renewed,no-reply@accounts.google.com,https://www.paytm.com/,0,0,1,0,22,0,0,3,0,safe
+Paytm: Transaction successful ₹250,shipment-tracking@amazon.in,https://www.youtube.com/,1,0,1,0,24,0,0,2,1,safe
+Income Tax: Your ITR has been processed,account-security-noreply@accountprotection.microsoft.com,https://www.airtel.in/,0,0,1,0,22,0,0,2,1,safe
+Microsoft: Your account will be deleted in 24 hours,deals@flipkart-offer.cf,irctc-booking-confirm.tk,1,1,0,0,24,1,1,4,1,phishing
+Your IRCTC ticket has been cancelled — Refund pending,noreply@sbi-secure.digital,google-verify-now.ga,1,1,0,0,20,1,1,2,1,phishing
+Axis Bank: Transaction declined — Verify now,deals@flipkart-offer.cf,paypal-secure-login.cf,1,1,0,0,22,1,1,5,1,phishing
+Netflix: New shows added this month,account-security-noreply@accountprotection.microsoft.com,https://www.reddit.com/,0,0,1,0,23,0,0,3,0,safe
+"Income Tax Refund ₹8,200 — Claim Now",alert@hdfcbank-update.xyz,microsoft-support-alert.pw,1,1,0,0,26,1,1,2,0,phishing
+Your IRCTC ticket has been cancelled — Refund pending,service@paypal-secure.cf,onlinesbi.digital,1,1,0,0,17,1,1,4,1,phishing
+Netflix: New shows added this month,no-reply@accounts.google.com,https://www.onlinesbi.sbi/,1,0,1,0,26,0,0,1,0,safe
+Your Netflix subscription has expired,noreply@sbi-secure.digital,sbi-net-banking.digital,1,1,0,0,23,1,1,5,0,phishing
+Google: Your monthly Google One summary,account-security-noreply@accountprotection.microsoft.com,https://www.amazon.com/,1,0,1,0,23,0,0,1,1,safe
+PayPal: You sent a payment,no_reply@email.apple.com,https://www.microsoft.com/,1,0,1,0,26,0,0,2,1,safe
+Google: Sign-in attempt from unknown device,info@netflx-update.xyz,paypal-secure-login.cf,1,1,0,0,22,1,1,1,1,phishing
+Your SBI account statement is ready,no_reply@email.apple.com,https://www.swiggy.com/,1,0,1,0,23,0,0,2,0,safe
+GitHub: Security advisory for your repository,no-reply@accounts.google.com,https://www.hdfcbank.com/,0,0,1,0,25,0,0,3,0,safe
+UIDAI: Update your Aadhaar mobile number,deals@flipkart-offer.cf,income-tax-refund-portal.ml,1,1,0,0,27,1,1,4,1,phishing
+Netflix: New shows added this month,no_reply@email.apple.com,https://www.flipkart.com/,0,0,1,0,25,0,0,1,0,safe
+Google: Sign-in attempt from unknown device,no-reply@google-alerts.ga,irctc-booking-confirm.tk,1,1,0,1,24,1,1,4,0,phishing
+"Flipkart: You won ₹10,000 voucher — Claim today",billing@apple-id.top,hdfcbank-secure.xyz,1,1,0,0,19,1,1,3,1,phishing
+Your SBI account statement is ready,alerts@onlinesbi.sbi,https://www.github.com/,0,0,1,0,23,0,0,1,1,safe
+EPFO: Monthly PF contribution credited,account-security-noreply@accountprotection.microsoft.com,https://www.airtel.in/,0,0,1,0,22,0,0,3,1,safe
+ICICI: Your credit card is blocked,no-reply@google-alerts.ga,icici-secure-banking.ga,1,1,0,1,23,1,1,4,1,phishing

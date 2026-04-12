@@ -1,0 +1,701 @@
+message,url,has_url,url_is_phishing,has_urgency,requests_personal_info,has_prize_claim,sender_type,message_length,label
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,1,unknown,85,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,telecom,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,1,unknown,85,smishing
+Your Aadhaar is blocked. Update details at: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,0,unknown,67,smishing
+Your Aadhaar is blocked. Update details at: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,unknown,62,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,bank,65,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,1,unknown,92,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,0,international,85,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,international,88,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,0,international,89,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+Amazon: Your account is locked due to suspicious activity. Verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,92,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: google-verify-now.ga",google-verify-now.ga,1,1,1,1,1,international,89,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+Dear customer your SBI account will be blocked. Click to verify: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,international,91,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,premium_sms,90,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,89,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,telecom,77,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: income-tax-refund-portal.ml",income-tax-refund-portal.ml,1,1,1,1,1,international,96,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,0,international,87,smishing
+Paytm KYC expired. Your wallet blocked. Update now: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,unknown,72,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,0,international,87,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,bank,77,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,telecom,68,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,telecom,67,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,international,81,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,premium_sms,86,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,0,unknown,90,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: netflx-account.xyz",netflx-account.xyz,1,1,1,1,1,international,82,smishing
+You have won an iPhone 15. Click to claim your prize: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,1,international,73,smishing
+You have won an iPhone 15. Click to claim your prize: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,0,premium_sms,76,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,government,66,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,telecom,73,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,bank,77,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,telecom,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,premium_sms,83,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: uidai-aadhaar-verify.pw",uidai-aadhaar-verify.pw,1,1,1,1,0,unknown,87,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,government,66,safe
+Amazon: Your account is locked due to suspicious activity. Verify: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,1,unknown,86,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,0,international,87,smishing
+Dear customer your SBI account will be blocked. Click to verify: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,0,unknown,84,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,telecom,65,safe
+Amazon: Your account is locked due to suspicious activity. Verify: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,unknown,93,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: apple-id-suspended.top",apple-id-suspended.top,1,1,1,1,0,unknown,83,smishing
+Paytm KYC expired. Your wallet blocked. Update now: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,unknown,72,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,bank,68,safe
+Dear customer your SBI account will be blocked. Click to verify: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,0,international,87,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,bank,70,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,bank,77,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,1,international,80,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,international,80,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,1,premium_sms,85,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,bank,71,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,0,international,95,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,government,68,safe
+You have won an iPhone 15. Click to claim your prize: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,0,international,80,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,premium_sms,87,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,international,86,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,telecom,73,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,government,68,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,unknown,90,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,unknown,91,smishing
+Your Aadhaar is blocked. Update details at: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,0,unknown,67,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+Your Aadhaar is blocked. Update details at: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,premium_sms,64,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,0,international,81,smishing
+You have won an iPhone 15. Click to claim your prize: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,premium_sms,78,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,telecom,68,safe
+Your Aadhaar is blocked. Update details at: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,premium_sms,62,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+Paytm KYC expired. Your wallet blocked. Update now: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,unknown,78,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,bank,70,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,bank,68,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,ecommerce,77,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,telecom,70,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,1,unknown,84,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,telecom,68,safe
+Amazon: Your account is locked due to suspicious activity. Verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,international,92,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,0,unknown,84,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,0,international,91,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,0,international,89,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,international,80,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,1,premium_sms,92,smishing
+Paytm KYC expired. Your wallet blocked. Update now: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,international,75,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+You have won an iPhone 15. Click to claim your prize: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,unknown,74,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: amazon-order-verify.ml,amazon-order-verify.ml,1,1,1,1,0,international,85,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,0,premium_sms,86,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,government,65,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,ecommerce,66,safe
+Your Aadhaar is blocked. Update details at: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,premium_sms,68,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: uidai-aadhaar-verify.pw",uidai-aadhaar-verify.pw,1,1,1,1,1,international,85,smishing
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,international,78,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,89,smishing
+Paytm KYC expired. Your wallet blocked. Update now: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,1,unknown,71,smishing
+Paytm KYC expired. Your wallet blocked. Update now: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,international,71,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,bank,77,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,0,unknown,92,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: login-flipkart-secure.cf",login-flipkart-secure.cf,1,1,1,1,1,unknown,93,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,premium_sms,91,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,bank,65,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,telecom,70,safe
+Amazon: Your account is locked due to suspicious activity. Verify: amazon-order-verify.ml,amazon-order-verify.ml,1,1,1,1,0,premium_sms,89,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,telecom,70,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,government,71,safe
+You have won an iPhone 15. Click to claim your prize: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,0,unknown,76,smishing
+Your Aadhaar is blocked. Update details at: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,0,premium_sms,63,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,government,65,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,0,international,80,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,telecom,77,safe
+Paytm KYC expired. Your wallet blocked. Update now: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,international,77,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,telecom,77,safe
+Amazon: Your account is locked due to suspicious activity. Verify: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,premium_sms,87,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,ecommerce,67,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,government,71,safe
+Amazon: Your account is locked due to suspicious activity. Verify: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,premium_sms,85,smishing
+You have won an iPhone 15. Click to claim your prize: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,1,premium_sms,78,smishing
+Dear customer your SBI account will be blocked. Click to verify: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,1,international,88,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,international,83,smishing
+Your Aadhaar is blocked. Update details at: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,unknown,62,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,1,international,87,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,bank,68,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,ecommerce,65,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+Dear customer your SBI account will be blocked. Click to verify: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,unknown,92,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,unknown,83,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,telecom,68,safe
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,bank,70,safe
+Dear customer your SBI account will be blocked. Click to verify: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,unknown,85,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,telecom,66,safe
+Paytm KYC expired. Your wallet blocked. Update now: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,premium_sms,70,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,unknown,85,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,ecommerce,68,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+Dear customer your SBI account will be blocked. Click to verify: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,international,84,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,ecommerce,67,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,government,65,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,international,88,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,telecom,77,safe
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,unknown,76,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,0,international,92,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,international,92,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,telecom,70,safe
+Dear customer your SBI account will be blocked. Click to verify: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,international,89,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,international,86,smishing
+Your Aadhaar is blocked. Update details at: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,unknown,70,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,bank,65,safe
+You have won an iPhone 15. Click to claim your prize: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,unknown,77,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Your Aadhaar is blocked. Update details at: onlinesbi.digital,onlinesbi.digital,1,1,1,1,1,unknown,61,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+Your Aadhaar is blocked. Update details at: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,0,premium_sms,63,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,0,international,81,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,0,premium_sms,90,smishing
+Your Aadhaar is blocked. Update details at: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,0,premium_sms,70,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: google-verify-now.ga",google-verify-now.ga,1,1,1,1,0,international,84,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,unknown,87,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,89,smishing
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,unknown,78,smishing
+Your Aadhaar is blocked. Update details at: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,premium_sms,70,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,89,smishing
+Your Aadhaar is blocked. Update details at: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,unknown,64,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,ecommerce,65,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,unknown,87,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: uidai-aadhaar-verify.pw",uidai-aadhaar-verify.pw,1,1,1,1,1,international,92,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,ecommerce,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,1,unknown,84,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,telecom,65,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,unknown,87,smishing
+Your Aadhaar is blocked. Update details at: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,premium_sms,71,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,ecommerce,68,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,unknown,83,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,0,unknown,89,smishing
+Your Aadhaar is blocked. Update details at: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,premium_sms,66,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,0,unknown,84,smishing
+Paytm KYC expired. Your wallet blocked. Update now: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,unknown,75,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,telecom,77,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,unknown,86,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,89,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,bank,71,safe
+You have won an iPhone 15. Click to claim your prize: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,unknown,77,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,government,66,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,bank,77,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,government,77,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,89,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,international,87,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,premium_sms,87,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+Dear customer your SBI account will be blocked. Click to verify: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,unknown,91,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,government,68,safe
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,bank,70,safe
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,international,78,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,ecommerce,70,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,88,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,government,77,safe
+Amazon: Your account is locked due to suspicious activity. Verify: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,international,87,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,86,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+Dear customer your SBI account will be blocked. Click to verify: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,0,premium_sms,91,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,premium_sms,86,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+You have won an iPhone 15. Click to claim your prize: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,international,81,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,unknown,87,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,bank,70,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,1,international,85,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,0,international,82,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,government,68,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,bank,65,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,international,82,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,unknown,80,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,88,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,ecommerce,71,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,0,unknown,86,smishing
+Dear customer your SBI account will be blocked. Click to verify: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,unknown,83,smishing
+Dear customer your SBI account will be blocked. Click to verify: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,1,international,84,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+Your Aadhaar is blocked. Update details at: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,0,unknown,67,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,international,86,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,international,89,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,1,premium_sms,91,smishing
+Paytm KYC expired. Your wallet blocked. Update now: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,unknown,79,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,telecom,68,safe
+You have won an iPhone 15. Click to claim your prize: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,premium_sms,78,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,1,premium_sms,80,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,ecommerce,77,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,1,international,84,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+Amazon: Your account is locked due to suspicious activity. Verify: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,unknown,90,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,unknown,92,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,ecommerce,77,safe
+Amazon: Your account is locked due to suspicious activity. Verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,92,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,premium_sms,82,smishing
+Paytm KYC expired. Your wallet blocked. Update now: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,premium_sms,71,smishing
+Your Aadhaar is blocked. Update details at: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,premium_sms,61,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,0,international,85,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,0,premium_sms,82,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+Amazon: Your account is locked due to suspicious activity. Verify: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,1,premium_sms,89,smishing
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,premium_sms,76,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,ecommerce,77,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+Paytm KYC expired. Your wallet blocked. Update now: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,international,74,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,unknown,83,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: login-flipkart-secure.cf",login-flipkart-secure.cf,1,1,1,1,0,international,93,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,ecommerce,68,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,1,international,84,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,government,66,safe
+Dear customer your SBI account will be blocked. Click to verify: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,international,84,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,0,unknown,88,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,government,68,safe
+You have won an iPhone 15. Click to claim your prize: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,premium_sms,74,smishing
+Paytm KYC expired. Your wallet blocked. Update now: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,0,international,74,smishing
+Dear customer your SBI account will be blocked. Click to verify: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,1,premium_sms,88,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,telecom,68,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,ecommerce,71,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: uidai-aadhaar-verify.pw",uidai-aadhaar-verify.pw,1,1,1,1,1,international,87,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: onlinesbi.digital,onlinesbi.digital,1,1,1,1,1,unknown,84,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,telecom,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: onlinesbi.digital",onlinesbi.digital,1,1,1,1,1,premium_sms,79,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,telecom,70,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,government,68,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,government,77,safe
+Amazon: Your account is locked due to suspicious activity. Verify: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,0,international,87,smishing
+You have won an iPhone 15. Click to claim your prize: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,0,international,73,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,0,unknown,90,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,ecommerce,68,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,ecommerce,77,safe
+You have won an iPhone 15. Click to claim your prize: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,0,international,77,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,bank,68,safe
+Amazon: Your account is locked due to suspicious activity. Verify: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,international,93,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,1,premium_sms,82,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,0,premium_sms,88,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,premium_sms,81,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,international,86,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,unknown,83,smishing
+You have won an iPhone 15. Click to claim your prize: amazon-order-verify.ml,amazon-order-verify.ml,1,1,1,1,0,unknown,76,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,0,international,85,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: onlinesbi.digital",onlinesbi.digital,1,1,1,1,1,unknown,86,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,ecommerce,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,government,73,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,telecom,77,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,telecom,68,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,1,premium_sms,91,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: login-flipkart-secure.cf",login-flipkart-secure.cf,1,1,1,1,1,premium_sms,93,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,government,65,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,1,unknown,87,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,unknown,94,smishing
+Your Aadhaar is blocked. Update details at: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,unknown,69,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,0,premium_sms,87,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,1,unknown,85,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+Amazon: Your account is locked due to suspicious activity. Verify: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,1,unknown,89,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,1,international,90,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+Amazon: Your account is locked due to suspicious activity. Verify: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,unknown,90,smishing
+You have won an iPhone 15. Click to claim your prize: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,international,72,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,0,international,80,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+Amazon: Your account is locked due to suspicious activity. Verify: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,premium_sms,93,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,premium_sms,84,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: google-verify-now.ga",google-verify-now.ga,1,1,1,1,1,premium_sms,89,smishing
+Your Aadhaar is blocked. Update details at: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,international,67,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,government,68,safe
+Dear customer your SBI account will be blocked. Click to verify: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,unknown,88,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+Paytm KYC expired. Your wallet blocked. Update now: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,international,70,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,ecommerce,77,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,unknown,78,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,premium_sms,86,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,0,unknown,86,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,government,68,safe
+You have won an iPhone 15. Click to claim your prize: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,unknown,76,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,unknown,93,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,88,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,premium_sms,89,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,telecom,66,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,ecommerce,68,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,bank,73,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,premium_sms,90,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,telecom,68,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,bank,65,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,government,68,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,1,unknown,87,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,0,international,90,smishing
+You have won an iPhone 15. Click to claim your prize: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,0,unknown,74,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+Dear customer your SBI account will be blocked. Click to verify: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,premium_sms,92,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,1,unknown,89,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,telecom,65,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,0,international,87,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,international,86,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,international,86,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,telecom,65,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,bank,67,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: apple-id-suspended.top",apple-id-suspended.top,1,1,1,1,0,international,83,smishing
+Dear customer your SBI account will be blocked. Click to verify: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,international,89,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,bank,70,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,telecom,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,1,international,81,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,bank,65,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,bank,68,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,government,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: sbi-net-banking.digital",sbi-net-banking.digital,1,1,1,1,1,unknown,84,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,bank,70,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,international,90,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,telecom,68,safe
+Amazon: Your account is locked due to suspicious activity. Verify: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,0,premium_sms,87,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,0,unknown,83,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,telecom,67,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,0,international,85,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,government,77,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,international,81,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: onlinesbi.digital",onlinesbi.digital,1,1,1,1,1,premium_sms,81,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,government,68,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,telecom,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,telecom,66,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: income-tax-refund-portal.ml",income-tax-refund-portal.ml,1,1,1,1,1,premium_sms,89,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,telecom,66,safe
+Amazon: Your account is locked due to suspicious activity. Verify: google-verify-now.ga,google-verify-now.ga,1,1,1,1,1,premium_sms,87,smishing
+You have won an iPhone 15. Click to claim your prize: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,unknown,74,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,0,unknown,92,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,ecommerce,67,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,ecommerce,68,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,telecom,73,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: uidai-aadhaar-verify.pw",uidai-aadhaar-verify.pw,1,1,1,1,0,premium_sms,85,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,government,77,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,premium_sms,91,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,ecommerce,71,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,telecom,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,government,73,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,0,international,84,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,telecom,73,safe
+Amazon: Your account is locked due to suspicious activity. Verify: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,0,premium_sms,89,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,international,86,smishing
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,78,smishing
+Dear customer your SBI account will be blocked. Click to verify: onlinesbi.digital,onlinesbi.digital,1,1,1,1,1,international,82,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,0,international,89,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Dear customer your SBI account will be blocked. Click to verify: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,0,international,88,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+Paytm KYC expired. Your wallet blocked. Update now: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,unknown,75,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,telecom,65,safe
+Dear customer your SBI account will be blocked. Click to verify: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,0,unknown,89,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,1,premium_sms,90,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+Amazon: Your account is locked due to suspicious activity. Verify: netflx-account.xyz,netflx-account.xyz,1,1,1,1,1,international,85,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,bank,65,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,1,unknown,84,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,telecom,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,unknown,90,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,telecom,77,safe
+You have won an iPhone 15. Click to claim your prize: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,1,international,78,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,0,unknown,83,smishing
+Your Aadhaar is blocked. Update details at: google-verify-now.ga,google-verify-now.ga,1,1,1,1,0,premium_sms,64,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,unknown,87,smishing
+Your Aadhaar is blocked. Update details at: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,international,64,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,0,international,87,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+Paytm KYC expired. Your wallet blocked. Update now: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,1,unknown,71,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,0,unknown,91,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,bank,66,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,ecommerce,68,safe
+Dear customer your SBI account will be blocked. Click to verify: onlinesbi.digital,onlinesbi.digital,1,1,1,1,1,premium_sms,82,smishing
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,international,78,smishing
+Paytm KYC expired. Your wallet blocked. Update now: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,unknown,71,smishing
+Paytm KYC expired. Your wallet blocked. Update now: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,unknown,79,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,ecommerce,67,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,premium_sms,86,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,international,90,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,bank,66,safe
+You have won an iPhone 15. Click to claim your prize: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,79,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,government,67,safe
+Paytm KYC expired. Your wallet blocked. Update now: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,premium_sms,70,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,bank,68,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,government,73,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,premium_sms,82,smishing
+Paytm KYC expired. Your wallet blocked. Update now: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,1,premium_sms,75,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,government,71,safe
+Paytm KYC expired. Your wallet blocked. Update now: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,premium_sms,78,smishing
+Dear customer your SBI account will be blocked. Click to verify: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,unknown,92,smishing
+You have won an iPhone 15. Click to claim your prize: epf-claim-update.cf,epf-claim-update.cf,1,1,1,1,1,premium_sms,73,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,1,premium_sms,80,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,unknown,87,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: login-flipkart-secure.cf",login-flipkart-secure.cf,1,1,1,1,1,unknown,85,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-bank-update.tk",icici-bank-update.tk,1,1,1,1,0,unknown,84,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,government,65,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,ecommerce,67,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: hdfc-account-blocked.ml",hdfc-account-blocked.ml,1,1,1,1,0,international,85,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,international,83,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,government,77,safe
+You have won an iPhone 15. Click to claim your prize: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,0,premium_sms,74,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,bank,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,ecommerce,73,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: google-verify-now.ga",google-verify-now.ga,1,1,1,1,0,unknown,82,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: epf-claim-update.cf",epf-claim-update.cf,1,1,1,1,1,international,81,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,telecom,70,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: google-verify-now.ga",google-verify-now.ga,1,1,1,1,1,premium_sms,89,smishing
+Dear customer your SBI account will be blocked. Click to verify: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,premium_sms,87,smishing
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,telecom,65,safe
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,premium_sms,76,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,ecommerce,73,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,government,65,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,ecommerce,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+Your Aadhaar is blocked. Update details at: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,premium_sms,61,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,1,international,86,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,government,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,1,premium_sms,81,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,bank,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,1,unknown,85,smishing
+Paytm KYC expired. Your wallet blocked. Update now: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,unknown,75,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+Paytm KYC expired. Your wallet blocked. Update now: amazon-order-verify.ml,amazon-order-verify.ml,1,1,1,1,0,premium_sms,74,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,telecom,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,1,0,0,0,0,ecommerce,65,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,0,premium_sms,88,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,premium_sms,86,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,government,77,safe
+Amazon: Your account is locked due to suspicious activity. Verify: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,premium_sms,91,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,bank,66,safe
+Dear customer your SBI account will be blocked. Click to verify: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,unknown,84,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,bank,71,safe
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,ecommerce,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: apple-id-suspended.top",apple-id-suspended.top,1,1,1,1,0,unknown,84,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,international,81,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: paypal-secure-login.cf",paypal-secure-login.cf,1,1,1,1,0,unknown,83,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,1,0,0,0,0,bank,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: microsoft-support-alert.pw",microsoft-support-alert.pw,1,1,1,1,0,premium_sms,87,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,unknown,87,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,government,66,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,telecom,68,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,0,unknown,80,smishing
+Your Aadhaar is blocked. Update details at: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,premium_sms,71,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,international,88,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: income-tax-refund-portal.ml",income-tax-refund-portal.ml,1,1,1,1,0,premium_sms,91,smishing
+Paytm KYC expired. Your wallet blocked. Update now: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,78,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,ecommerce,67,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,1,unknown,92,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,premium_sms,79,smishing
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: google-verify-now.ga",google-verify-now.ga,1,1,1,1,0,premium_sms,89,smishing
+You have won an iPhone 15. Click to claim your prize: irctc-booking-confirm.tk,irctc-booking-confirm.tk,1,1,1,1,0,unknown,78,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,premium_sms,89,smishing
+You have won an iPhone 15. Click to claim your prize: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,premium_sms,74,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,telecom,73,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: apple-id-suspended.top",apple-id-suspended.top,1,1,1,1,1,premium_sms,83,smishing
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,premium_sms,80,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,0,0,0,0,0,government,77,safe
+Dear customer your SBI account will be blocked. Click to verify: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,international,89,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,unknown,85,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,ecommerce,73,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,bank,68,safe
+Dear customer your SBI account will be blocked. Click to verify: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,unknown,82,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: login-flipkart-secure.cf",login-flipkart-secure.cf,1,1,1,1,1,premium_sms,85,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,government,67,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,bank,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,telecom,71,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,1,international,88,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: axisbank-login-verify.xyz",axisbank-login-verify.xyz,1,1,1,1,1,unknown,86,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,government,66,safe
+You have won an iPhone 15. Click to claim your prize: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,1,premium_sms,80,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,0,0,0,0,0,telecom,68,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,telecom,67,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,telecom,66,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,1,0,0,0,0,government,68,safe
+You have won an iPhone 15. Click to claim your prize: onlinesbi.digital,onlinesbi.digital,1,1,1,1,0,unknown,71,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,bank,67,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: paytm-kyc-update.tk",paytm-kyc-update.tk,1,1,1,1,0,premium_sms,83,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,unknown,82,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,government,71,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,unknown,87,smishing
+Paytm KYC expired. Your wallet blocked. Update now: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,0,international,75,smishing
+You have won an iPhone 15. Click to claim your prize: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,1,unknown,81,smishing
+Income Tax notice: Pay penalty within 24 hours or face arrest: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,premium_sms,85,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,telecom,70,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,telecom,70,safe
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,ecommerce,68,safe
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: income-tax-refund-portal.ml",income-tax-refund-portal.ml,1,1,1,1,1,premium_sms,91,smishing
+Dear customer your SBI account will be blocked. Click to verify: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,1,premium_sms,84,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+Amazon: Your account is locked due to suspicious activity. Verify: hdfc-account-blocked.ml,hdfc-account-blocked.ml,1,1,1,1,1,international,90,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,0,0,0,0,0,ecommerce,73,safe
+Your Aadhaar is blocked. Update details at: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,70,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+You have won an iPhone 15. Click to claim your prize: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,79,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,0,premium_sms,83,smishing
+Paytm KYC expired. Your wallet blocked. Update now: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,0,international,71,smishing
+Paytm KYC expired. Your wallet blocked. Update now: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,1,unknown,75,smishing
+Paytm KYC expired. Your wallet blocked. Update now: netflx-account.xyz,netflx-account.xyz,1,1,1,1,0,premium_sms,70,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,bank,71,safe
+Paytm KYC expired. Your wallet blocked. Update now: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,1,unknown,75,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,telecom,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,ecommerce,66,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,bank,66,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: netflx-account.xyz",netflx-account.xyz,1,1,1,1,0,international,87,smishing
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: onlinesbi.digital",onlinesbi.digital,1,1,1,1,0,unknown,78,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,0,unknown,87,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: irctc-booking-confirm.tk",irctc-booking-confirm.tk,1,1,1,1,0,international,88,smishing
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,telecom,70,safe
+Your Aadhaar is blocked. Update details at: icici-bank-update.tk,icici-bank-update.tk,1,1,1,1,1,unknown,64,smishing
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,1,0,0,0,0,bank,67,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+Your Google account was signed in to on a new device. Review activity.,,0,0,0,0,0,government,70,safe
+BSNL: Your broadband usage is 80% of your 100GB plan. Recharge now.,,0,0,0,0,0,ecommerce,67,safe
+"Congratulations! You've won ₹50,000 in KBC lottery. Claim at: amazon-order-verify.ml",amazon-order-verify.ml,1,1,1,1,0,unknown,84,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+Income Tax notice: Pay penalty within 24 hours or face arrest: paytm-kyc-update.tk,paytm-kyc-update.tk,1,1,1,1,0,unknown,82,smishing
+Your Aadhaar is blocked. Update details at: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,0,international,66,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,government,70,safe
+Dear customer your SBI account will be blocked. Click to verify: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,0,premium_sms,90,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,telecom,77,safe
+Your Aadhaar is blocked. Update details at: apple-id-suspended.top,apple-id-suspended.top,1,1,1,1,1,international,66,smishing
+Your IRCTC ticket booked. PNR: 1234567890. Train: 12951. Dep: 06:00.,,0,0,0,0,0,government,68,safe
+ITR-1 for AY 2024-25 filed successfully. Ack No: 123456789012345.,,0,0,0,0,0,bank,65,safe
+You have won an iPhone 15. Click to claim your prize: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,1,premium_sms,78,smishing
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,telecom,77,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,bank,66,safe
+Paytm KYC expired. Your wallet blocked. Update now: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,0,unknown,71,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: google-verify-now.ga",google-verify-now.ga,1,1,1,1,1,international,84,smishing
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,telecom,71,safe
+"HDFC ALERT: ₹49,999 deducted. If not done by you verify immediately: hdfcbank-secure.xyz",hdfcbank-secure.xyz,1,1,1,1,1,premium_sms,88,smishing
+Your Aadhaar is blocked. Update details at: hdfcbank-secure.xyz,hdfcbank-secure.xyz,1,1,1,1,0,premium_sms,63,smishing
+Dear customer your SBI account will be blocked. Click to verify: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,0,premium_sms,91,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,ecommerce,70,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,1,0,0,0,0,ecommerce,71,safe
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,government,73,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+"Your IRCTC refund of ₹1,200 is pending. Update bank details: uidai-update-mobile.online",uidai-update-mobile.online,1,1,1,1,1,unknown,87,smishing
+Amazon: Your account is locked due to suspicious activity. Verify: uidai-update-mobile.online,uidai-update-mobile.online,1,1,1,1,0,premium_sms,93,smishing
+Flipkart: Out for delivery today — Redmi Note 13. Track: fkrt.it/abc,,1,0,0,0,0,bank,68,safe
+Your Aadhaar update request has been submitted. Request No: 1234567890.,,0,0,0,0,0,government,71,safe
+Your OTP for SBI net banking login is 482910. Valid for 5 mins. Do not share.,,1,0,0,0,0,ecommerce,77,safe
+Paytm KYC expired. Your wallet blocked. Update now: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,0,premium_sms,75,smishing
+"EPFO: Your PF amount of ₹45,000 is ready for withdrawal. Apply: icici-secure-banking.ga",icici-secure-banking.ga,1,1,1,1,0,unknown,87,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,bank,66,safe
+Paytm KYC expired. Your wallet blocked. Update now: axisbank-login-verify.xyz,axisbank-login-verify.xyz,1,1,1,1,1,premium_sms,77,smishing
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,0,0,0,0,0,telecom,66,safe
+Your Aadhaar is blocked. Update details at: microsoft-support-alert.pw,microsoft-support-alert.pw,1,1,1,1,1,premium_sms,70,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+Paytm KYC expired. Your wallet blocked. Update now: uidai-aadhaar-verify.pw,uidai-aadhaar-verify.pw,1,1,1,1,0,international,75,smishing
+Your Aadhaar is blocked. Update details at: sbi-net-banking.digital,sbi-net-banking.digital,1,1,1,1,0,international,67,smishing
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,international,76,smishing
+You have won an iPhone 15. Click to claim your prize: paypal-secure-login.cf,paypal-secure-login.cf,1,1,1,1,1,unknown,76,smishing
+Your Aadhaar is blocked. Update details at: income-tax-refund-portal.ml,income-tax-refund-portal.ml,1,1,1,1,0,premium_sms,71,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,bank,73,safe
+You have won an iPhone 15. Click to claim your prize: icici-secure-banking.ga,icici-secure-banking.ga,1,1,1,1,0,international,77,smishing
+"Paytm: INR 500 paid to Swiggy Order #98765. Available balance: INR 1,250.",,1,0,0,0,0,telecom,73,safe
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,international,76,smishing
+Amazon: Your order #402-1234567-8901234 for iPhone case has shipped.,,0,0,0,0,0,ecommerce,68,safe
+"HDFC Bank: INR 2,500 debited from A/C XX1234. Avl Bal: INR 45,230.",,1,0,0,0,0,ecommerce,66,safe
+Paytm KYC expired. Your wallet blocked. Update now: login-flipkart-secure.cf,login-flipkart-secure.cf,1,1,1,1,0,international,76,smishing
+Your Google account was signed in to on a new device. Review activity.,,1,0,0,0,0,bank,70,safe
