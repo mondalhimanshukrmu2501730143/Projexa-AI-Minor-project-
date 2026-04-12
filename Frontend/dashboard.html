@@ -1,0 +1,488 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — Rakshak AI{% endblock %}
+{% block extra_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}" />
+{% endblock %}
+
+{% block body %}
+<div class="app-shell">
+
+  <!-- ══ SIDEBAR ══════════════════════════════════════ -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <span class="brand-icon">🛡️</span>
+      <div>
+        <div class="brand-name">RAKSHAK AI</div>
+        <div class="brand-tag">PHISHING DETECTOR</div>
+      </div>
+    </div>
+
+    <div class="sidebar-status">
+      <div class="status-dot"></div>
+      <span class="status-label">SYSTEM ACTIVE</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="#" class="nav-item active" data-page="scanner">
+        <span class="nav-icon">🔍</span><span>URL Scanner</span>
+      </a>
+      <a href="#" class="nav-item" data-page="upload">
+        <span class="nav-icon">📁</span><span>Upload Dataset</span>
+      </a>
+      <a href="#" class="nav-item" data-page="history">
+        <span class="nav-icon">🕒</span><span>My Scan History</span>
+      </a>
+
+      <div class="nav-section-label">Analysis</div>
+      <a href="#" class="nav-item" data-page="performance">
+        <span class="nav-icon">📊</span><span>Performance</span>
+      </a>
+      <a href="#" class="nav-item" data-page="charts">
+        <span class="nav-icon">📈</span><span>Charts</span>
+      </a>
+      <a href="#" class="nav-item" data-page="faq">
+        <span class="nav-icon">❓</span><span>FAQ</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="user-avatar" id="user-avatar">{{ username[0] if username else 'U' }}</div>
+        <div>
+          <div class="user-name">{{ username }}</div>
+          <div class="user-role">Analyst</div>
+        </div>
+      </div>
+      <button class="btn btn-outline btn-sm w-100" onclick="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <!-- ══ MAIN ══════════════════════════════════════════ -->
+  <div class="main-content">
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <div>
+        <div class="topbar-title" id="topbar-title">URL Scanner</div>
+        <div class="topbar-sub" id="topbar-sub">Select a model and enter a URL to scan</div>
+      </div>
+      <div class="topbar-actions">
+        <span class="badge badge-accent">9 ML Models</span>
+        <span class="badge badge-accent">97.4% Accuracy</span>
+      </div>
+    </div>
+
+    <!-- Page content -->
+    <div class="page-content" id="page-content">
+      <!-- rendered by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE TEMPLATES ════════════════════════════════ -->
+
+<!-- Scanner page -->
+<template id="tpl-scanner">
+  <div class="section-title">URL Scanner</div>
+  <div class="section-sub">Select one of the top 3 models and enter any URL to check if it is safe or phishing</div>
+
+  <div id="scanner-alert" class="alert alert-danger"></div>
+
+  <div style="display:grid;grid-template-columns:1fr 380px;gap:1.2rem">
+    <!-- Left panel -->
+    <div>
+      <div class="card mb-2">
+        <div class="card-header">Select Model (Top 3 by Accuracy)</div>
+        <div class="card-body">
+          <div class="model-cards">
+            <div class="model-card selected" data-model="gb">
+              <div class="model-name">Gradient Boosting</div>
+              <div class="model-acc">Test Acc: 97.4% &nbsp;·&nbsp; F1: 97.7%</div>
+            </div>
+            <div class="model-card" data-model="xgb">
+              <div class="model-name">XGBoost</div>
+              <div class="model-acc">Test Acc: 97.1% &nbsp;·&nbsp; F1: 97.4%</div>
+            </div>
+            <div class="model-card" data-model="mlp">
+              <div class="model-name">Multi-Layer Perceptron</div>
+              <div class="model-acc">Test Acc: 96.9% &nbsp;·&nbsp; F1: 98.9%</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Enter URL to Scan</label>
+            <input class="form-control" id="url-input" type="text"
+              placeholder="https://example.com or suspicious-site.xyz" style="font-size:.95rem" />
+          </div>
+
+          <button class="btn btn-primary btn-block btn-lg" id="analyze-btn">
+            🔍 &nbsp;Analyze URL
+          </button>
+        </div>
+      </div>
+
+      <!-- Test URLs -->
+      <div class="card">
+        <div class="card-header">Sample Test URLs</div>
+        <div class="card-body" style="padding-top:.8rem">
+          <div style="display:flex;flex-direction:column;gap:6px">
+            {% set test_urls = [
+              ('https://www.onlinesbi.sbi','Legitimate SBI','safe'),
+              ('http://onlinesbi.digital','⚠ Fake SBI','phish'),
+              ('https://paypal.com','Legitimate PayPal','safe'),
+              ('http://paypa1-secure.xyz/login','⚠ Fake PayPal','phish'),
+              ('https://hdfc.com','Legitimate HDFC','safe'),
+              ('http://hdfc-bank-secure.tk/verify','⚠ Fake HDFC','phish'),
+            ] %}
+            {% for url, label, cls in test_urls %}
+            <div class="test-url-pill" data-url="{{ url }}" style="display:flex;justify-content:space-between;align-items:center;padding:7px 12px;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:7px;cursor:pointer;transition:background .15s"
+              onmouseover="this.style.background='rgba(108,99,255,.08)'" onmouseout="this.style.background='rgba(255,255,255,.03)'">
+              <span class="mono text-accent" style="font-size:.78rem">{{ url }}</span>
+              <span class="{{ 'text-success' if cls=='safe' else 'text-danger' }}" style="font-size:.76rem;white-space:nowrap;margin-left:8px">{{ label }}</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right panel -->
+    <div>
+      <!-- Scan result -->
+      <div id="scan-result-box" class="card" style="padding:1.8rem;text-align:center;min-height:260px;display:flex;align-items:center;justify-content:center">
+        <div>
+          <div style="font-size:3rem;margin-bottom:1rem">🔎</div>
+          <div style="color:var(--text-muted);font-size:.85rem;line-height:1.7">Select a model and enter a URL<br>to begin scanning</div>
+        </div>
+      </div>
+
+      <!-- Recent scans -->
+      <div class="card mt-2">
+        <div class="card-header">
+          <span>Recent Scans</span>
+          <a href="#" class="btn btn-outline btn-sm" onclick="showPage('history');return false">View All →</a>
+        </div>
+        <div class="card-body" style="padding-top:.4rem" id="recent-scans-list">
+          <div style="color:var(--text-muted);font-size:.82rem">Loading...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Upload page -->
+<template id="tpl-upload">
+  <div class="section-title">Upload Dataset</div>
+  <div class="section-sub">Upload phishing.csv to preview the training dataset (11,054 records, 32 features)</div>
+  <div class="card mb-2">
+    <div class="card-body">
+      <div class="upload-zone" id="upload-zone">
+        <input type="file" id="csv-file-input" accept=".csv" style="display:none" />
+        <span class="upload-icon" id="upload-icon">📁</span>
+        <div class="upload-title" id="upload-title">Drop phishing.csv here or click to upload</div>
+        <div class="upload-hint"  id="upload-hint">Supported: CSV files only</div>
+      </div>
+      <div id="upload-meta" style="display:none;margin-top:1rem">
+        <div style="display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem">
+          <div><div class="form-label">Total Rows</div><div class="fw-700 text-accent" id="meta-rows">—</div></div>
+          <div><div class="form-label">Total Columns</div><div class="fw-700 text-accent" id="meta-cols">—</div></div>
+          <div><div class="form-label">File Format</div><div class="fw-700 text-accent">CSV</div></div>
+        </div>
+        <button class="btn btn-primary" id="start-scanner-btn" onclick="showPage('scanner')">
+          ▶ Start URL Scanner →
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="card" id="preview-card" style="display:none;overflow:hidden">
+    <div class="card-header">Dataset Preview — First 100 rows</div>
+    <div class="table-wrap" style="max-height:360px;overflow:auto">
+      <table class="rk-table" id="preview-table"></table>
+    </div>
+  </div>
+</template>
+
+<!-- History page -->
+<template id="tpl-history">
+  <div class="section-title">My Scan History</div>
+  <div class="section-sub">All URLs you have scanned — saved to your account</div>
+  <div class="stat-grid mb-2" id="history-stats" style="grid-template-columns:repeat(4,1fr)">
+    <div class="stat-card"><div class="stat-label">Loading...</div></div>
+  </div>
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-body" style="padding:.8rem 1rem;display:flex;gap:10px;flex-wrap:wrap">
+      <input class="form-control" id="search-scans" placeholder="🔍 Search URL or model..." style="flex:1;min-width:180px" />
+      <select class="form-select" id="filter-result" style="width:160px">
+        <option value="all">All Results</option>
+        <option value="safe">Safe Only</option>
+        <option value="phishing">Phishing Only</option>
+      </select>
+    </div>
+  </div>
+  <div class="card" style="overflow:hidden">
+    <div class="card-header">Scan Records</div>
+    <div class="table-wrap">
+      <table class="rk-table">
+        <thead>
+          <tr>
+            <th>URL</th>
+            <th>Model</th>
+            <th>Result</th>
+            <th>Confidence</th>
+            <th>Scanned At</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="history-table-body">
+          <tr><td colspan="6" style="text-align:center;padding:2rem">
+            <div class="spinner"></div>
+          </td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</template>
+
+<!-- Performance page -->
+<template id="tpl-performance">
+  <div class="section-title">Performance Analysis</div>
+  <div class="section-sub">Accuracy, F1, Recall &amp; Precision for all 9 models · Confusion matrices for top 3</div>
+
+  <div class="card mb-2" style="overflow:hidden">
+    <div class="card-header">All 9 Models — Performance Metrics</div>
+    <div class="table-wrap">
+      <table class="rk-table">
+        <thead>
+          <tr>
+            <th>#</th><th>Model</th><th>Train Acc</th><th>Test Acc</th>
+            <th>F1 Score</th><th>Recall</th><th>Precision</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% set rows = [
+            (1,'gb','Gradient Boosting',   98.9,97.4,97.7,98.9,96.6,True),
+            (2,'xgb','XGBoost',            98.8,97.1,97.4,98.3,96.5,True),
+            (3,'mlp','Multi-Layer Perceptron',98.8,96.9,98.9,98.2,96.3,True),
+            (4,'rf','Random Forest',       99.1,96.7,97.1,97.4,96.7,False),
+            (5,'svm','Support Vector Machine',96.9,96.4,96.8,98.0,95.7,False),
+            (6,'dt','Decision Tree',       99.1,96.0,96.4,96.1,96.7,False),
+            (7,'knn','K-Nearest Neighbor', 96.5,93.8,94.4,94.1,94.2,False),
+            (8,'lr','Logistic Regression', 92.7,93.4,94.1,95.3,93.0,False),
+            (9,'nb','Naïve Bayes',         60.5,60.5,45.4,29.4,99.5,False),
+          ] %}
+          {% for num,mid,name,tr,ts,f1,rec,prec,top in rows %}
+          <tr class="{{ 'top-row' if top else '' }}">
+            <td class="text-muted mono">{{ num }}</td>
+            <td>
+              {% if top %}<span class="badge badge-accent" style="margin-right:6px;font-size:.68rem">TOP</span>{% endif %}
+              <span class="{{ 'fw-700 text-accent' if top else '' }}">{{ name }}</span>
+            </td>
+            <td class="mono text-dim">{{ tr }}%</td>
+            <td class="mono fw-700" style="color:{{ '#00e676' if ts>=95 else '#ffab40' if ts>=80 else '#ff5252' }}">{{ ts }}%</td>
+            <td class="mono text-dim">{{ f1 }}%</td>
+            <td class="mono text-dim">{{ rec }}%</td>
+            <td class="mono text-dim">{{ prec }}%</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Confusion matrices -->
+  <h3 class="section-title" style="margin-bottom:.4rem">Confusion Matrix — Top 3 Models</h3>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+    {% for name,acc,f1,tp,fn,fp,tn in [
+      ('Gradient Boosting',97.4,97.7,4821,55,188,3890),
+      ('XGBoost',97.1,97.4,4800,76,196,3882),
+      ('Multi-Layer Perceptron',96.9,98.9,4812,64,202,3876),
+    ] %}
+    <div class="card">
+      <div class="card-header" style="font-size:.85rem">{{ name }}</div>
+      <div class="card-body">
+        <div style="color:var(--text-muted);font-size:.75rem;margin-bottom:.8rem">Acc: {{ acc }}% · F1: {{ f1 }}%</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          {% for val,lbl,col in [
+            (tp,'True Positive','#00e676'),
+            (fn,'False Negative','#ff5252'),
+            (fp,'False Positive','#ffab40'),
+            (tn,'True Negative','#00e676'),
+          ] %}
+          <div style="background:{{ col }}11;border:1px solid {{ col }}22;border-radius:8px;padding:.8rem;text-align:center">
+            <div style="color:{{ col }};font-size:1.3rem;font-weight:900;font-family:'DM Mono',monospace">{{ '{:,}'.format(val) }}</div>
+            <div style="color:var(--text-muted);font-size:.7rem;margin-top:2px">{{ lbl }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</template>
+
+<!-- Charts page -->
+<template id="tpl-charts">
+  <div class="section-title">Visual Analytics</div>
+  <div class="section-sub">Static visualization charts for model comparison and feature importance</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
+    <div class="card">
+      <div class="card-header">Accuracy Comparison — All Models</div>
+      <div style="padding:.8rem;height:240px"><canvas id="chart-accuracy"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-header">F1 Score Comparison — All Models</div>
+      <div style="padding:.8rem;height:240px"><canvas id="chart-f1"></canvas></div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
+    <div class="card">
+      <div class="card-header">All Metrics — Top 3 Models</div>
+      <div style="padding:.8rem;height:240px"><canvas id="chart-all-metrics"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-header">Phishing Count Distribution</div>
+      <div style="padding:.8rem;height:240px"><canvas id="chart-pie"></canvas></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">Feature Importance — Gradient Boosting (Top 10)</div>
+    <div style="padding:.8rem;height:280px"><canvas id="chart-features"></canvas></div>
+  </div>
+</template>
+
+<!-- FAQ page -->
+<template id="tpl-faq">
+  <div class="section-title">Frequently Asked Questions</div>
+  <div class="section-sub">Everything about Rakshak AI Phishing URL Detector</div>
+  {% set faqs = [
+    ('What is the objective of this project?',
+     'To develop a machine learning system that predicts whether a URL is phishing or safe, helping users avoid malicious links and reducing cyber threats.'),
+    ('What types of URLs can the system detect?',
+     'The system detects phishing URLs and malicious links that impersonate legitimate websites such as banking portals, e-commerce sites, and payment gateways.'),
+    ('Which technologies are used?',
+     'Python, HTML, CSS, JavaScript, Flask (web framework), and scikit-learn / XGBoost for the 9 machine learning models.'),
+    ('Which machine learning algorithms are implemented?',
+     '9 models: Logistic Regression, K-Nearest Neighbor, SVM, Naïve Bayes, Decision Tree, Random Forest, Gradient Boosting, XGBoost, and Multi-Layer Perceptron.'),
+    ('How does the system classify a URL as safe or unsafe?',
+     'The system extracts 32 URL-based features (length, IP presence, HTTPS, subdomain count, keywords, etc.) and passes them through the selected trained model.'),
+    ('Can users choose a different model?',
+     'Yes. Users can select from the top 3 models: Gradient Boosting (97.4%), XGBoost (97.1%), and Multi-Layer Perceptron (96.9%).'),
+    ('What happens after classification?',
+     'If safe: a "Continue to Website" button appears. If unsafe: a "Proceed with Caution" warning is shown. False positives can occur as this is a prototype.'),
+    ('Are scan results saved?',
+     'Yes! Every URL you scan is saved to your account. Visit "My Scan History" to review, search, and delete past scans.'),
+    ('Is any personal user data collected?',
+     'Only your username, email, and scan history are stored securely in the local database. No data is shared with third parties.'),
+    ('What is the significance of this project?',
+     'It provides a practical ML solution to one of the most common cybersecurity threats — phishing URLs — with model comparison, evaluation metrics, and visual insights.'),
+  ] %}
+  {% for q, a in faqs %}
+  <div class="faq-item">
+    <div class="faq-question"><span>{{ q }}</span><span class="faq-toggle">+</span></div>
+    <div class="faq-answer"><div class="faq-answer-inner">{{ a }}</div></div>
+  </div>
+  {% endfor %}
+</template>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/scanner.js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+
+<script>
+/* ── Page Router ──────────────────────────────── */
+const PAGE_META = {
+  scanner:     { title:'URL Scanner',      sub:'Select a model and enter a URL to scan' },
+  upload:      { title:'Upload Dataset',   sub:'Preview the training dataset' },
+  history:     { title:'My Scan History',  sub:'All URLs scanned from your account' },
+  performance: { title:'Performance Analysis', sub:'Accuracy, F1, Recall & Precision for all 9 models' },
+  charts:      { title:'Visual Analytics',    sub:'Model comparison and feature importance charts' },
+  faq:         { title:'FAQ',              sub:'Frequently asked questions' },
+};
+
+function showPage(pageId) {
+  const tpl = document.getElementById('tpl-' + pageId);
+  const content = document.getElementById('page-content');
+  if (!tpl || !content) return;
+
+  content.innerHTML = '';
+  const clone = tpl.content.cloneNode(true);
+  content.appendChild(clone);
+
+  document.getElementById('topbar-title').textContent = PAGE_META[pageId]?.title || pageId;
+  document.getElementById('topbar-sub').textContent   = PAGE_META[pageId]?.sub   || '';
+
+  document.querySelectorAll('.nav-item').forEach(n => {
+    n.classList.toggle('active', n.dataset.page === pageId);
+  });
+
+  /* re-run page-specific init */
+  if (pageId === 'scanner')     { initScanner(); loadRecentScans(); }
+  if (pageId === 'history')     { initHistory(); }
+  if (pageId === 'charts')      { renderAccuracyChart(); renderF1Chart(); renderAllMetricsChart(); renderPieChart(); renderFeatureChart(); }
+  if (pageId === 'upload')      { initUpload(); }
+  if (pageId === 'faq')         { initFAQ(); }
+}
+
+/* ── Nav clicks ─────────────────────────────────── */
+document.querySelectorAll('.nav-item[data-page]').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    showPage(btn.dataset.page);
+  });
+});
+
+/* ── Upload init ─────────────────────────────────── */
+function initUpload() {
+  const zone    = document.getElementById('upload-zone');
+  const fileIn  = document.getElementById('csv-file-input');
+  if (!zone || !fileIn) return;
+
+  zone.addEventListener('click', () => fileIn.click());
+  zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('dragover'); });
+  zone.addEventListener('dragleave', () => zone.classList.remove('dragover'));
+  zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('dragover'); handleCSV(e.dataTransfer.files[0]); });
+  fileIn.addEventListener('change', () => handleCSV(fileIn.files[0]));
+
+  function handleCSV(file) {
+    if (!file || !file.name.endsWith('.csv')) return;
+    zone.classList.add('has-file');
+    document.getElementById('upload-icon').textContent = '📋';
+    document.getElementById('upload-title').textContent = file.name;
+    const reader = new FileReader();
+    reader.onload = e => {
+      const lines   = e.target.result.trim().split('\n');
+      const headers = lines[0].split(',').map(h => h.trim());
+      const rows    = lines.slice(1, 101).map(l => l.split(',').map(v => v.trim()));
+      document.getElementById('meta-rows').textContent = (lines.length - 1).toLocaleString();
+      document.getElementById('meta-cols').textContent = headers.length;
+      document.getElementById('upload-hint').textContent = `${(lines.length-1).toLocaleString()} records · ${headers.length} features`;
+      document.getElementById('upload-meta').style.display = 'block';
+      document.getElementById('preview-card').style.display = 'block';
+
+      const visHeaders = headers.slice(0, 10);
+      const thead = `<thead><tr>${visHeaders.map(h=>`<th>${h}</th>`).join('')}${headers.length>10?'<th>...</th>':''}</tr></thead>`;
+      const tbody = `<tbody>${rows.slice(0,20).map(r=>`<tr>${r.slice(0,10).map(c=>`<td class="mono">${c}</td>`).join('')}${r.length>10?'<td class="text-muted">...</td>':''}</tr>`).join('')}</tbody>`;
+      document.getElementById('preview-table').innerHTML = thead + tbody;
+    };
+    reader.readAsText(file);
+  }
+}
+
+/* ── FAQ accordion ──────────────────────────────── */
+function initFAQ() {
+  document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.closest('.faq-item');
+      item.classList.toggle('open');
+    });
+  });
+}
+
+/* ── Boot ────────────────────────────────────────── */
+showPage('scanner');
+</script>
+{% endblock %}

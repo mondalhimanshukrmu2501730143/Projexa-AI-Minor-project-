@@ -1,0 +1,337 @@
+/* ================================================
+   RAKSHAK AI  —  dashboard.css
+   ================================================ */
+
+/* ── Layout ─────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Sidebar ────────────────────────────────────── */
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background: #0a0b16;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.sidebar-brand {
+  padding: 1.2rem 1.1rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sidebar-brand .brand-icon { font-size: 1.4rem; }
+.sidebar-brand .brand-name {
+  color: var(--accent-lite);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 1.2px;
+  line-height: 1.1;
+}
+.sidebar-brand .brand-tag {
+  color: var(--text-muted);
+  font-size: 0.62rem;
+  letter-spacing: 1.8px;
+  margin-top: 1px;
+}
+
+.sidebar-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0.6rem 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+.status-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+  animation: pulse 2s infinite;
+}
+.status-label { color: var(--success); font-size: 0.72rem; font-weight: 700; }
+
+.sidebar-nav { flex: 1; padding: 0.6rem 0.6rem; }
+
+.nav-section-label {
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 1rem 0.8rem 0.4rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.16s;
+  border-left: 3px solid transparent;
+  margin-bottom: 2px;
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.nav-item:hover { background: rgba(108,99,255,0.08); color: var(--text); text-decoration: none; }
+.nav-item.active {
+  background: rgba(108,99,255,0.14);
+  border-left-color: var(--accent);
+  color: var(--accent-lite);
+  font-weight: 700;
+}
+.nav-item .nav-icon { font-size: 1rem; width: 20px; text-align: center; }
+
+.sidebar-footer {
+  padding: 0.9rem 1.1rem;
+  border-top: 1px solid var(--border);
+}
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+}
+.user-avatar {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: var(--accent-dim);
+  border: 1px solid rgba(108,99,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--accent-lite);
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+.user-name  { color: var(--text); font-weight: 700; font-size: 0.85rem; }
+.user-role  { color: var(--text-muted); font-size: 0.72rem; }
+
+/* ── Main content ───────────────────────────────── */
+.main-content { flex: 1; overflow-y: auto; display: flex; flex-direction: column; }
+
+.topbar {
+  padding: 1rem 1.8rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(10,11,22,0.5);
+  backdrop-filter: blur(4px);
+  position: sticky; top: 0; z-index: 10;
+}
+.topbar-title { color: var(--text); font-weight: 700; font-size: 1.05rem; }
+.topbar-sub   { color: var(--text-muted); font-size: 0.78rem; margin-top: 1px; }
+.topbar-actions { display: flex; align-items: center; gap: 10px; }
+
+.page-content { flex: 1; padding: 1.6rem 1.8rem; }
+
+/* ── Section headings ───────────────────────────── */
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+.section-sub {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  margin-bottom: 1.4rem;
+}
+
+/* ── Stat cards ─────────────────────────────────── */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-bottom: 1.4rem; }
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  transition: transform 0.16s, box-shadow 0.16s;
+}
+.stat-card:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(108,99,255,0.08); }
+.stat-label { color: var(--text-muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.stat-value { font-size: 1.6rem; font-weight: 900; line-height: 1; }
+.stat-sub   { color: var(--text-muted); font-size: 0.75rem; margin-top: 4px; }
+
+/* ── Tab bar ────────────────────────────────────── */
+.tab-bar { display: flex; gap: 4px; margin-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
+.tab-btn {
+  padding: 0.55rem 1.1rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s;
+  margin-bottom: -1px;
+}
+.tab-btn:hover { color: var(--text-dim); }
+.tab-btn.active { color: var(--accent-lite); border-bottom-color: var(--accent); }
+
+/* ── Model selector cards ───────────────────────── */
+.model-cards { display: flex; gap: 10px; margin-bottom: 1.2rem; }
+.model-card {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.16s;
+}
+.model-card:hover { background: rgba(108,99,255,0.08); border-color: rgba(108,99,255,0.3); }
+.model-card.selected { background: var(--accent-dim); border-color: var(--accent); }
+.model-card .model-name { color: var(--text); font-weight: 700; font-size: 0.85rem; margin-bottom: 3px; }
+.model-card .model-acc  { color: var(--accent); font-size: 0.78rem; }
+.model-card.selected .model-name { color: var(--accent-lite); }
+
+/* ── Scan result box ────────────────────────────── */
+.scan-result-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.8rem;
+  text-align: center;
+  animation: fadeUp 0.35s ease;
+}
+.scan-result-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+.scan-result-verdict {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+.scan-result-url {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--accent-lite);
+  word-break: break-all;
+  background: rgba(108,99,255,0.07);
+  border: 1px solid rgba(108,99,255,0.15);
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  margin: 0.8rem 0;
+  text-align: left;
+}
+.scan-flags { text-align: left; margin: 0.8rem 0; }
+.scan-flag-item {
+  color: var(--warning);
+  font-size: 0.82rem;
+  padding: 2px 0;
+  display: flex;
+  gap: 8px;
+}
+.scan-actions { display: flex; gap: 10px; justify-content: center; margin-top: 1rem; }
+
+/* ── Upload drop zone ───────────────────────────── */
+.upload-zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.upload-zone:hover, .upload-zone.dragover {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+.upload-zone.has-file { border-color: var(--accent); background: var(--accent-dim); }
+.upload-icon { font-size: 2.8rem; margin-bottom: 1rem; display: block; }
+.upload-title { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 0.4rem; }
+.upload-hint  { font-size: 0.82rem; color: var(--text-muted); }
+
+/* ── History table actions ──────────────────────── */
+.del-btn {
+  background: transparent;
+  border: 1px solid rgba(255,82,82,0.3);
+  border-radius: 5px;
+  color: var(--danger);
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: all 0.14s;
+}
+.del-btn:hover { background: rgba(255,82,82,0.12); }
+
+/* ── Gauge ring ─────────────────────────────────── */
+.gauge-ring { transform: rotate(-90deg); }
+.gauge-track { fill: none; stroke: rgba(255,255,255,0.06); }
+.gauge-fill  { fill: none; stroke-linecap: round; transition: stroke-dasharray 1s ease; }
+
+/* ── Perf table highlight ───────────────────────── */
+.top-row td { font-weight: 700; }
+.top-row td:first-child::after { content: ' ⭐'; }
+
+/* ── FAQ accordion ──────────────────────────────── */
+.faq-item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+.faq-question {
+  padding: 1rem 1.2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: background 0.15s;
+}
+.faq-question:hover { background: rgba(108,99,255,0.06); }
+.faq-toggle { color: var(--accent-lite); font-size: 1.1rem; transition: transform 0.2s; }
+.faq-item.open .faq-toggle { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.faq-item.open .faq-answer { max-height: 200px; }
+.faq-answer-inner {
+  padding: 0 1.2rem 1rem;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  border-top: 1px solid var(--border);
+  padding-top: 0.8rem;
+  margin-top: 0;
+}
+
+/* ── Responsive ─────────────────────────────────── */
+@media (max-width: 900px) {
+  .sidebar { width: 60px; }
+  .sidebar-brand .brand-name,
+  .sidebar-brand .brand-tag,
+  .nav-item span,
+  .sidebar-footer .user-name,
+  .sidebar-footer .user-role,
+  .sidebar-footer .btn,
+  .nav-section-label { display: none; }
+  .nav-item { justify-content: center; padding: 0.7rem; }
+  .sidebar-brand { justify-content: center; padding: 0.9rem; }
+}
+
+/* ── Table overflow ─────────────────────────────── */
+.table-wrap { overflow-x: auto; }
+
+/* ── Empty state ────────────────────────────────── */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+.empty-icon { font-size: 3rem; margin-bottom: 1rem; }
+.empty-text { font-size: 0.9rem; }

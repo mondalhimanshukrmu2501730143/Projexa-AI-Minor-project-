@@ -1,0 +1,197 @@
+/* ================================================
+   RAKSHAK AI  —  auth.css  (Login & Register)
+   ================================================ */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background glow effect */
+.auth-page::before {
+  content: '';
+  position: fixed;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(108,99,255,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ── Auth Card ──────────────────────────────────── */
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(14, 13, 26, 0.96);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 16px;
+  padding: 2.4rem 2.2rem;
+  animation: fadeUp 0.4s ease;
+}
+
+.auth-logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.auth-logo .logo-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.7rem;
+}
+.auth-logo .logo-title {
+  color: var(--accent-lite);
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+.auth-logo .logo-sub {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  margin-top: 3px;
+}
+
+.auth-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+.auth-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.6rem;
+}
+
+/* ── Password strength ──────────────────────────── */
+.pw-strength-bar {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+.pw-seg {
+  flex: 1;
+  height: 3px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 2px;
+  transition: background 0.25s;
+}
+.pw-seg.weak   { background: var(--danger); }
+.pw-seg.fair   { background: var(--warning); }
+.pw-seg.strong { background: var(--success); }
+
+.pw-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* ── Divider ────────────────────────────────────── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 1.2rem 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── Switch link ────────────────────────────────── */
+.auth-switch {
+  text-align: center;
+  margin-top: 1.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.auth-switch a {
+  color: var(--accent-lite);
+  font-weight: 600;
+}
+.auth-switch a:hover { text-decoration: underline; }
+
+/* ── Input icon wrapper ─────────────────────────── */
+.input-icon-wrap {
+  position: relative;
+}
+.input-icon-wrap .input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+}
+.input-icon-wrap .form-control {
+  padding-left: 2.4rem;
+}
+.input-icon-wrap .pw-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  user-select: none;
+}
+.input-icon-wrap .pw-toggle:hover { color: var(--accent-lite); }
+
+/* ── Requirements list ──────────────────────────── */
+.req-list {
+  margin-top: 6px;
+  padding: 0;
+  list-style: none;
+}
+.req-list li {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  padding: 1px 0;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.req-list li::before { content: '○'; font-size: 0.6rem; }
+.req-list li.ok { color: var(--success); }
+.req-list li.ok::before { content: '●'; }
+
+/* ── Remember me / checkbox ─────────────────────── */
+.check-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+.check-wrap input[type="checkbox"] {
+  width: 16px; height: 16px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* ── Terms notice ───────────────────────────────── */
+.terms-notice {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+.terms-notice a { color: var(--accent-lite); }

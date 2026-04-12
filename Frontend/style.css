@@ -1,0 +1,242 @@
+/* ================================================
+   RAKSHAK AI  —  style.css  (Global Styles)
+   ================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap');
+
+/* ── Reset & Base ──────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:          #07080d;
+  --bg2:         #0c0d18;
+  --card:        rgba(16, 15, 28, 0.92);
+  --border:      rgba(255, 255, 255, 0.08);
+  --accent:      #6c63ff;
+  --accent-dim:  rgba(108, 99, 255, 0.14);
+  --accent-lite: #a09aff;
+  --success:     #00e676;
+  --danger:      #ff5252;
+  --warning:     #ffab40;
+  --text:        #e0dff8;
+  --text-dim:    #a0a0c8;
+  --text-muted:  #55557a;
+  --radius:      12px;
+  --radius-sm:   8px;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--accent-lite); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.3); border-radius: 3px; }
+
+/* ── Utility ────────────────────────────────────── */
+.mono    { font-family: 'DM Mono', monospace; }
+.text-accent  { color: var(--accent-lite); }
+.text-dim     { color: var(--text-dim); }
+.text-muted   { color: var(--text-muted); }
+.text-success { color: var(--success); }
+.text-danger  { color: var(--danger); }
+.text-warning { color: var(--warning); }
+.fw-700 { font-weight: 700; }
+.fw-800 { font-weight: 800; }
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.d-flex   { display: flex; }
+.d-grid   { display: grid; }
+.gap-2    { gap: 1rem; }
+.gap-3    { gap: 1.5rem; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-wrap { flex-wrap: wrap; }
+.w-100 { width: 100%; }
+.text-center { text-align: center; }
+
+/* ── Card ───────────────────────────────────────── */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.card-body { padding: 1.5rem; }
+.card-header {
+  padding: 0.9rem 1.4rem;
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+  color: var(--text);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ── Inputs ─────────────────────────────────────── */
+.form-control, .form-select {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.18s;
+}
+.form-control:focus, .form-select:focus {
+  border-color: rgba(108, 99, 255, 0.55);
+}
+.form-control::placeholder { color: var(--text-muted); }
+.form-select { cursor: pointer; }
+.form-select option { background: #0c0d18; }
+
+.form-label {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.form-group { margin-bottom: 1rem; }
+
+/* ── Buttons ────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0.65rem 1.4rem;
+  border-radius: var(--radius-sm);
+  font-family: 'Syne', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.16s ease;
+  text-decoration: none;
+}
+.btn:hover:not(:disabled) { filter: brightness(1.12); transform: translateY(-1px); }
+.btn:active:not(:disabled) { transform: translateY(0) scale(.99); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #4834d4);
+  color: #fff;
+}
+.btn-success {
+  background: linear-gradient(135deg, #00c853, #00e676);
+  color: #001a0a;
+}
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+}
+.btn-outline:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent-lite);
+}
+.btn-sm { padding: 0.4rem 0.85rem; font-size: 0.8rem; }
+.btn-lg { padding: 0.85rem 2rem; font-size: 1rem; }
+.btn-block { width: 100%; }
+
+/* ── Badge ──────────────────────────────────────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+.badge-safe    { background: rgba(0,230,118,.14); color: #00e676; border: 1px solid rgba(0,230,118,.3); }
+.badge-phish   { background: rgba(255,82,82,.14);  color: #ff5252; border: 1px solid rgba(255,82,82,.3); }
+.badge-accent  { background: var(--accent-dim);    color: var(--accent-lite); border: 1px solid rgba(108,99,255,.25); }
+.badge-warning { background: rgba(255,171,64,.14); color: #ffab40; border: 1px solid rgba(255,171,64,.3); }
+
+/* ── Alert Box ──────────────────────────────────── */
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+  display: none;
+}
+.alert.show { display: block; }
+.alert-danger  { background: rgba(255,82,82,.12);  color: #ff5252; border: 1px solid rgba(255,82,82,.25); }
+.alert-success { background: rgba(0,230,118,.12); color: #00e676; border: 1px solid rgba(0,230,118,.25); }
+
+/* ── Table ──────────────────────────────────────── */
+.rk-table { width: 100%; border-collapse: collapse; }
+.rk-table th {
+  padding: 9px 14px;
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  background: rgba(108,99,255,0.04);
+  border-bottom: 1px solid var(--border);
+}
+.rk-table td {
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  color: var(--text-dim);
+}
+.rk-table tr:hover td { background: rgba(108,99,255,0.04); }
+.rk-table .mono { font-family: 'DM Mono', monospace; font-size: 0.8rem; }
+
+/* ── Spinner ────────────────────────────────────── */
+.spinner {
+  width: 36px; height: 36px;
+  border: 3px solid var(--accent-dim);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin: 0 auto;
+}
+.spinner-sm { width: 18px; height: 18px; border-width: 2px; }
+
+/* ── Progress Bar ───────────────────────────────── */
+.progress-bar-wrap { height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; overflow: hidden; }
+.progress-bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-lite)); border-radius: 2px; transition: width 0.4s; }
+
+/* ── Risk Gauge ─────────────────────────────────── */
+.gauge-wrap { position: relative; display: inline-block; }
+.gauge-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+/* ── Animations ─────────────────────────────────── */
+@keyframes fadeUp   { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn   { from { opacity:0; } to { opacity:1; } }
+@keyframes spin     { to { transform: rotate(360deg); } }
+@keyframes pulse    { 0%,100%{opacity:1} 50%{opacity:0.4} }
+@keyframes blink    { 0%,100%{opacity:1} 50%{opacity:0} }
+
+.fade-up  { animation: fadeUp  0.35s ease both; }
+.fade-in  { animation: fadeIn  0.3s ease both; }
